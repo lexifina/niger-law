@@ -1,0 +1,8 @@
+# Visas
+
+ARRETE N°003/PRN DU 02 MAI 2003 PORTANT ATTRIBUTIONS ET FONCTIONNEMENT DU CONSEIL NATIONAL DE LUTTE CONTRE LE SIDA
+LE PRESIDENT DE LA REPUBLIQUE,
+Vu la Constitution du 09 Août 1999 ;
+Vu le Décret N° 2002-113/PRN/MSP/LCE du 07 Mai 2002, portant approbation du Cadre Stratégique National de Lutte contre les IST/VIH/SIDA 2002-2006 ;
+ARRETE
+Chapitre I: Attributions
