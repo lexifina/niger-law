@@ -1,0 +1,12 @@
+# Visas
+
+RÉPUBLIQUE DU NIGER
+
+Loi N° 98-07 du 29 avril 1998 fixant le Régime de la Chasse et de la Protection de la Faune
+
+VU la Constitution ;
+
+L’ASSEMBLEE NATIONALE A DELIBERE ET ADOPTE ; LE PRESIDENT DE LA REPUBLIQUE PROMULGUE LA LOI DONT LA TENEUR SUIT :
+
+TITRE PREMIER : DES GENERALITES ET DEFINITIONS
+CHAPITRE I : Des Généralités
