@@ -1,0 +1,10 @@
+# Visas
+
+ORDONNANCE N° 99-035 DU 3 SEPTEMBRE 1999 RELATIVE À L’UTILISATION DES SUBSTANCES D’ORIGINE HUMAINE
+LE PRESIDENT DU CONSEIL DE RECONCILIATION NATIONALE, CHEF DE L’ETAT
+VU La Proclamation du 11 Avril 1999; VU L’Ordonnance N°99-014 du ier Juin 1999, portant organisation des pouvoirs publics
+pendant la période de Transition; VU L’Ordonnance N° 97-002 du 10 Janvier 1997 portant législation pharmaceutique; SUR Rapport du Ministre de la Santé Publique; Le Conseil de Réconciliation Nationale entendu; Le Conseil des Ministres entendu;
+ORDONNE
+TITRE I : DISPOSITIONS GENERALES Article premier : Au sens de la présente Ordonnance, le terme “substance d’origine humaine” désigne toute substance prélevée sur un être humain, dont le sang, destinée à des fins thérapeutiques, diagnostiques ou de recherche. Article 2 : Les substances d’origine humaine ne peuvent être prélevées, préparées, importées, exportées, distribuées ou délivrées et utilisées que conformément à l’Ordonnance N°97-002 du 10 Janvier 1997 portant législation Pharmaceutique, à la présente Ordonnance et aux règlements pris pour son application. Article 3 : Toute cession, à titre gratuit ou onéreux, des substances d’origine humaine, sous des formes et conditions autres que celles édictées par l’Ordonnance N° 97-002 du 10 Janvier 1997, la présente Ordonnance et les règlements pris pour application est interdite. Article 4 : Celui qui apporte sa substance, doit agir à titre gratuit et volontaire, sans qu’aucune pression physique, morale ou pécuniaire, puisse être à l’origine de son acte. Article 5 : Le donneur de substances doit être informé de manière précise et compréhensible des risques liés à certains prélèvements. Article 6 : Le prélèvement, la préparation, la conservation et la distribution des substances d’origine humaine ne peuvent être effectués que par un médecin ou sous sa responsabilité et dans un cadre médical.
+Les conditions techniques de ces opérations sont définies par décret pris en Conseil des Ministres.
+TITRE II : SANG ET SES DERIVES
