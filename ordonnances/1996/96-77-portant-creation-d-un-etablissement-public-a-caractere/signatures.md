@@ -1,0 +1,5 @@
+# Signatures
+
+Fait à Niamey, le 11 décembre 1996 Signé : LE PRESIDENT DE LA REPUBLIQUE
+IBRAHIM MAINASSARA BARE
+503
