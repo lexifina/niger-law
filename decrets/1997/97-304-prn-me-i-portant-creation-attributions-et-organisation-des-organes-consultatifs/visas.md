@@ -1,0 +1,7 @@
+# Visas
+
+Décret n° 97-304/PRN/ME/I du 08 août 1997, portant création, attributions et organisation des organes consultatifs de l’Habitat en matière d’urbanisme et d’habitat.
+(Journal Officiel spécial n°09 du 04 septembre 1997)
+Le Président de la République, Vu la Constitution; Vu l’ordonnance n° 59-113/PCN du 11 juillet 1959, portant réglementation des terres du domaine privé de la République du Niger, modifiée en son article 27 par l’ordonnance n° 8529 du 19 septembre 1985, portant loi des finances pour l’année 1985; Vu la loi n° 96-005 du 06 février 1996, portant création de circonscriptions administratives et de collectivités territoriales; Vu la loi n° 96-006 du 06 février 1996, déterminant les principes fondamentaux de la libre administration des régions, des départements et des communes ainsi que leurs compétences et leurs ressources; Vu l’ordonnance n° 97-005 du 17 janvier 1997, instituant des documents d’urbanisme prévisionnel et d’urbanisme opérationnel ainsi que des outils de contrôle de l’utilisation du sol urbain ; Vu le décret n° 96-276/PRN/ME/I du 28 août 1996, déterminant les attributions du ministre de l’ équipement et des infrastructures ; Vu le décret n° 97-213/PRN du 13 juin 1997 fixant la composition du Gouvernement ; Sur rapport du ministre de l’équipement et des infrastructures ; Le conseil des ministres entendu ; Décrète :
+TITRE PREMIER - DE LA COMMISSION NATIONALE D’URBANISME ET D’HABITAT (CNUH)
+Chapitre premier - Création
