@@ -1,0 +1,17 @@
+ARRETE N°0200/MSP/LCE/DGSP DU 07 DECEMBRE 2005 FIXANT LA LISTE DES MEDICAMENTS AUTORISES A ETRE DEBITES DANS LA CASE DE SANTE LE MINISTRE CHARGE DE LA SANTE PUBLIQUE, DE LA LUTTE CONTRE LES ENDEMIES ET DES REFORMES HOSPITALIERES
+VU La Constitution du 9 Août 1999 ; VU La Loi n°95-014 du 03 juillet 1995 relative au recouvrement des coûts des soins de
+santé primaires dans le secteur non-hospitalier; VU L'ordonnance n°97-002 du 10 janvier 1997, portant législation pharmaceutique; VU Le Décret n°96-224/PCSN/MSP du 29 juin 1996, portant modalités d'application de
+la loi n°95- 014 du 03 juillet 1995, relative au recouvrement des coûts des soins de santé primaires dans le secteur non-hospitalier ; VU Le Décret n°97 -301/PRN/MSP du 06 août 1997, fixant les modalités d'application de l'ordonnance n°97-002 du 10 janvier 1997, portant législation pharmaceutique; VU Le Décret n°005-99/PRN du 31 décembre 1999, portant nomination du Premier Ministre; VU Le Décret n°2001-245/PRN/MSP/LCE du 26 novembre 2001, déterminant les attributions du Ministre de la Santé Publique et de la Lutte Contre les Endémies; VU Le Décret n°2002-263/PRN du 08 novembre 2002, portant nomination des membres du Gouvernement et les textes modificatifs subséquents; VU Le Décret n°2003-314/PRN/MSP/LCE du 14 novembre 2003, portant organisation du Ministère de la Santé Publique et de la Lutte Contre les Endémies; VU Le Décret n°2004-349/PRN du 4 novembre 2004 constatant la démission de certains membres du Gouvernement; VU L'arrêté n°059/MSP du 03 juin 1996, portant création, organisation et attributions du District Sanitaire; VU L'arrêté n°033/MSP du 11 février 1999, portant attributions et organisation de la case de santé.
+679
+
+ANNEXE A L’ARRETE N°0200/MSP/LCE/DGSP DU 07 DECEMBRE 2005 FIXANT LA LISTE DES MEDICAMENTS AUTORISES A ETRE DEBITES DANS LA CASE DE SANTE
+
+N° Nom des produits 1 Acide Acetyl Salicylique (AAS) 2 Acide benzoïque/acide salicylique 3 Acide Folique 4 Acide ascorbique 5 Alcool iodé 6 Amoxicilline 7 Ampicilline inj 8 Bande gaze 5 x 10 9 Benzathine benzyl pénicilline 10 Benzoate de benzyl 11 Benzyl penicilline 12 Butyl-hyoscine 13 Charbon actif 14 Chloroquine 15 ChlortétracycIine 16 Chlorhéxidine 17 Complexe B vitaminée 18 Compresse gaze 30 x 30 19 Contraceptifs oraux (lo-femenal) 20 Coton hydrophile 21 Cotrimoxazole 22 Eosine aqueuse 23 Hydroxyde d'aluminium 24 lndométacine 25 Mébendazole 26 Métoclopramide 27 Métronidozale 28 Métronidazole 29 Nitrate d'argent 30 Nitrate d'argent 31 Paracétamol 32 Phénobarbital 33 Polyvidone iodé 34 Praziquantel 35 Prométhazine 36 Procaïne benzyl pénicilline 37 Rétinol 38 Sels de quinine résorchine 39 Sels de quinine résorchine 40 S.R.O 41 Sérum antitétanique 42 Seringues à usage unique 43 Seringues à usage unique 44 Sparadrap 5 x 1 0 45 Sulfate ferreux 46 Tétracycline 47 Salbutamol 48 Acetyl salicylate de lysine 49 Préservatifs
+
+Présentation Comp .. Pde Comp. Comp Flacon/1l Comp Flacon Rouleau Flacon Flacon Flacon Injectable Comp Comp Pde Solution Comp Pqt. Comp Rouleau Comp Solution Comp Capsules Comp lni Comp Comp Collyre Collvre Comp Comp Solution Comp Comp Flacon Capsules Amp Amp Sachet Amp Unité Unité Rouleau Comp Gelule/Comp Comp Flacon Unités
+
+Dosage 500mg 30mg 5mg et 10 mg 500mg 1L 500mg 500mg et 1g
+2,4 et 1,2M Ul 1 litre 1.000.000Ul 20mg 500 mg 150 et 100mg 1% et 3% 5% QS QS QS 500g 480mg 2% 500mg 25mg 100mg 10mg 250mg 500mg 2% 1% 500mg 100mg 500ml 600mg 25mg 1.000.000 Ul 200.000 Ul 400mg 200mg
+1.500 Ul 10cc 5cc 200mg 250mg 2mg 500mg et 1g QS
+
+680
