@@ -1,0 +1,117 @@
+# Signatures
+
+Fait à Niamey ie 15 décembre 2006
+Le Présicené de la République
+Memaacu Tangja
+Le Premier ministre
+Hama Amadou
+Le ministre de l'économie et des finances
+Ali Mañcman Lamine Zeine
+
+28 décembre 2006 JOURNAL OFFICIEL DE LA REPUBLIQUE DU NIGER 29
+ETAT A RECETTES DU BUDGET GÉNÉRAL GESTION 2004
+AU 5.
+Imputation Intitulé L Prévisions Initiales Prévisions Finales Recouvrements Résultats
+012111 Dons et legs 68 044 884 000 68 044 884 000 52 288 716 097 CE -15 756 167 903
+. 012530 Aides budgétaires LE 37 135 000 000 37 135 000 000 26 658 223 390 0 -10 476 776610
+
+Total paragraphe 2 FT 105 179 884 000 105 179 884 000 78 946 939 487 0 -26 232 944 513
+Total article 12 si € 105 179 884 000 105 179 884 000 78 946 939 487 Q -26 232 944 513
+015110 Emprunts projets ‘ 62 406 197 000 62 406 197 000 41 871 046 767 0 * -20 535 150 233
+Total paragraphe 5 RE: 62 406 197 000 62 406 197 000 41 871 046 767 0 . -20 535 150 233
+Total article 15 62 406 197 000 62 406 197 000 41 871 046 767 Q -20 535 150 233
+016110 Tirage sur le FMI 12 857 000 000 12 857 000 000 0 e 0 -12 857 000 000
+016120 Ressources P.A.S 13 164 000 000 13 164 000 000 31 202 105 292 18 038 105 292 0
+016990 Autres ressources 3 222 000 000 3 222 000 000 338 873 000 0 -2 883 127 000
+Total paragraphe 6 29 243 000 000 29 243 000 000 31 540 978 292 18 038 105 292 -15 740 127 000
+Total article 16 29 243 000 000 29 243 000 000 31 540 978 292 18 038 105 292 -15 740 127 000
+023210 Vente d'immeubles bâtis 150 000 000 150 000 000 15 362 428 0 -134 637 572
+Total paragraphe 3 150 000 000 150 000 000 15 362 428 0 -134 637 572
+Total article 23 150 000 000 150 000 000 15 362 428 0 -134 637572
+071110 Bénéfices industriels et commerciaux (BIC) 15 450 000 000 15 450 000 000 17 902 338 288 2 452 338 288 0
+071120 Bénéfices non commerciaux (BNC) 300 000 000 300 000 000 1 045 956 049 745 956 049 0
+071130 Impôt sur le revenu des valeurs mobilières (IRVM) 477 000 000 477 000 000 625 773 877 148 773 877 0
+071140 Amendes et confiscations dela DGI 222 000 000 222 000 000 474 647 253 252 647 253 0
+071150 Amendes et pénalités trésor 150 000 000 150 000 000 3 187 792 0 -146 812 208
+071160 Impôt sur les gains des loteries 750 000 000 750 000 000 321 866 991 0 -428 133 009
+071210 Impôt unique sur les traiterents et salaires (IUTS) 10 614 000 000 10 614 000 000 9 551 602 510 0 -1 062 397 490
+071220 Impôt général sur le revenu (I.GR) 200 000 000 200 000 000 213 856 656 13 856 656 0
+071310 Taxe immobilière 1 000 000 000 1 000 000 000 1 129 432 185 129 432 185 0
+071320 Taxe foncière 339 000 000 339 000 000 256 420 449 0 -82 579 551
+071340 Taxe spéciale sur la plus value immobilière 43 000 000 43 000 000 40 921 823 0 -2 078 177
+071511 Taxe sur la valeur ajoutée (TVA) à l’intérieur 26 717 000 000 26 717 000 000 27 906 698 821 1 189 698 821 0
+071530 Taxe unique sur les assurances 605 000 000 605 000 000 727 738 556 122 738 556 0
+071541 Taxe différentiellesur les véhiculesà moteur 700 000 000 700 000 000 641 640 235 0 -58 359 765
+071543 Taxe sur les recettes des loteries 1 100 000 000 1 100 000 000 20 780 547 9 -1 079 219 453
+071551 Taxe d'apprentissage (TA) 500 000 000 500 000 000 537 967 016 37 967 OI6 0
+071552 Patente synthétique (PS) 900 000 000 900 000 000 821 800 352 0 -78 199.648
+071553 Permis de chasse et de visite 5 000 000 5 000 000 3 222 039 0 -1777 961
+071554 Taxe sur les armes à feu 10 000 000 10 000 000 15 772 250 5 772 250 0
+071555 Droits miniers, taxes et redevances minières 117 000 000 117 000 000 190 242 422 73 242 422 0
+071556 Droit d’occupation du domaine public 300 000 000 300 000 000 340 478 008 40 478 008 0
+071561 Taxe sur les boissons alcooliques (TBA) 900 090 000 960 000 000 507 394 165 0 -292 605 835
+071562 Taxe sur les tabacs et cigarettes (TTC) _3 500 000 000 3 599 600 000 2 273 613 463 0 _-1226 386537
+C71563 Autres droiis d’accises 4 027 900 CO0 4 027 000 000 2 324 040 851 Q -1 702 959 149
+071564 Taxe forfeitairesur l'exercice des activites de
+
+réexportation et/outransit de tabacs et cigarettes 500 600 009 500 002 000 146 67: 500 ] -353 328 500
+071591 Texe sur certains frais génézaux des entreprises
+
+{TCFGE) 500 000 009 500 006 C00 502 059 572 2 059 572 0
+071592 Redevances minières 4 200 900 0G0 4 269 000 000 4 833 138 241 633 138 241 0
+071610 Droits de timbre 2 050 000 0C0 2 050 000 000 2 036 333 792 0 -13 666 208
+071620 Droits d’erregistrement _ 5 400 000 000 5 409 000 000 4 922 872 362 0 -477 127 638
+
+30 JOURNAL OFFICIEL DE LA REPUBLIQUE DU NIGER 28 décembre 2006
+_Imputation Intitulé Prévisions Initiales Prévisions Finales Recouvrements Résultats
++ .
+071710 Droits de douane à F’importation (DD) 23 840 000 000 23 840 000 000 21 653 509 982 O0 -2186490018
+071720 Redevance statistique à l'importation (RSI) 2 109 000 000 2 109 000 000 2 031 071 356 0 -77 928 644
+071721 Taxe sur la Valeur Ajoutée à l’importation 41 515 000 000 41 515 000 000 34 276 140 806 O0 -7238 859 194
+071730 Taxe intérieure sur les produits pétroliers (TIPP) 8 084 000 000 8 084 000 000 5 173 410 255 O0 -2910 589 745
+071750 Amendes et confiscations endouane 200 000 000 200 000 000 130 755 265 0 69 244 735
+071791 Droits divers à l’importation (DGD) 26 000 000 26 000 000 13 859 646 0 -12 140 354
+071810 Redevance statistique à l'exportation (RSE) 2 200 000 000 2 200 000 000 1 599 674 170 0 600 325 830
+071820 Taxe Spéciale à la Réexportation 14 700 000 000 14 700 000 000 9 667 028 051 O0 -5032 971 949
+071910 ReversementUEMGA 5 400 000 000 5 400 000 000 4 409 849 485 0 -990 150 515
+071920 Taxe de vérification despoids et mesures 22 000 000 22 000 000 0 0 -22 000 000
+071930 Taxe de contrôle des Ets danger.incom.
+insalubres (EDIT) 13 000 000 13 000 000 3118 500 0 -9 881 500
+071941 Taxe de contrôle surles métaux précieux 16 000 000 16 000 000 18 248 363 2 248 363 0
+Total paragraphe 1 179 701 000 000 179 701 000 000 159 395 133 944 5850347557 -26156 213613
+Total article 71 179 701 000 000 179 701 009 000 159 395 133 944 5850347557 -26156213 613
+072110 Retenue pour logements 20 000 000 20 000 000 25 963 953 5 963 953 0
+072120 Permis de coupe de bois 50 000 000 , 30 000 000 16 817 452 0 -33 182 548
+072130 Recettesdes régies forestières 150 000 000 150 000 000 85 020 513 0 -64 979 487
+072140 Location d'immeubles 50 000 000 50 000 000 112 216 746 62 216 746 0
+072150 Publicité foncière 100 000 000 100 000 000 175 210 475 75 210 475 0
+072160 Concessions provisoires 100 000 000 100 000 000 117 078 392 17 078 392 0
+072170 Concessions définitives 50 000 000 50 000 000 32 691 490 0 -17 308 510
+072180 Bormage des terrains 5 000 000 5 000 000 9 457 000 4 457 000 0
+.. 072210 Droit de chancellerie 3 000 000 3 000 000 2 650 000 0 -350 000
+… 072220 Présidence/ Journal Gfficielet Publication 16 000 000 16 000 000 13 290 712 0 -2 709 288
+072290 Cessions de services 0 0 4 935 038 4 935 038 0
+072300 Amendes et pénalitésGendarmerie - Police 500 000 000 500 000 000 367 578 972 0 -132 421 028
+072310 Amendes et frais de justice 30 000 000 30 000 000 13 037 913 0 -16 962 087
+072340 Amendes et saisiesforêts et chasse 15 000 000 15 000 000 5 342318 0 -9 657 682
+072360 Amendes et saisies sur contrôle des
+prix -poids-mesures 0 0 1 833 962 1 833 962 0
+072411 Domaine mobilier 120 000 000 120 000 000 31 014 000 9 -88 986 000
+072420 Dividendes 1 030 000 000 1 030 000 000 193 813 000 0 -836 187 000
+072910 Prélèvements sur les honoraires des greffierset
+huissiers 10 000 000 10 000 000 5 608 500 0 4 391 500
+Total paragraphe 2 2 249 000 000 2 249 000 000 1 213 560 436 171 695 566 -1 207135 130
+Total article 72 2 249 000 000 2 249 000 000 1 213 560 436 171 695 566 -1 207 135 130
+073200 Transferts reçus des budgets annexeset
+des comptes spéciaux 0 (] 2 046 908 2 046 908 0
+Total paragraphe 3 0 0 2 046 908 2 046 908 0
+Total article 73 0 Q 2 045 908 2 C46 908 ®
+075390 Ressources PPTE 28 944 919 000 23 944 919 000 17 089 5€ 520 O0 -11854 552 430
+076592 Autres recettes diverses (DGI) 2c 900 909 20 000 090 7! 650 228 5i 650 228 9
+976992 Autres recettes Giverses {iésor national) __9 5 837 954 nm 837 95: 571 0
+Totc} paragraphe 6 L 28 564 919 0060 _____289%64 919 C09 37 399 561 519 £89 604 799 Cu 854 962 40
+Total article 76 23 954 919 009 28 964 919 000 17 999 61 519 899 694 799 -11 854 962 48€
+TOTAL TITRE 0 407 894 000 000 407 854.000 900 330 984 629 581- 24 951 800 122 -101861/ 7054:
+TOTALBUDGET 407 894 000.000 407894000000 330984 629 581 24951800122 -101861170541
+
+28 décembre 2006
