@@ -1,0 +1,11 @@
+# Visas
+
+ARRETE N°0584/Rectorat DU 27 DECEMBRE 2007, PORTANT ORGANISATION ET REGLEMENTATION GENERALE DES ENSEIGNEMENTS CONDUISANT A
+L’OBTENTION DU DIPLÔME INTER UNIVERSITAIRE DIU « PRISE EN CHARGE DU VIH/SIDA ET MALADIES CONNEXES » A LA FACULTE DES SCIENCES DE LA SANTE DE L’UNIVERSITE ABDOU MOUMOUNI
+LE RECTEUR DE L’UNIVERSITE ABDOU MOUMOUNI DE NIAMEY Pi
+VU la Constitution du 9 août 1999; VU la loi n°2003-11 du 1er avril 2003, portant loi organique relative aux lois des
+Finances; VU l’ordonnance 92-041 du 21 août 1992, portant appellation de l’Université Abdou
+Moumouni de Niamey; VU l’ordonnance n°99-34 du 27 août 1999, portant régime général des Etablissements
+Publics à caractère Scientifique, Culturel et Technique; VU l’ordonnance n°99-71 du 20 décembre 1999, portant création d’un Etablissement
+Public à caractère Scientifique, Culturel et Technique dénommé Université Abdou Moumouni de Niamey; VU le décret n°76-190/PCMS/MES/R du 11 novembre 1976 fixant les règles financières et comptables de l’Université de Niamey; VU le décret n°99-543/PCRN du 21 décembre 1999 portant approbation des Statuts de l’Université Abdou Moumouni de Niamey; VU le décret n°2002-196/PRN/MF/E du 26 juillet 2002, portant règlement général de la comptabilité publique;; VU le décret n°2002-197/PRN/MF/E du 26 juillet 2002, portant nomenclature budgétaire de l’Etat; VU le décret n°2005-094/PRN/MESSR/T du 22 avril 2005, portant organisation du Ministère des Enseignements Secondaire et Supérieur, de la Recherche et de la Technologie; VU le décret n°2005-175/PRN/MESSR/T du 29 juillet 2005 portant nomination du Recteur de l’ Université Abdou Moumouni de Niamey; VU le décret n°2007-017/PRN/MESS/R/T du 17 janvier 2007, portant statut particulier des personnels Enseignants et chercheurs de L’université Abdou Moumouni de Niamey; VU le procès verbal du conseil de faculté des Sciences de la Santé en date du 22 mai 2007; VU les délibérations du Conseil de l’Université en date du 28 mai 2007 approuvant le projet de texte portant création du diplôme interuniversitaire sur la prise en charge du VIH/SIDA et maladies connexes à la Faculté des Sciences de la Santé; VU les délibérations du conseil ordinaire de l’Université des 25 et 26 octobre 2007;
+ARRETE
