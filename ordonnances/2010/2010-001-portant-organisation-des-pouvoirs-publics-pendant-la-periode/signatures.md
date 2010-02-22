@@ -1,0 +1,9 @@
+# Signatures
+
+Fait à _________, le ______________ Signé : Le Président de la République
+RECUEIL DE DOCUMENTS-TYPES GESTION COURANTE ADMINISTRATION CENTRALE - NIGER 115
+
+EXEMPLE D’UN DECRET
+
+REPUBLIQUE DU NIGER Fraternité-Travail-Progrès
+PRESIDENCE DE LA REPUBLIQUE
