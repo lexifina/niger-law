@@ -1,6 +1,6 @@
-# Loi n° 2014-07 du 16 avril 2014, portant adoption du Code de transparence dans la gestion des finances publiques au sein de l'UEMOA
+# Loi n° 2014-07 du 16 avril 2014, portant adoption du Code de transparence dans la gestion des finances publiques au sein de l’UEMOA
 
-- Source: Gouvernement du Niger (agriculture.gouv.ne) (copie : Internet Archive 20210912165911 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/DIRECTIVES-UEMOA/Loi%202014_07_Code%20de%20transparence%20GFP.pdf), <http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/DIRECTIVES-UEMOA/Loi%202014_07_Code%20de%20transparence%20GFP.pdf>
+- Source: Gouvernement du Niger (agriculture.gouv.ne) (copie : Internet Archive 20210914172931 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/publications/Cadre_harmonise_de_la_gestion_des_Finances_Publiques_au_sein%20de_l_UEMOA_Textes_de_transposition_niger.pdf), <http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/publications/Cadre_harmonise_de_la_gestion_des_Finances_Publiques_au_sein%20de_l_UEMOA_Textes_de_transposition_niger.pdf>
 - Date: 2014-04-16 (date du texte dans son intitulé (signature/promulgation) ; date du Journal officiel non donnée par la source)
-- Couche texte : text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)
+- Couche texte : PDF natif
 - Unités : 2 articles
