@@ -1,0 +1,6 @@
+# Décret n° 2019-116/PRN/MFP/RA/MF du 15 février 2019 fixant les indemnités de déplacement des fonctionnaires, contractuels et auxiliaires des administrations et établissement publics de l'État Décret N°2019-116/PRN/MFP/RA/MF du 15 février 2019 fixant l
+
+- Source: Gouvernement du Niger (finances.gouv.ne) (copie : Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-cc-bc12ad2f3c6679, text of https://finances.gouv.ne/index.php/budget-1/reglementations-budgetaires/modalites-d-execution-du-budget/file/490-decret-n-2019-116-prn-mfp-ra-mf-du-15-fevrier-2019-fixant-les-indemnites-de-deplacement-des-fonctionnaires-contractuels-et-auxiliaires-des-administrations-et-etablissement-publics-de-l-etat; source type ne_official_common_crawl)), <https://finances.gouv.ne/index.php/budget-1/reglementations-budgetaires/modalites-d-execution-du-budget/file/490-decret-n-2019-116-prn-mfp-ra-mf-du-15-fevrier-2019-fixant-les-indemnites-de-deplacement-des-fonctionnaires-contractuels-et-auxiliaires-des-administrations-et-etablissement-publics-de-l-etat>
+- Date: 2019-02-15 (date du texte dans son intitulé (signature/promulgation) ; date du Journal officiel non donnée par la source)
+- Couche texte : PDF natif
+- Unités : texte intégral (aucun article repéré)
