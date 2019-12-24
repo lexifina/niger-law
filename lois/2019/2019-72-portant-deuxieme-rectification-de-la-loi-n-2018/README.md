@@ -1,0 +1,6 @@
+# Loi n° 2019-72 du 24 décembre 2019 portant deuxième rectification de la loi n°2018-79 du 17 décembre 2018 portant loi de finances pour l’année budgétaire 2019............................................................................... 956 Annexe : Détail des crédits ouverts
+
+- Source: Gouvernement du Niger (agriculture.gouv.ne) (copie : Internet Archive 20210914172129 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/loi_des_finances_2019/Loi%20n%c2%b02019-72%20du%2024%20d%c3%a9cembre%202019%20portant%20deuxi%c3%a8me%20rectification%20de%20la%20loi%20n%c2%b02018-79%20du%2017%20d%c3%a9cembre%202018%20portant%20loi%20de%20finances%20pour%20l%e2%80%99ann%c3%a9e%20budg%c3%a9taire%202019.pdf), <http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/loi_des_finances_2019/Loi%20n%c2%b02019-72%20du%2024%20d%c3%a9cembre%202019%20portant%20deuxi%c3%a8me%20rectification%20de%20la%20loi%20n%c2%b02018-79%20du%2017%20d%c3%a9cembre%202018%20portant%20loi%20de%20finances%20pour%20l%e2%80%99ann%c3%a9e%20budg%c3%a9taire%202019.pdf>
+- Date: 2019-12-24 (date du texte dans son intitulé (signature/promulgation) ; date du Journal officiel non donnée par la source)
+- Couche texte : PDF natif
+- Unités : 3 articles
