@@ -1,0 +1,13 @@
+# Visas
+
+Loi n° 2020-065 du 03 décembre 2020 portant statut du personnel militaire des Forces Armées.
+
+Vu la Constitution du 25 novembre 2010 :
+
+LE CONSEIL DES MINISTRES ENTENDU,
+
+L'ASSEMBLEU NATIONALE DELIBERE ET ADOPTE,
+
+LE PRESIDENT DE LA REPUBLIQUE PROMULGUE LA LOI DONT LA TENEUR SUIT :
+
+TITRE PREMIER : DES DISPOSITIONS GÉNÉRALES
