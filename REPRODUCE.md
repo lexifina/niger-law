@@ -87,3 +87,17 @@ The commit messages are written by `build.py` from the source data.
 Model use at data-build time:
 - none
 - none
+
+## Acts by type and year (2026-11-26)
+
+The folders lois/, ordonnances/, decrets/ and arretes/ are built by Lexifina's build scriptsne_build.py acts`:
+
+1. List the Niger records of FAOLEX from its public sitemaps (`faolex.fao.org/sitemaps/documents-*.xml`, slugs ending
+   `-ner-<year>`), keeping lois, ordonnances, décrets and arrêtés; add the PDFs linked from the Conseil d'Etat's
+   Législation pages.
+3. Keep only PDFs with a text layer whose words are at least 90% well-formed; no OCR is run. Split at article
+   headings into one file per article.
+4. One commit per act, dated 12:00 Africa/Niamey on the date of the text, pushed fast-forward in batches.
+
+At this push: 93 acts taken (46 lois, 12 ordonnances, 35 décrets); 62 records held (scans without a text layer,
+unreadable text layers, titles without a date, duplicates).
