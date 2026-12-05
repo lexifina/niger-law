@@ -3039,16 +3039,6 @@
    "articles": 69
   },
   {
-   "id": "lois/2003/2003-25-ceux-qui-auront-sans-necessite-tue-un-animal",
-   "kind": "loi",
-   "number": "2003-25",
-   "date": "2003-06-13",
-   "title": "Loi n° 2003-25 du 13 juin 2003). Ceux qui auront, sans nécessité, tué un animal domestique dans un lieu dont celui à qui cet animal appartient est propriétaire, locataire, ou fermier, seront punis d’un emprisonnement de quinze jours à six mois et d’u",
-   "source": "http://www.droit-afrique.com/images/textes/Niger/Niger%20-%20Code%20penal%202003.pdf",
-   "text_layer": "born-digital",
-   "source_copy": "Internet Archive 20120311091824 capture of http://www.droit-afrique.com/images/textes/Niger/Niger%20-%20Code%20penal%202003.pdf"
-  },
-  {
    "id": "lois/2004/2004-040-fixant-le-regime-forestier",
    "kind": "loi",
    "number": "2004-040",
@@ -3203,6 +3193,16 @@
    "articles": 28
   },
   {
+   "id": "lois/2011/2011-17-modifiant-et-completant-les-articles-99-et-100",
+   "kind": "loi",
+   "number": "2011-17",
+   "date": "2011-08-08",
+   "title": "Loi n° 2011-17 du 08 août 2011 modifiant et complétant les articles 99 et 100 de la Constitution du 25 novembre 2010",
+   "source": "https://www.assemblee.ne/images/Documents/loi_modifiant_art99_et_100_Const.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20220302121933 capture of https://www.assemblee.ne/images/Documents/loi_modifiant_art99_et_100_Const.pdf"
+  },
+  {
    "id": "lois/2011/2011-20-determinant-lorganisa-tion-generale-de",
    "kind": "loi",
    "number": "2011-20",
@@ -3212,6 +3212,16 @@
    "record": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=54:loi-n-2011-20-du-08-aout-2011-determinant-l-organisation-generale-de-l-administration-civile-de-l-etat",
    "text_layer": "born-digital",
    "articles": 38
+  },
+  {
+   "id": "lois/2011/2011-43-portant-revision-de-l-article-83-de-la",
+   "kind": "loi",
+   "number": "2011-43",
+   "date": "2011-12-14",
+   "title": "Loi n° 2011-43 du 14 décembre 2011 portant révision de l’article 83 de la Constitution du 25 novembre 2010",
+   "source": "https://www.assemblee.ne/images/Documents/Loi_modif_Constitution_Art_83.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210926190619 capture of https://www.assemblee.ne/images/Documents/Loi_modif_Constitution_Art_83.pdf"
   },
   {
    "id": "lois/2012/2012-35-determinant-l-organisation-le-fonctionnement-de-la-cour",
@@ -3334,6 +3344,16 @@
    "articles": 21
   },
   {
+   "id": "lois/2016/2016-01-autorisant-la-ratification-de-la-convention-de-credit",
+   "kind": "loi",
+   "number": "2016-01",
+   "date": "2016-04-27",
+   "title": "Loi n° 2016-01 du 27 avril 2016 autorisant la ratification de la Convention de Crédit AFD N° CNE 1174 01 P d’un montant total maximum en principal de vingt millions (20.000.000) d’Euros, signée le 15 février 2016 à Niamey (République du Niger) entre",
+   "source": "https://www.assemblee.ne/images/lois/Lois_adoptees_2016.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20211229005759 capture of https://www.assemblee.ne/images/lois/Lois_adoptees_2016.pdf"
+  },
+  {
    "id": "lois/2016/2016-05-portant-code-de-l-electricite",
    "kind": "loi",
    "number": "2016-05",
@@ -3354,6 +3374,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC202895/loi-n-2016-44-du-06-decembre-2016-portant-creation-missions-ner-2016",
    "text_layer": "born-digital",
    "articles": 40
+  },
+  {
+   "id": "lois/2017/2017-001-autorisant-la-ratification-de-l-accord-de-financement",
+   "kind": "loi",
+   "number": "2017-001",
+   "date": "2017-03-15",
+   "title": "Loi n° 2017-001 du 15 mars 2017, autorisant la ratification de l’Accord de financement composé d’un don 1 d’un montant de trente-sept millions deux cent mille 9 mars 2017 (37 200 000) DTS, signé le 1er mars 2017 à Niamey, entre Gouvernement la Républ",
+   "source": "https://www.assemblee.ne/images/lois/lois_adoptees_2017.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20211228232351 capture of https://www.assemblee.ne/images/lois/lois_adoptees_2017.pdf"
   },
   {
    "id": "lois/2017/2017-27-portant-bail-emphyteotique",
