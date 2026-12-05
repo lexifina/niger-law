@@ -509,6 +509,16 @@
    "source_copy": "Internet Archive 20210818044117 capture of http://www.elevage.gouv.ne/IMG/pdf/niger_national_profile_2012.pdf"
   },
   {
+   "id": "arretes/1997/0085-msp-dphl-fixantles-modalites-d-importation-des-medicaments-et-autres",
+   "kind": "arrete",
+   "number": "0085/MSP/DPHL",
+   "date": "1997-04-15",
+   "title": "Arrêté n° 0085/MSP/DPHL du 15 Avril 1997, fixantles modalités d'importation des médicaments et autres produits pharmaceutiques",
+   "source": "http://www.sante.gouv.ne:80/download/recueil-textes-iii-27-03-2018-final/?wpdmdl=1396",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20180625081412 capture of http://www.sante.gouv.ne:80/download/recueil-textes-iii-27-03-2018-final/?wpdmdl=1396"
+  },
+  {
    "id": "arretes/1997/02-pcsc-portant-creation-d-un-jury-charge-de-la",
    "kind": "arrete",
    "number": "02/PCSC",
@@ -2775,6 +2785,16 @@
    "articles": 11
   },
   {
+   "id": "arretes/2013/200-msp-sg-lpx-portant-mise-en-oeuvre-de-la-liste-trimestrielle",
+   "kind": "arrete",
+   "number": "200/MSP/SG/ LPX",
+   "date": "2013-05-13",
+   "title": "Arrêté n° 200/MSP/SG/ LPX du 13 Mai 2013 portant mise en œuvre de la liste trimestrielle de garde des officines",
+   "source": "http://www.sante.gouv.ne:80/download/recueil-textes-iii-27-03-2018-final/?wpdmdl=1396",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20180625081412 capture of http://www.sante.gouv.ne:80/download/recueil-textes-iii-27-03-2018-final/?wpdmdl=1396"
+  },
+  {
    "id": "arretes/2014/0034cab-pm-armp-fixant-les-delais-dans-le-cadre-de-la-passation",
    "kind": "arrete",
    "number": "0034CAB/PM/ARMP",
@@ -2862,6 +2882,16 @@
    "source_copy": "Internet Archive 20191114164319 capture of http://www.justice.gouv.ne/images/2019/PDF/2019_josp_n_4_ProCiv_TribCom.pdf"
   },
   {
+   "id": "arretes/2017/58-msp-dgsp-dph-mt-portant-creation-de-la-commission-de-destruction-des",
+   "kind": "arrete",
+   "number": "58/MSP/DGSP/DPH/MT",
+   "date": "2017-02-03",
+   "title": "Arrêté n° 58/MSP/DGSP/DPH/MT du 03 Février 2017 portant création de la Commission de Destruction des Produits Pharmaceutiques (CDPP)",
+   "source": "http://www.sante.gouv.ne:80/download/recueil-textes-iii-27-03-2018-final/?wpdmdl=1396",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20180625081412 capture of http://www.sante.gouv.ne:80/download/recueil-textes-iii-27-03-2018-final/?wpdmdl=1396"
+  },
+  {
    "id": "arretes/2017/607-misp-d-acr-sg-dgpc-portant-missions-organisation-et-fonctionnement",
    "kind": "arrete",
    "number": "607/MISP/D/ACR/SG/DGPC",
@@ -2871,6 +2901,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC187519/arrete-n-607-misp-d-acr-sg-dgpc-du-01-septembre-2017-portant-ner-2017",
    "text_layer": "publisher-ocr",
    "articles": 29
+  },
+  {
+   "id": "arretes/2017/957-msp-sg-dgsp-dph-mt-portant-creation-missions-composition-et-fonctionnement-de-la",
+   "kind": "arrete",
+   "number": "957/MSP/SG/DGSP/DPH/MT",
+   "date": "2017-11-16",
+   "title": "Arrêté n° 957/MSP/SG/DGSP/DPH/MT du 16 Novembre 2017 portant création, missions, composition et fonctionnement de la Commission Nationale d’Homologation des Produits de Santé à Usage Humain",
+   "source": "http://www.sante.gouv.ne:80/download/recueil-textes-iii-27-03-2018-final/?wpdmdl=1396",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20180625081412 capture of http://www.sante.gouv.ne:80/download/recueil-textes-iii-27-03-2018-final/?wpdmdl=1396"
   },
   {
    "id": "arretes/2019/0099mesu-dd-sg-bnee-dl-portant-organisation-et-fonctionnement-du-bureau",
@@ -6385,6 +6425,16 @@
    "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
   },
   {
+   "id": "lois/2000/2000-009-portant-premiere-rectification-a-l-ordonnance-n-99",
+   "kind": "loi",
+   "number": "2000-009",
+   "date": "2000-06-21",
+   "title": "Loi n° 2000-009 du 21 juin 2000, portant première rectification à l’ordonnance n°99-65 du 20 décembre 1999 portant loi de finances pour l’année budgétaire 2000. Va la Constitution",
+   "source": "https://www.impots.gouv.ne/media/loi/2000.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20230727205009 capture of https://www.impots.gouv.ne/media/loi/2000.pdf"
+  },
+  {
    "id": "lois/2000/2000-10-determinant-la-composition-les-attributions-et-le-fonctionnement",
    "kind": "loi",
    "number": "2000-10",
@@ -6435,6 +6485,16 @@
    "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
+   "id": "lois/2001/2001-12-portant-premiere-rectification-a-la-loi-n-2000",
+   "kind": "loi",
+   "number": "2001-12",
+   "date": "2001-07-06",
+   "title": "Loi n° 2001-12 du 6 juillet 2001, portant première rectification à la loi n° 2000-23 du 20 décembre 2000, portant Loi de finances pour l’année budgétaire 2001 Va la Constitution",
+   "source": "https://www.impots.gouv.ne/media/loi/2001.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20230728230527 capture of https://www.impots.gouv.ne/media/loi/2001.pdf"
   },
   {
    "id": "lois/2001/2001-23-portant-creation-de-circonscriptions-administratives-et-de-collectivites",
@@ -6528,6 +6588,16 @@
    "source_copy": "Internet Archive 20210912172351 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/loi_des_finances_2002/JO%20sp%c3%a9cial%20N%c2%b009%202002.pdf"
   },
   {
+   "id": "lois/2003/2003-02-portant-loi-de-finances-pour-l-annee-budgetaire",
+   "kind": "loi",
+   "number": "2003-02",
+   "date": "2003-01-02",
+   "title": "Loi n° 2003-02 du 2 janvier 2003, portant loi de finances pour l’année budgétaire 2003",
+   "source": "https://www.impots.gouv.ne/media/loi/2003.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20230727182909 capture of https://www.impots.gouv.ne/media/loi/2003.pdf"
+  },
+  {
    "id": "lois/2003/2003-04-portant-code-de-l-electricite",
    "kind": "loi",
    "number": "2003-04",
@@ -6557,6 +6627,16 @@
    "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "lois/2004/2004-001-portant-loi-de-finances-pour-l-annee-budgetaire",
+   "kind": "loi",
+   "number": "2004-001",
+   "date": "2004-01-12",
+   "title": "Loi n° 2004-001 du 12 janvier 2004, portant loi de finances pour l’année budgétaire 2004",
+   "source": "https://www.impots.gouv.ne/media/loi/2004.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20230727213643 capture of https://www.impots.gouv.ne/media/loi/2004.pdf"
   },
   {
    "id": "lois/2004/2004-040-fixant-le-regime-forestier",
@@ -8503,6 +8583,16 @@
    "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
   },
   {
+   "id": "ordonnances/1996/96-977-portant-creation-d-un-etablissement-public-a-caractere",
+   "kind": "ordonnance",
+   "number": "96-977",
+   "date": "1996-12-11",
+   "title": "Ordonnance n° 96-977 du 11 Décembre 1996 portant création d’un Etablissement Public à caractère Administratif dénnomé « Laboratoire National de Santé Publique et d’Expertise » (LANSPEX)",
+   "source": "http://www.sante.gouv.ne:80/download/recueil-textes-iii-27-03-2018-final/?wpdmdl=1396",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20180625081412 capture of http://www.sante.gouv.ne:80/download/recueil-textes-iii-27-03-2018-final/?wpdmdl=1396"
+  },
+  {
    "id": "ordonnances/1997/97-002-portant-legislation-pharmaceutique",
    "kind": "ordonnance",
    "number": "97-002",
@@ -8604,6 +8694,16 @@
    "source": "https://www.arcep.ne/uploads/documents/ordonnance9945.pdf",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20210812090209 capture of https://www.arcep.ne/uploads/documents/ordonnance9945.pdf"
+  },
+  {
+   "id": "ordonnances/1999/99-046-portant-creation-d-un-etablissement-public-a-caractere",
+   "kind": "ordonnance",
+   "number": "99-046",
+   "date": "1999-10-26",
+   "title": "Ordonnance n° 99-046 du 26 octobre 1999 portant création d'un Etablissement Public a caractère industriel et commercial dénommé \"Office National des Produits Pharmaceutiques et Chimiques\" (ONPPC)",
+   "source": "http://www.sante.gouv.ne:80/download/recueil-textes-iii-27-03-2018-final/?wpdmdl=1396",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20180625081412 capture of http://www.sante.gouv.ne:80/download/recueil-textes-iii-27-03-2018-final/?wpdmdl=1396"
   },
   {
    "id": "ordonnances/1999/99-11-portant-creation-composition-organisation-et-attributions-des-juridictions",
