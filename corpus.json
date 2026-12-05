@@ -55,6 +55,56 @@
    "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
   },
   {
+   "id": "arretes/1983/03-cms-pm-portant-nomination-au-cabinet-du-premier-ministre",
+   "kind": "arrete",
+   "number": "03/CMS/PM",
+   "date": "1983-02-12",
+   "title": "Arrêté n° 03/CMS/PM du 12 février 1983 portant nominätion au cabinet du Premier ministre",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1982/JO%20N%c2%b004%201983.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210912170142 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1982/JO%20N%c2%b004%201983.pdf"
+  },
+  {
+   "id": "arretes/1983/129-mfp-t-regularisation",
+   "kind": "arrete",
+   "number": "129/MFP/T",
+   "date": "1983-01-17",
+   "title": "Arrêté n° 129/MFP/T du 17 janvier 1983 (régularisation)",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1982/JO%20N%c2%b004%201983.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210912170142 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1982/JO%20N%c2%b004%201983.pdf"
+  },
+  {
+   "id": "arretes/1983/155-mfpit-regularisation",
+   "kind": "arrete",
+   "number": "155/MFPIT",
+   "date": "1983-01-25",
+   "title": "Arrêté n° 155/MFPIT du 25 janvier 1983 (régularisation)",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1982/JO%20N%c2%b004%201983.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210912170142 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1982/JO%20N%c2%b004%201983.pdf"
+  },
+  {
+   "id": "arretes/1983/41-mfp-t-regularisation",
+   "kind": "arrete",
+   "number": "41/MFP/T",
+   "date": "1983-01-10",
+   "title": "Arrêté n° 41/MFP/T du 10 janvier 1983 (régularisation)",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1982/JO%20N%c2%b004%201983.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210912170142 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1982/JO%20N%c2%b004%201983.pdf"
+  },
+  {
+   "id": "arretes/1983/96-mfp-t-regularisation",
+   "kind": "arrete",
+   "number": "96/MFP/T",
+   "date": "1983-01-17",
+   "title": "Arrêté n° 96/MFP/T du 17 janvier 1983 (régularisation)",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1982/JO%20N%c2%b004%201983.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210912170142 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1982/JO%20N%c2%b004%201983.pdf"
+  },
+  {
    "id": "arretes/1984/14-mp-dpep-portant-creation-d-un-comite-de-pilotage-du",
    "kind": "arrete",
    "number": "14/MP/DPEP",
@@ -2767,6 +2817,16 @@
    "articles": 0
   },
   {
+   "id": "decrets/1975/75-201-pcms-mmh-octroyant-la-concession-tefereyre-a-sonichar-15-16",
+   "kind": "decret",
+   "number": "75-201/pcms/mmh",
+   "date": "1975-10-30",
+   "title": "Décret n° 75-201/pcms/mmh du 30 octobre 1975 octroyant la concession tefereyre a sonichar 15 16 17 avenant n°1 a la convention d'etablissement republique du niger - sonichar 18 novembre 1998 18 convention d'etablissement entre la republique du niger et la societe nigerienne de charbon d'anou-araren",
+   "source": "http://www.energie.gouv.ne/uploads/documents/ConventionEtablissementSONICHAR.pdf",
+   "text_layer": "publisher-ocr",
+   "source_copy": "Internet Archive 20220606161220 capture of http://www.energie.gouv.ne/uploads/documents/ConventionEtablissementSONICHAR.pdf"
+  },
+  {
    "id": "decrets/1976/76-62-pcms-msp-as-men-definissant-les-modalites-d-application-de-l-ordonnance",
    "kind": "decret",
    "number": "76-62/pcms/msp/as/men",
@@ -2795,6 +2855,26 @@
    "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "decrets/1983/83-19-pcms-modifiant-en-son",
+   "kind": "decret",
+   "number": "83-19/PCMS",
+   "date": "1983-02-04",
+   "title": "Décret n° 83-19/PCMS du 4 février 1983 modifiant en son",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1982/JO%20N%c2%b004%201983.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210912170142 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1982/JO%20N%c2%b004%201983.pdf"
+  },
+  {
+   "id": "decrets/1983/83-22-pcms-mf-modifiant-particle-6-du-decret-n-62-091",
+   "kind": "decret",
+   "number": "83-22/PCMS/MF",
+   "date": "1983-02-10",
+   "title": "Décret n° 83-22/PCMS/MF du 10 février 1983 modifiant Particle 6 du décret n° 62-091/MF du 1° avril 1962",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1982/JO%20N%c2%b004%201983.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210912170142 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1982/JO%20N%c2%b004%201983.pdf"
   },
   {
    "id": "decrets/1984/84-132-pcms-mj-portant-application-de-l-ordonnance-n-84-33",
@@ -4215,6 +4295,16 @@
    "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
   },
   {
+   "id": "decrets/2016/2016-073-prn-me-p-mm-dl-me-f-portant-prorogation-de-la-convention-d-etablissement-entre",
+   "kind": "decret",
+   "number": "2016-073/PRN/ME/P/MM/Dl/ME/F",
+   "date": "2016-01-26",
+   "title": "Décret n° 2016-073/PRN/ME/P/MM/Dl/ME/F du 26 janvier 2016 portant prorogation de la Convention d'établissement entre la République du Niger et la Société Nigérienne de Charbon d' Anou Araren (SONICHAR), signée le 1\" septembre 1977",
+   "source": "http://www.energie.gouv.ne/uploads/documents/ConventionEtablissementSONICHAR.pdf",
+   "text_layer": "publisher-ocr",
+   "source_copy": "Internet Archive 20220606161220 capture of http://www.energie.gouv.ne/uploads/documents/ConventionEtablissementSONICHAR.pdf"
+  },
+  {
    "id": "decrets/2016/2016-075-prn-misp-d-acr-mep-a-pln-ec-mh-aimesu-dd-msp-melf-mep-t-mfp-ra-portant-transfert-des-competences-et-des",
    "kind": "decret",
    "number": "2016-075/PRN/MISP/D/ACR/MEP/A/PLN/EC/MH/AIMESU/DD/MSP/MElF/MEP/T/MFP/RA",
@@ -4310,6 +4400,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC209845/decret-n-2016-641-prn-pm-du-1er-decembre-2016-portant-code-d-ner-2016",
    "text_layer": "publisher-ocr",
    "articles": 199
+  },
+  {
+   "id": "decrets/2017/2017-025-prn-mf-modifiant-et-completant-le-decret-n-portant-organisation",
+   "kind": "decret",
+   "number": "2017-025/PRN/MF",
+   "date": "2017-02-17",
+   "title": "Décret n° 2017-025/PRN/MF du 17 février 2017 modifiant et complétant le décret n portant organisation du Ministère des Finances",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/Organisation_du_MF/Decret%202017_095_PRN_MF_du_17_fevrier_2017.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210914160621 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/Organisation_du_MF/Decret%202017_095_PRN_MF_du_17_fevrier_2017.pdf"
   },
   {
    "id": "decrets/2017/2017-284-prn-mc-psp-mj-mf-pertant-modification-du-decret-n-2014-503-prn",
@@ -5377,6 +5477,16 @@
    "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
   },
   {
+   "id": "lois/2001/2001-23-portant-creation-de-circonscriptions-administratives-et-de-collectivites",
+   "kind": "loi",
+   "number": "2001-23",
+   "date": "2001-08-10",
+   "title": "Loi n° 2001-23 du 10 août 2001, portant création de circonscriptions administratives et de collectivités territoriales",
+   "source": "http://www.hcme.gouv.ne:80/Etudesur.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20120417065718 capture of http://www.hcme.gouv.ne:80/Etudesur.pdf"
+  },
+  {
    "id": "lois/2001/2001-27-portant-loi-de-finances-pour-l-annee-budgetaire",
    "kind": "loi",
    "number": "2001-27",
@@ -6325,6 +6435,16 @@
    "source_copy": "Internet Archive 20210912173333 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/lois_de_reglement/Loi_n_2016_28.pdf"
   },
   {
+   "id": "lois/2016/2016-29-portant-loi-de-reglement-pour-l-annee-2014",
+   "kind": "loi",
+   "number": "2016-29",
+   "date": "2016-06-29",
+   "title": "Loi n° 2016-29 du 29 juin 2016 portant loi de règlement pour l’année 2014. Loi n° 2016-29 du 29 juin 2016 portant loi de règlement pour l’année 2014",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/lois_de_reglement/Loi_n_2016_29.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210912173346 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/lois_de_reglement/Loi_n_2016_29.pdf"
+  },
+  {
    "id": "lois/2016/2016-33-relative-a-la-lutte-contre-le-blanchiment-des",
    "kind": "loi",
    "number": "2016-33",
@@ -6798,6 +6918,16 @@
    "source": "https://www.arse.ne/wp-content/uploads/2024/10/Scan-LOI-No-2020-60-du-25-Novembre-2020-Modifiant-loi-no-2015.pdf",
    "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
    "source_copy": null
+  },
+  {
+   "id": "lois/2020/2020-067-portant-loi-de-finances-pour-l-annee-budgetaire",
+   "kind": "loi",
+   "number": "2020-067",
+   "date": "2020-12-10",
+   "title": "Loi n° 2020-067 du 10 décembre 2020 portant loi de finances pour l’année budgétaire 2021",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/home/impots/www/media/telech/Scan%20JO%202021.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210914185717 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/home/impots/www/media/telech/Scan%20JO%202021.pdf"
   },
   {
    "id": "lois/2020/2020-24-portant-premiere-rectification-de-la-loi-n-2019",
