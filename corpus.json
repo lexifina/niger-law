@@ -3873,6 +3873,16 @@
    "articles": 27
   },
   {
+   "id": "decrets/2018/2018-046-prn-mag-el-portant-adoption-du-plan-de-reforme-du-secteur",
+   "kind": "decret",
+   "number": "2018-046/PRN/MAG/EL",
+   "date": "2018-01-12",
+   "title": "Décret n° 2018-046/PRN/MAG/EL du 12 janvier 2018 portant adoption du Plan de réforme du Secteur des engrais au Niger",
+   "source": "https://faolex.fao.org/docs/pdf/ner216704.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250201133843 capture of https://faolex.fao.org/docs/pdf/ner216704.pdf"
+  },
+  {
    "id": "decrets/2018/2018-191-prn-me-dd-determinant-les-modalites-d-application-de-la-loi",
    "kind": "decret",
    "number": "2018-191/PRN/ME/DD",
@@ -4064,6 +4074,26 @@
    "articles": 2
   },
   {
+   "id": "decrets/2020/2020-330-prn-mi-sp-d-acr-determinant-1-organisation-et-le-fonctionnement-de-la",
+   "kind": "decret",
+   "number": "2020-330/PRN/MI/SP/D/ACR",
+   "date": "2020-05-08",
+   "title": "Décret n° 2020-330/PRN/MI/SP/D/ACR du 08 mai 2020 déterminant 1: organisation et le fonctionnement de la Direction Générale de la Protection Civile (DGPC) et fixant les attributions de ses responsables",
+   "source": "https://faolex.fao.org/docs/pdf/ner209970.pdf",
+   "text_layer": "publisher-ocr",
+   "source_copy": "Internet Archive 20250129143656 capture of https://faolex.fao.org/docs/pdf/ner209970.pdf"
+  },
+  {
+   "id": "decrets/2020/2020-636-prn-mf-portant-creation-missions-et-organisation-du-fonds-national",
+   "kind": "decret",
+   "number": "2020-636/PRN/MF",
+   "date": "2020-08-14",
+   "title": "Décret n° 2020-636/PRN/MF du 14 août 2020 portant création, missions et organisation du Fonds National d'Appui aux Petites et Moyennes Entreprises et Petites et Moyennes Industries (FONAP)",
+   "source": "https://faolex.fao.org/docs/pdf/ner211493.pdf",
+   "text_layer": "publisher-ocr",
+   "source_copy": "Internet Archive 20250131010233 capture of https://faolex.fao.org/docs/pdf/ner211493.pdf"
+  },
+  {
    "id": "decrets/2020/2020-670-prn-mi-sp-d-acrimpf-pe-portant-modalites-d-application-de-la-loi-n2000",
    "kind": "decret",
    "number": "2020-670/PRN/MI/SP/D/ACRIMPF/PE",
@@ -4073,6 +4103,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC225981/decret-n-2020-670-prn-mi-sp-d-acrimpf-pe-portant-modalites-d-ner-2020",
    "text_layer": "publisher-ocr",
    "articles": 5
+  },
+  {
+   "id": "decrets/2020/2020-719-prn-mag-el-modifiant-et-completant-l-ordonnance-n-20-039",
+   "kind": "decret",
+   "number": "2020-719/PRN/MAG/EL",
+   "date": "2020-09-16",
+   "title": "Décret n° 2020-719/PRN/MAG/EL du 16 septembre 2020 modifiant et complétant l’ordonnance n° 20 039 du 24 juin 2010 portant création d Etablissement Public a caractére Industrie Commercial (EPIC), dénommé « Cent d’Approvisionnement en Intrants et Matér Agricoles (CAIMA) du Niger »",
+   "source": "https://faolex.fao.org/docs/pdf/ner216640.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250201134221 capture of https://faolex.fao.org/docs/pdf/ner216640.pdf"
   },
   {
    "id": "decrets/2021/2021-161-prn-mesu-dd-determinant-les-modalites-de-gestion-des-produits",
@@ -4128,6 +4168,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC215241/decret-n-2022-294-prn-me-lcd-du-07-avril-2022-fixant-les-mod-ner-2022",
    "text_layer": "born-digital",
    "articles": 42
+  },
+  {
+   "id": "decrets/2022/2022-488-prn-mp-portant-adoption-du-plan-de-developpement-economique-et",
+   "kind": "decret",
+   "number": "2022-488/PRN/MP",
+   "date": "2022-06-10",
+   "title": "Décret n° 2022-488/PRN/MP du 10 juin 2022 portant adoption du Plan de Développement Economique et Social (PDES) 2022-2026",
+   "source": "https://faolex.fao.org/docs/pdf/ner211039.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20240912085313 capture of https://faolex.fao.org/docs/pdf/ner211039.pdf"
   },
   {
    "id": "decrets/2022/2022-743-prn-pm-por-tant-code-des-marches-publics-et-des",
@@ -5176,6 +5226,16 @@
    "source_copy": "Internet Archive 20210909023535 capture of http://www.agriculture.gouv.ne/Old/images/sym404/root/dossier/finance/www/phocadownload/2014_josp_01_loi_finances_2013_1_er_rectificatif_0.pdf"
   },
   {
+   "id": "lois/2013/2013-43-du-portant-loi-de-finances-pour-l-annee",
+   "kind": "loi",
+   "number": "2013-43",
+   "date": "2013-12-16",
+   "title": "Loi n° 2013-43 du 16 décembre 2013 du , portant loi de finances pour l'année budgétaire 2014",
+   "source": "https://www.droit-afrique.com/upload/doc/niger/Niger-LF-2014.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20240906153806 capture of https://www.droit-afrique.com/upload/doc/niger/Niger-LF-2014.pdf"
+  },
+  {
    "id": "lois/2014/2014-09-portant-code-des-investissements-en-republique-du",
    "kind": "loi",
    "number": "2014-09",
@@ -5343,6 +5403,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC187521/loi-n-2016-05-du-17-mai-2016-portant-code-de-l-electricite-ner-2016",
    "text_layer": "publisher-ocr",
    "articles": 83
+  },
+  {
+   "id": "lois/2016/2016-26-portant-premiere-rectification-de-la-loi-n-2015",
+   "kind": "loi",
+   "number": "2016-26",
+   "date": "2016-06-29",
+   "title": "Loi n° 2016-26 du 29 juin 2016, portant première rectification de la loi n°2015-48 du 23 novembre 2015, portant loi de finances pour l’année budgétaire 2016",
+   "source": "http://www.droit-afrique.com/uploads/Niger-LF-2016-rectificative.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20170813140748 capture of http://www.droit-afrique.com/uploads/Niger-LF-2016-rectificative.pdf"
   },
   {
    "id": "lois/2016/2016-33-relative-a-la-lutte-contre-le-blanchiment-des",
@@ -5644,6 +5714,16 @@
    "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "lois/2019/2019-36-portant-premiere-rectification-de-la-loi-n-2018",
+   "kind": "loi",
+   "number": "2019-36",
+   "date": "2019-07-05",
+   "title": "Loi n° 2019-36 du 05 juillet 2019 portant première rectification de la loi n° 2018-79 du 17 décembre 2018 portant loi de finances pour l'année budgétaire 2019",
+   "source": "http://www.agriculture.gouv.ne/Old/images/sym404/root/home/finance/www/phocadownload/2019-JO%20LFR%201%202019).pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210909191503 capture of http://www.agriculture.gouv.ne/Old/images/sym404/root/home/finance/www/phocadownload/2019-JO%20LFR%201%202019).pdf"
   },
   {
    "id": "lois/2019/2019-47-portant-repression-des-infractions-relatives-au",
