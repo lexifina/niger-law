@@ -8157,6 +8157,16 @@
    "source_copy": "Internet Archive 20210914155723 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/LF_1983/JO%20Special%20N%c2%b0%2005%201982.pdf"
   },
   {
+   "id": "ordonnances/1983/83-33-portant-loi-de-finances-pour-l-annee-budgetaire",
+   "kind": "ordonnance",
+   "number": "83-33",
+   "date": "1983-09-14",
+   "title": "Ordonnance n° 83-33 du 14 septembre 1983 portant Loi de Finances pour l’année budgétaire 1984",
+   "source": "https://www.impots.gouv.ne/media/loi/1984.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20230727132354 capture of https://www.impots.gouv.ne/media/loi/1984.pdf"
+  },
+  {
    "id": "ordonnances/1984/84-06-portant-regime-des-associations-journal-officiel-n-06",
    "kind": "ordonnance",
    "number": "84-06",
