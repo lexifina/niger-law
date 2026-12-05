@@ -2665,17 +2665,6 @@
    "articles": 5
   },
   {
-   "id": "decrets/2021/02021-235-prn-portant-nomination-du-premier-ministre-chef-du",
-   "kind": "decret",
-   "number": "02021-235/PRN",
-   "date": "2021-04-03",
-   "title": "Décret n02021-235/PRN du 03 avril 2021 portant nomination du Premier Ministre, Chef du Gouvernement; le décret n02021-238/PRN du 07 avril 2021 portant nomination des membres du Gouvernement, modifié et complété par le décret n02021-286/PRN du 03 mai 2021 ; le décret n\" 2021-289/PRN du 04",
-   "source": "https://hcintic.impots.gouv.ne/media/telech/ARRETE%20N528%20MF%20DGI%20du%2006%2012%202021.pdf",
-   "record": "https://hcintic.impots.gouv.ne/media/telech/ARRETE%20N528%20MF%20DGI%20du%2006%2012%202021.pdf",
-   "text_layer": "publisher-ocr",
-   "articles": 2
-  },
-  {
    "id": "decrets/2021/2021-161-prn-mesu-dd-determinant-les-modalites-de-gestion-des-produits",
    "kind": "decret",
    "number": "2021-161/PRN/MESU/DD",
@@ -3050,6 +3039,16 @@
    "articles": 69
   },
   {
+   "id": "lois/2003/2003-25-ceux-qui-auront-sans-necessite-tue-un-animal",
+   "kind": "loi",
+   "number": "2003-25",
+   "date": "2003-06-13",
+   "title": "Loi n° 2003-25 du 13 juin 2003). Ceux qui auront, sans nécessité, tué un animal domestique dans un lieu dont celui à qui cet animal appartient est propriétaire, locataire, ou fermier, seront punis d’un emprisonnement de quinze jours à six mois et d’u",
+   "source": "http://www.droit-afrique.com/images/textes/Niger/Niger%20-%20Code%20penal%202003.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20120311091824 capture of http://www.droit-afrique.com/images/textes/Niger/Niger%20-%20Code%20penal%202003.pdf"
+  },
+  {
    "id": "lois/2004/2004-040-fixant-le-regime-forestier",
    "kind": "loi",
    "number": "2004-040",
@@ -3213,6 +3212,16 @@
    "record": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=54:loi-n-2011-20-du-08-aout-2011-determinant-l-organisation-generale-de-l-administration-civile-de-l-etat",
    "text_layer": "born-digital",
    "articles": 38
+  },
+  {
+   "id": "lois/2012/2012-35-determinant-l-organisation-le-fonctionnement-de-la-cour",
+   "kind": "loi",
+   "number": "2012-35",
+   "date": "2012-06-19",
+   "title": "Loi organique n° 2012-35 du 19 juin 2012 déterminant l’organisation, le fonctionnement de la Cour constitutionnelle et la procédure suivie devant elle",
+   "source": "http://cour-constitutionnelle-niger.org:80/documents/loi_organique_cc.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20150723214309 capture of http://cour-constitutionnelle-niger.org:80/documents/loi_organique_cc.pdf"
   },
   {
    "id": "lois/2012/2012-37-fraternite-travail-progres-portant-code-general",
@@ -3391,6 +3400,16 @@
    "articles": 35
   },
   {
+   "id": "lois/2018/2018-23-portant-sur-la-communication-audiovisuelle",
+   "kind": "loi",
+   "number": "2018-23",
+   "date": "2018-04-27",
+   "title": "Loi n° 2018-23 du 27 avril 2018 portant sur la communication audiovisuelle",
+   "source": "https://arcep.ne/wp-content/uploads/2024/10/Loi-2018-23-Communication_Audio_Visuelle.pdf",
+   "text_layer": "born-digital",
+   "source_copy": null
+  },
+  {
    "id": "lois/2018/2018-28-determinant-les-principes-fondamentaux-de",
    "kind": "loi",
    "number": "2018-28",
@@ -3413,6 +3432,26 @@
    "articles": 62
   },
   {
+   "id": "lois/2018/2018-36-portant-statut-de-la-magistrature",
+   "kind": "loi",
+   "number": "2018-36",
+   "date": "2018-05-24",
+   "title": "Loi n° 2018-36 du 24 mai 2018, portant Statut de la magistrature",
+   "source": "http://www.courdecassation.ne:80/images/jo/jo_1er_aout_2018.pdf",
+   "text_layer": "born-digital",
+   "source_copy": null
+  },
+  {
+   "id": "lois/2018/2018-37-fixant-l-organisation-et-la-competence-des-juridictions",
+   "kind": "loi",
+   "number": "2018-37",
+   "date": "2018-06-01",
+   "title": "Loi n° 2018-37 du 1er juin 2018, fixant l’organisation et la compétence des juridictions en République du Niger",
+   "source": "http://www.courdecassation.ne:80/images/jo/jo_1er_aout_2018.pdf",
+   "text_layer": "born-digital",
+   "source_copy": null
+  },
+  {
    "id": "lois/2018/2018-40-portant-regime-des-contrats-de-partenariat-public",
    "kind": "loi",
    "number": "2018-40",
@@ -3422,6 +3461,26 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC187527/loi-n-2018-40-du-05-juin-2018-portant-regime-des-contrats-de-ner-2018",
    "text_layer": "publisher-ocr",
    "articles": 77
+  },
+  {
+   "id": "lois/2018/2018-45-portant-reglementation-des-communications-electroniques-au-niger",
+   "kind": "loi",
+   "number": "2018-45",
+   "date": "2018-07-12",
+   "title": "Loi n° 2018-45 du 12 juillet 2018 portant règlementation des communications électroniques au Niger",
+   "source": "https://www.arcep.ne/uploads/documents/Loi_2018-45_r%C3%A9glementationdescommunications%C3%A9lectroniquesauNiger_.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20190923033154 capture of https://www.arcep.ne/uploads/documents/Loi_2018-45_r%C3%A9glementationdescommunications%C3%A9lectroniquesauNiger_.pdf"
+  },
+  {
+   "id": "lois/2018/2018-47-portant-creation-organisation-et-fonctionnement-de-l-autorite",
+   "kind": "loi",
+   "number": "2018-47",
+   "date": "2018-07-12",
+   "title": "Loi n° 2018-47 du 12 juillet 2018 portant création, organisation et fonctionnement de l’Autorité de Régulation des Communications Electroniques et de la Poste (ARCEP)",
+   "source": "http://arcep.ne/uploads/documents/LOI_2018-47_cr%C3%A9ation-organisationetfonctionnementdelARCEP_.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20230219191848 capture of http://arcep.ne/uploads/documents/LOI_2018-47_cr%C3%A9ation-organisationetfonctionnementdelARCEP_.pdf"
   },
   {
    "id": "lois/2018/2018-51-modifiant-et-completant-la-loi-n-2001-032-du",
@@ -3687,6 +3746,26 @@
    "articles": 17
   },
   {
+   "id": "ordonnances/1999/99-044-portant-creation-organisation-et-fonctionnement-d-une-autorite",
+   "kind": "ordonnance",
+   "number": "99-044",
+   "date": "1999-10-26",
+   "title": "Ordonnance n° 99-044 du 26 octobre 1999 Portant création, organisation et Fonctionnement d'une Autorité de Régulation Multisectorielle",
+   "source": "http://arcep.ne:80/uploads/documents/ordonnance99-44.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20181126090413 capture of http://arcep.ne:80/uploads/documents/ordonnance99-44.pdf"
+  },
+  {
+   "id": "ordonnances/1999/99-045-portant-reglementation-des-telecommunications",
+   "kind": "ordonnance",
+   "number": "99-045",
+   "date": "1999-10-26",
+   "title": "Ordonnance n° 99-045 du 26 Octobre 1999 Portant réglementation des Télécommunications",
+   "source": "https://www.arcep.ne/uploads/documents/ordonnance9945.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210812090209 capture of https://www.arcep.ne/uploads/documents/ordonnance9945.pdf"
+  },
+  {
    "id": "ordonnances/1999/99-48-completant-l-ordonnance-n-93-16-portant-loi",
    "kind": "ordonnance",
    "number": "99-48",
@@ -3696,6 +3775,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC085880/ordonnance-n-99-48-completant-l-ordonnance-n-93-16-portant-l-ner-1999",
    "text_layer": "publisher-ocr",
    "articles": 3
+  },
+  {
+   "id": "ordonnances/2009/2009-26-portant-loi-de-finances-pour-l-annee-budgetaire",
+   "kind": "ordonnance",
+   "number": "2009-26",
+   "date": "2009-11-06",
+   "title": "Ordonnance n° 2009-26 du 06 novembre 2009, portant loi de finances pour l'année budgétaire 2010",
+   "source": "http://www.droit-afrique.com/images/textes/Niger/Niger%20-%20LF%202010.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20140725151525 capture of http://www.droit-afrique.com/images/textes/Niger/Niger%20-%20LF%202010.pdf"
   },
   {
    "id": "ordonnances/2010/2010-09-portant-code-de-leau-au-niger",
