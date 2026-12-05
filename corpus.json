@@ -115,6 +115,16 @@
    "source_copy": "Internet Archive 20210912170142 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1982/JO%20N%c2%b004%201983.pdf"
   },
   {
+   "id": "arretes/1984/135-mi-mdi-dapa-quartier-plateau-i-rue-des-nations-unies-en",
+   "kind": "arrete",
+   "number": "135/MI/MDI/DAPA",
+   "date": "1984-12-05",
+   "title": "Arrêté n° 135/MI/MDI/DAPA du 05 décembre 1984 Quartier plateau I, rue des nations Unies (en face de la Maison de l’Afrique), BP : 11 156, Tél : 72 49 90 Niamey 2 Fondation Suisse Pour la Coopération Arrêté n°125/MI/MDI/DAPA du 14 Siège : 29, avenue du",
+   "source": "https://interieur.gouv.ne/wp-content/uploads/2025/09/ONG-reconnues-de-81-84-86-89.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20251013003333 capture of https://interieur.gouv.ne/wp-content/uploads/2025/09/ONG-reconnues-de-81-84-86-89.pdf"
+  },
+  {
    "id": "arretes/1984/14-mp-dpep-portant-creation-d-un-comite-de-pilotage-du",
    "kind": "arrete",
    "number": "14/MP/DPEP",
@@ -3227,6 +3237,16 @@
    "source_copy": "Internet Archive 20220606161220 capture of http://www.energie.gouv.ne/uploads/documents/ConventionEtablissementSONICHAR.pdf"
   },
   {
+   "id": "decrets/1975/75-5-pcms-mi-portant-creation-de-la-commission-nationale-des-frontieres",
+   "kind": "decret",
+   "number": "",
+   "date": "1975-01-07",
+   "title": "Décret 75-5/PCMS/MI du 7 janvier 1975 portant création de la commission nationale des frontières ; - Décret 87-171/PCMS/MI du 23 novembre 1987 modifiant et complétant le Décret 75-5/PCMS/MI du 7 janvier 1975 portant création de la commission national",
+   "source": "https://interieur.gouv.ne/wp-content/uploads/2025/09/POLITIQUE-NATIONALE-DES-FRONTIERES.pdf",
+   "text_layer": "born-digital",
+   "source_copy": null
+  },
+  {
    "id": "decrets/1976/76-62-pcms-msp-as-men-definissant-les-modalites-d-application-de-l-ordonnance",
    "kind": "decret",
    "number": "76-62/pcms/msp/as/men",
@@ -6231,6 +6251,16 @@
    "articles": 3
   },
   {
+   "id": "lois/1997/97-45-portant-loi-des-finances-pour-l-annee-budgetaire",
+   "kind": "loi",
+   "number": "97-45",
+   "date": "1997-12-15",
+   "title": "Loi n° 97-45 du 15 décembre 1997, portant Loi des finances pour l’année budgétaire 1998",
+   "source": "https://www.impots.gouv.ne/media/loi/1998.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20230727140359 capture of https://www.impots.gouv.ne/media/loi/1998.pdf"
+  },
+  {
    "id": "lois/1998/98-01-portant-amnistie",
    "kind": "loi",
    "number": "98-01",
@@ -8197,6 +8227,16 @@
    "source_copy": "Internet Archive 20210912170302 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1985/JO%20N%c2%b012%201985.pdf"
   },
   {
+   "id": "ordonnances/1986/86-045-portant-loi-des-finances-pour-l-annee-budgetaire",
+   "kind": "ordonnance",
+   "number": "86-045",
+   "date": "1986-09-12",
+   "title": "Ordonnance n° 86-045 du 12 Septembre 1986 portant loi des Finances pour l’année budgétaire 1987",
+   "source": "https://www.impots.gouv.ne/media/loi/1987.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20230728230802 capture of https://www.impots.gouv.ne/media/loi/1987.pdf"
+  },
+  {
    "id": "ordonnances/1986/86-24-portant-loi-de-finances-rectificative-visant-l-ouverture",
    "kind": "ordonnance",
    "number": "86-24",
@@ -8225,6 +8265,16 @@
    "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/LF_1987/JO%20N%c2%b013%201987.pdf",
    "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
    "source_copy": "Internet Archive 20210914155918 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/LF_1987/JO%20N%c2%b013%201987.pdf"
+  },
+  {
+   "id": "ordonnances/1987/87-30-portant-loi-de-finances-pour-l-annee-budgetaire",
+   "kind": "ordonnance",
+   "number": "87-30",
+   "date": "1987-09-17",
+   "title": "Ordonnance n° 87-30 du 17 septembre 1987 portant Loi de Finances pour l’année budgétaire 1988",
+   "source": "https://www.impots.gouv.ne/media/loi/1988.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20230728231155 capture of https://www.impots.gouv.ne/media/loi/1988.pdf"
   },
   {
    "id": "ordonnances/1989/89-013-portant-loi-de-finances-pour-l-annee-budgetaire",
