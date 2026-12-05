@@ -3141,6 +3141,16 @@
    "source_copy": "Internet Archive 20210909025326 capture of http://www.agriculture.gouv.ne/Old/images/sym404/root/dossier/finance/www/phocadownload/Loi%20n%c2%b02018_19%20du%2027%20avril%202018%20portant%20Code%20des%20Douanes%20National.pdf"
   },
   {
+   "id": "codes/code-petrolier",
+   "kind": "code",
+   "number": "2017-63",
+   "date": "2017-08-04",
+   "title": "Loi n° 2017-63 du 04 août 2017 portant Code Pétrolier",
+   "source": "https://www.impots.gouv.ne/media/telech/CGI%202013%20MAJ%20LF%20%202022.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20230727151430 capture of https://www.impots.gouv.ne/media/telech/CGI%202013%20MAJ%20LF%20%202022.pdf"
+  },
+  {
    "id": "decrets/1961/61-150-mer",
    "kind": "decret",
    "number": "61.150/MER",
@@ -6735,6 +6745,16 @@
    "articles": 98
   },
   {
+   "id": "lois/2004/2004-55-portant-loi-de-finances-pour-l-annee-budgetaire",
+   "kind": "loi",
+   "number": "2004-55",
+   "date": "2004-10-25",
+   "title": "Loi n° 2004-55 du 25 octobre 2004, portant loi de finances pour l’année budgétaire 2005",
+   "source": "https://www.impots.gouv.ne/media/loi/2005.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20230727133130 capture of https://www.impots.gouv.ne/media/loi/2005.pdf"
+  },
+  {
    "id": "lois/2005/2005-01-portant-premiere-rectification-a-la-loi-n-2004",
    "kind": "loi",
    "number": "2005-01",
@@ -6753,6 +6773,16 @@
    "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/lois_de_reglement/LR2002-JO%20N%c2%b015%202005%20p733_2.pdf",
    "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
    "source_copy": "Internet Archive 20210912173222 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/lois_de_reglement/LR2002-JO%20N%c2%b015%202005%20p733_2.pdf"
+  },
+  {
+   "id": "lois/2005/2005-12-portant-deuxieme-rectification-a-la-loi-n-2004",
+   "kind": "loi",
+   "number": "2005-12",
+   "date": "2005-05-10",
+   "title": "Loi n° 2005-12 du 10 mai 2005, portant deuxième rectification à la loi n° 2004-55 du 25 octobre 2004, portant loi de finances pour l’année budgétaire 2005",
+   "source": "https://www.impots.gouv.ne/media/loi/2005.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20230727133130 capture of https://www.impots.gouv.ne/media/loi/2005.pdf"
   },
   {
    "id": "lois/2005/2005-20-determinant-les-principes-fondamentaux-du-regime-de-la",
@@ -6958,6 +6988,16 @@
    "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
   },
   {
+   "id": "lois/2007/2007-36-portantloi-de-finnces-pour-l-annee-budgetaire-2008",
+   "kind": "loi",
+   "number": "2007-36",
+   "date": "2007-12-10",
+   "title": "Loi n° 2007-36 du 10 décembre 2007 portantloi de finnces pour l’année budgétaire 2008",
+   "source": "https://www.impots.gouv.ne/media/loi/2008.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20230728230948 capture of https://www.impots.gouv.ne/media/loi/2008.pdf"
+  },
+  {
    "id": "lois/2008/2008-03-portant-loi-dorientation-sur-lurbanisme-et",
    "kind": "loi",
    "number": "2008-03",
@@ -6967,6 +7007,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC096787/loi-n-2008-03-du-30-avril-2008-portant-loi-d-orientation-sur-ner-2008",
    "text_layer": "born-digital",
    "articles": 41
+  },
+  {
+   "id": "lois/2008/2008-17-portant-premiere-rectification-de-la-loi-n-2007",
+   "kind": "loi",
+   "number": "2008-17",
+   "date": "2008-06-02",
+   "title": "Loi n° 2008-17 du 02 juin 2008 portant première rectification de la loi n° 2007-36 du 10 décembre 2007, portant loi de finances pour l’année budgétaire 2008",
+   "source": "https://www.impots.gouv.ne/media/loi/2008.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20230728230948 capture of https://www.impots.gouv.ne/media/loi/2008.pdf"
   },
   {
    "id": "lois/2008/2008-30-accordant-des-avantages-derogatoires-pour-les",
@@ -7513,6 +7563,16 @@
    "source_copy": "Internet Archive 20210909035336 capture of http://www.agriculture.gouv.ne/Old/images/sym404/root/dossier/impots/www_s/media/Loi%20de%20Finances%202015%20rectificative.pdf"
   },
   {
+   "id": "lois/2015/2015-43-portant-deuxieme-rectification-de-la-loi-n-2014",
+   "kind": "loi",
+   "number": "2015-43",
+   "date": "2015-10-23",
+   "title": "Loi n° 2015-43 du 23 octobre 2015, portant deuxième rectification de la loi n°2014-73 du 04 décembre 2014, portant loi de finances pour l’année budgétaire 2015",
+   "source": "http://www.agriculture.gouv.ne/Old/images/sym404/root/dossier/finance/www/phocadownload/2015josp_n_29_LFR2_2015.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210909023601 capture of http://www.agriculture.gouv.ne/Old/images/sym404/root/dossier/finance/www/phocadownload/2015josp_n_29_LFR2_2015.pdf"
+  },
+  {
    "id": "lois/2015/2015-48-portant-loi-de-finances-pour-l-annee-budgetaire",
    "kind": "loi",
    "number": "2015-48",
@@ -7912,6 +7972,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC237531/loi-n-2018-51-du-18-octobre-2018-modifiant-et-completant-la-ner-2018",
    "text_layer": "publisher-ocr",
    "articles": 3
+  },
+  {
+   "id": "lois/2018/2018-79-portant-loi-de-finances-pour-l-annee-budgetaire",
+   "kind": "loi",
+   "number": "2018-79",
+   "date": "2018-12-17",
+   "title": "Loi n° 2018-79 du 17 décembre 2018 portant loi de finances pour l’année budgétaire 2019",
+   "source": "https://www.impots.gouv.ne/media/loi/2019.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20230728114029 capture of https://www.impots.gouv.ne/media/loi/2019.pdf"
   },
   {
    "id": "lois/2019/2019-01-fixant-la-composition-lorganisation-la-competence",
