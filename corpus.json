@@ -65,6 +65,16 @@
    "source_copy": "Internet Archive 20210912170142 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1982/JO%20N%c2%b004%201983.pdf"
   },
   {
+   "id": "arretes/1983/048-mf-tc-fixant-le-tarif-des-cessions-des-cartes-geographiques",
+   "kind": "arrete",
+   "number": "048/MF/TC",
+   "date": "1983-02-03",
+   "title": "Arrêté n° 048/MF/TC du 3 février 1983 fixant le tarif des cessions des cartes géographiques et des photographies aériennes faites par le service de la Topographie et du Cadsistre",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1982/JO%20N%c2%b004%201983.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_best); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210912170142 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1982/JO%20N%c2%b004%201983.pdf"
+  },
+  {
    "id": "arretes/1983/129-mfp-t-regularisation",
    "kind": "arrete",
    "number": "129/MFP/T",
@@ -377,6 +387,26 @@
    "articles": 15
   },
   {
+   "id": "arretes/1993/175-mi-dapj-quartier-issa-beri-sur-la-rue-allant-de",
+   "kind": "arrete",
+   "number": "175/MI/DAPJ",
+   "date": "1993-09-08",
+   "title": "Arrêté n° 175/MI/DAPJ du 08 septembre 1993 Quartier Issa Béri, sur la rue allant de la pharmacie Yantala au CEG VI sur la gauche après la pharmacie, BP : 12 909, Tél : 75 37 60 Niamey. 4 Organisation de la Jeunesse Panafricaniste (OJP – NIGER) Arrêté",
+   "source": "https://interieur.gouv.ne/wp-content/uploads/2025/09/ONG-reconnues-1993.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20251013003221 capture of https://interieur.gouv.ne/wp-content/uploads/2025/09/ONG-reconnues-1993.pdf"
+  },
+  {
+   "id": "arretes/1994/010-mi-at-dapj-sur-avenue-mouhamed-el-kadhafi-a-300-m",
+   "kind": "arrete",
+   "number": "010/MI/AT/DAPJ",
+   "date": "1994-01-12",
+   "title": "Arrêté n° 010/MI/AT/DAPJ du 12 janvier 1994 Sur avenue Mouhamed El Kadhafi à 300 m du rond point Gadafawa en allant vers la Mairie Niamey Commune I, Tél : 72 22 84 Niamey 5 Groupe d’Appui au Mouvement Associatif (GAMA) Arrêté n°110/MI/AT/DAPJ du 11 ma",
+   "source": "https://interieur.gouv.ne/wp-content/uploads/2025/09/ONG-reconnues-1994.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20251013003227 capture of https://interieur.gouv.ne/wp-content/uploads/2025/09/ONG-reconnues-1994.pdf"
+  },
+  {
    "id": "arretes/1995/0072-msp-cab-portant-creation-et-attributions-d-un-centre-national",
    "kind": "arrete",
    "number": "0072/msp/cab",
@@ -395,6 +425,16 @@
    "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1995/70-mi-at-dapj-sa-enceinte-direction-ofedes-3-action-pour-l-integration",
+   "kind": "arrete",
+   "number": "70/MI/AT/DAPJ/SA",
+   "date": "1995-04-19",
+   "title": "Arrêté n° 70/MI/AT/DAPJ/SA du 19 avril 1995 Enceinte Direction OFEDES. 3 Action Pour l’Intégration Sociale le Arrêté n°58/MI/AT/DAPJ/SA du 04 Quartier Lacouroussou sis Développement et l’Entraide (ONG – avril 1995 immeuble face Station Elf Aide – Nige",
+   "source": "https://interieur.gouv.ne/wp-content/uploads/2025/09/ONG-reconnues-1995.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20251013003217 capture of https://interieur.gouv.ne/wp-content/uploads/2025/09/ONG-reconnues-1995.pdf"
   },
   {
    "id": "arretes/1995/76-mme-e-dm-portant-modalites-de-liquidation-et-de",
@@ -2439,6 +2479,16 @@
    "articles": 17
   },
   {
+   "id": "arretes/2006/16-mme-dempec-accordant-ur-agrement-a-la-commercialisation-de-gypse",
+   "kind": "arrete",
+   "number": "16/MME/DEMPEC",
+   "date": "2006-03-03",
+   "title": "Arrêté n° 16/MME/DEMPEC du 3 mars 2006, accordant ur agrément à la commercialisation de gypse à El Had; Yahaya Dan Tallou commerçant, BP 91, à Birni N’Konni",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=56:hcme-decret-jo-n-06-2006",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_best); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210813024200 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=56:hcme-decret-jo-n-06-2006"
+  },
+  {
    "id": "arretes/2006/246-msp-lce-dgsp-dphl-mt-portant-creation-d-un-laboratoire-national-de-reference",
    "kind": "arrete",
    "number": "246/msp/lce/dgsp/dphl/mt",
@@ -2447,6 +2497,16 @@
    "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/2006/287-mfp-t-les-dispositions-de-l-article-1-de-l",
+   "kind": "arrete",
+   "number": "287/MFP/T",
+   "date": "2006-03-09",
+   "title": "Arrêté n° 287/MFP/T du 9 mars 2006. Les dispositions de l’article 1 de l’arrêté n° 1876/MFP/T du 19 novembre 2001, sont rectifiées ainsi qu’il suit, en ce qui concerne le numéro matricule de l’intéressée : Au lieu de",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=56:hcme-decret-jo-n-06-2006",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_best); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210813024200 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=56:hcme-decret-jo-n-06-2006"
   },
   {
    "id": "arretes/2006/29-msp-lce-dgsp-portant-creation-d-un-service-des-vaccinations-internationales",
@@ -4380,6 +4440,16 @@
    "articles": 93
   },
   {
+   "id": "decrets/2006/2006-33-prn-msf-lce-actordant-une-indemnite-de-logement-aux-agents-de",
+   "kind": "decret",
+   "number": "2006-33/PRN/MSF/LCE",
+   "date": "2006-02-03",
+   "title": "Décret n° 2006-33/PRN/MSF/LCE du 3 février 2006, actordant une indemnité de logement aux agents de la santé ; publique ot de l’action socisie",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=56:hcme-decret-jo-n-06-2006",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_best); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210813024200 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=56:hcme-decret-jo-n-06-2006"
+  },
+  {
    "id": "decrets/2007/2007-250-prn-msp-determinant-les-attributions-du-ministre-de-la-sante",
    "kind": "decret",
    "number": "2007-250/prn/msp",
@@ -4765,6 +4835,16 @@
    "articles": 17
   },
   {
+   "id": "decrets/2015/2015-380-prn-me-p-portant-approbation-et-publication-au-journal-officiel-du",
+   "kind": "decret",
+   "number": "2015-380/PRN/ME/P",
+   "date": "2015-07-16",
+   "title": "Décret n° 2015-380/PRN/ME/P du 16 juillet 2015, portant approbation et publication au Journal Officiel du Contrat de partage de production (CPP) entre la République du Niger et la société Sonatrach international petroleum exploration and production corporation BVI, relatif au bloc Kafra",
+   "source": "http://www.petrole.gouv.ne/uploads/documents/CPP-SIPEX-BVI.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": null
+  },
+  {
    "id": "decrets/2015/2015-583-prn-mj-portant-creation-de-l-ecole-de-formation-judiciaire",
    "kind": "decret",
    "number": "2015-583/PRN/MJ",
@@ -4879,6 +4959,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC232683/decret-n-2016-510-prn-mag-el-me-dd-du-16-septembre-2016-fixa-ner-2016",
    "text_layer": "publisher-ocr",
    "articles": 15
+  },
+  {
+   "id": "decrets/2016/2016-512-prn-me-p-fixant-les-conditions-d-acces-des-tiers-au",
+   "kind": "decret",
+   "number": "2016-512/PRN/ME/P",
+   "date": "2016-09-16",
+   "title": "Décret n° 2016-512/PRN/ME/P du 16 septembre 2016 fixant les conditions d’accès des Tiers au KKKKHRRNKRRX ; réseau de transport de l’énergie électrique. ET DU PETROLE",
+   "source": "https://www.arse.ne/wp-content/uploads/2024/10/decret-n%C2%B02016-512-PRN-MEP-du-16-septembre-2016-fixant-les-conditions-dacces-des-tiers-au-reseau-de-transport-de-lenergie-electrique.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_best); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": null
   },
   {
    "id": "decrets/2016/2016-641-prn-pm-portant-code-des-marches-publics-et-des",
@@ -5241,6 +5331,16 @@
    "articles": 0
   },
   {
+   "id": "decrets/2018/2018-765-prn-mf-portant-modalites-d-application-de-la-loi-n",
+   "kind": "decret",
+   "number": "2018-765/PRN/MF",
+   "date": "2018-11-02",
+   "title": "Décret n° 2018-765/PRN/MF du 02 novembre 2018 portant modalités d’application de — — la loi n° 2018-40 du 5 juin 2018, ue Partenariat Public-Privé",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/publications/Decret_2018_765%20PRN_MF_portant_modalites_loi_n%c2%b02018_40_sur_CPPP.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_best); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210912173521 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/publications/Decret_2018_765%20PRN_MF_portant_modalites_loi_n%c2%b02018_40_sur_CPPP.pdf"
+  },
+  {
    "id": "decrets/2018/2018-796-prn-mpe-portant-approbation-de-l-avenant-n-1-au",
    "kind": "decret",
    "number": "2018-796/PRN/MPe",
@@ -5381,6 +5481,16 @@
    "title": "Décret n° 2020-112/PRN/MF du 27 janvier 2020 précisant l’organisation ét les modalités de fonctionnement et de financement de la Cellule Nationale de Traitement des Informations Financières (CENTIF)",
    "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/publications/D%c3%a9crets_n_2020_110_111_112_113_114_PRN_MF_27_janvier%202020_CENTIF.pdf",
    "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210914173012 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/publications/D%c3%a9crets_n_2020_110_111_112_113_114_PRN_MF_27_janvier%202020_CENTIF.pdf"
+  },
+  {
+   "id": "decrets/2020/2020-114-prn-mf-portant-sur-le-gel-administratif-des-fonds-biens",
+   "kind": "decret",
+   "number": "2020-114/PRN/MF",
+   "date": "2020-01-27",
+   "title": "Décret n° 2020-114/PRN/MF du 27 janvier 2020 portant sur le gel administratif des fonds, biens et autres ressources financières ou ressources économiques dans le cadre de la Lutte contre le Blanchiment des Capitaux, le Financement du Terrorisme et le Financement de la Prolifération des Armes de Dest",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/publications/D%c3%a9crets_n_2020_110_111_112_113_114_PRN_MF_27_janvier%202020_CENTIF.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_best); scan without a text layer, read from the page images (not proofread)",
    "source_copy": "Internet Archive 20210914173012 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/publications/D%c3%a9crets_n_2020_110_111_112_113_114_PRN_MF_27_janvier%202020_CENTIF.pdf"
   },
   {
@@ -5826,6 +5936,16 @@
    "articles": 12
   },
   {
+   "id": "lois/1966/66-038-portant-loi-de-finances-pour-l-annee-budgetaire",
+   "kind": "loi",
+   "number": "66-038",
+   "date": "1966-09-14",
+   "title": "Loi n° 66-038 du 14 septembre 1966 portant loi de Finances pour l’année budgétaire 1967",
+   "source": "https://www.impots.gouv.ne/media/loi/1967.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20230728030555 capture of https://www.impots.gouv.ne/media/loi/1967.pdf"
+  },
+  {
    "id": "lois/1969/69-11-relative-au-recouvrement-des-petites-creances-civiles-et",
    "kind": "loi",
    "number": "69-11",
@@ -5897,6 +6017,16 @@
    "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF%20_%201991/JO%20N%c2%b002%201991.pdf",
    "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
    "source_copy": "Internet Archive 20210912170437 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF%20_%201991/JO%20N%c2%b002%201991.pdf"
+  },
+  {
+   "id": "lois/1990/90-27-portant-loi-de-finances-pour-l-annee-budgetaire",
+   "kind": "loi",
+   "number": "90-27",
+   "date": "1990-12-28",
+   "title": "Loi n° 90-27 du 28 décembre 1990 portant Loi de Finances pour l’année budgétaire 1991. 27 Loi n° 90-27 du 28 décembre 1990 portant Loi de Finances pour l’année budgétaire 1991",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1991/JO%20sp%c3%a9cial%20N%c2%b003%201990.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_best); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210912170448 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1991/JO%20sp%c3%a9cial%20N%c2%b003%201990.pdf"
   },
   {
    "id": "lois/1993/sn-0302-portant-regime-de-l-eau",
@@ -6413,6 +6543,16 @@
    "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/lois_de_reglement/LR2002-JO%20N%c2%b015%202005%20p733_2.pdf",
    "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
    "source_copy": "Internet Archive 20210912173222 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/lois_de_reglement/LR2002-JO%20N%c2%b015%202005%20p733_2.pdf"
+  },
+  {
+   "id": "lois/2005/2005-30-autorisant-la-ratification-du-deuxieme-protocole-a-la",
+   "kind": "loi",
+   "number": "2005-30",
+   "date": "2005-12-01",
+   "title": "Loi n° 2005-30 du 1 décembre 2005, autorisant la ratification du deuxième protocole à la Convention de la Haye de 1954 pour la protection des bicns culturels en cas de conflit armé, adopté à la Haye, le 26 mars 1999",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=56:hcme-decret-jo-n-06-2006",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_best); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210813024200 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=56:hcme-decret-jo-n-06-2006"
   },
   {
    "id": "lois/2006/2006-01-portant-loi-de-reglement-pour-l-annee-2003",
@@ -7877,6 +8017,16 @@
    "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
   },
   {
+   "id": "ordonnances/1982/82-27-portant-loi-de-finances-pour-l-annee-budgetaire",
+   "kind": "ordonnance",
+   "number": "82-27",
+   "date": "1982-10-20",
+   "title": "Ordonnance n° 82-27 du 20 octobre 1982, portant Loi de Finances: pour l’année budgétaire 1983",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/LF_1983/JO%20Special%20N%c2%b0%2005%201982.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_best); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210914155723 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/LF_1983/JO%20Special%20N%c2%b0%2005%201982.pdf"
+  },
+  {
    "id": "ordonnances/1984/84-06-portant-regime-des-associations-journal-officiel-n-06",
    "kind": "ordonnance",
    "number": "84-06",
@@ -7935,6 +8085,16 @@
    "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/LF_1987/JO%20N%c2%b013%201987.pdf",
    "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
    "source_copy": "Internet Archive 20210914155918 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/LF_1987/JO%20N%c2%b013%201987.pdf"
+  },
+  {
+   "id": "ordonnances/1989/89-013-portant-loi-de-finances-pour-l-annee-budgetaire",
+   "kind": "ordonnance",
+   "number": "89-013",
+   "date": "1989-09-21",
+   "title": "Ordonnance n° 89-013 du 21 septembre 1989 portant Loi de finances pour l’année budgétaire 1990",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/LF_1990/JO%20Special%20N%c2%b0%2004%201989.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_best); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210914160012 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/LF_1990/JO%20Special%20N%c2%b0%2004%201989.pdf"
   },
   {
    "id": "ordonnances/1992/92-011-portant-creation-d-etablissements-publics-a-caractere-administratif",
