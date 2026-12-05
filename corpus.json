@@ -5604,6 +5604,16 @@
    "source_copy": "Internet Archive 20210926190619 capture of https://www.assemblee.ne/images/Documents/Loi_modif_Constitution_Art_83.pdf"
   },
   {
+   "id": "lois/2012/2012-09-portant-loi-organique-relative-aux-lois-de-finances",
+   "kind": "loi",
+   "number": "2012-09",
+   "date": "2012-03-26",
+   "title": "Loi n° 2012-09 du 26 mars 2012, portant loi organique relative aux lois de finances",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/textes_elaboration_budget/2012josp10%20-%20Loi%20organique%20Loi%20de%20finances%20-%20PNAEPA.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210912173717 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/textes_elaboration_budget/2012josp10%20-%20Loi%20organique%20Loi%20de%20finances%20-%20PNAEPA.pdf"
+  },
+  {
    "id": "lois/2012/2012-35-determinant-l-organisation-le-fonctionnement-de-la-cour",
    "kind": "loi",
    "number": "2012-35",
@@ -5997,6 +6007,16 @@
    "record": "http://cour-constitutionnelle-niger.org/documents/Loi_revision_articles_84_et_173_de_la_Constitution_du_25_novembre_2010_Seance_de_l_Assemblee_Nle_du_06_juin_2017.pdf",
    "text_layer": "born-digital",
    "articles": 3
+  },
+  {
+   "id": "lois/2017/2017-81-portant-deuxieme-rectification-de-la-loi-n-2016",
+   "kind": "loi",
+   "number": "2017-81",
+   "date": "2017-11-21",
+   "title": "Loi n° 2017-81 du 21 novembre 2017 portant deuxième rectification de la loi n°2016-43 du 06 décembre 2016, portant loi de finances pour l’année budgétaire 2017",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/loi_des_finances_2017/TEXTE%20DE%20LOI%20LFR2_2017.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210912172957 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/loi_des_finances_2017/TEXTE%20DE%20LOI%20LFR2_2017.pdf"
   },
   {
    "id": "lois/2017/2017-82-portant-loi-de-finances-pour-l-annee-budgetaire",
