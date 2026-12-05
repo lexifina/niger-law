@@ -3177,6 +3177,16 @@
    "source_copy": "Internet Archive 20210914170443 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/archives_loi_organique/JO%20N%c2%b020%20du%2015%20Octobre%201984.pdf"
   },
   {
+   "id": "decrets/1985/85-56-pcms-mettant-fin-aux-tsmctous-haut-commissaire-de-l",
+   "kind": "decret",
+   "number": "85-56/PCMS",
+   "date": "1985-05-27",
+   "title": "Décret n° 85-56/PCMS du 27 mai 1985 mettant fin aux Tsmctous «- haut commissaire de l’Autorité du Barrage de Kandaaz",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1985/JO%20N%c2%b012%201985.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_best); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210912170302 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1985/JO%20N%c2%b012%201985.pdf"
+  },
+  {
    "id": "decrets/1985/85-61-pcms-mae-c-portant-publication-de-la-conyentionisur-la-prevention-et",
    "kind": "decret",
    "number": "85-61/PCMS/MAE/C",
@@ -5636,6 +5646,36 @@
    "articles": 78
   },
   {
+   "id": "lois/1960/60-066-modifiant-les-tarifs-de-l-impot-du-minimum",
+   "kind": "loi",
+   "number": "60.066",
+   "date": "1960-12-31",
+   "title": "Loi n° 60.066 du 31 décembre 1960 modifiant les tarifs de l'impôt du minimum fiscal",
+   "source": "https://www.impots.gouv.ne/media/loi/1961.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20230727132328 capture of https://www.impots.gouv.ne/media/loi/1961.pdf"
+  },
+  {
+   "id": "lois/1960/60-068-de-finances-pour-pexerciee-1961",
+   "kind": "loi",
+   "number": "60.068",
+   "date": "1960-12-31",
+   "title": "Loi n° 60.068 du 31 décembre 1960, de finances pour Pexerciee 1961",
+   "source": "https://www.impots.gouv.ne/media/loi/1961.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20230727132328 capture of https://www.impots.gouv.ne/media/loi/1961.pdf"
+  },
+  {
+   "id": "lois/1960/60-069-relative-au-placement-des-travailleurs",
+   "kind": "loi",
+   "number": "60.069",
+   "date": "1960-12-31",
+   "title": "Loi n° 60.069 du 31 décembre 1960 relative au placement des travailleurs",
+   "source": "https://www.impots.gouv.ne/media/loi/1961.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20230727132328 capture of https://www.impots.gouv.ne/media/loi/1961.pdf"
+  },
+  {
    "id": "lois/1960/60-28-fixant-les-modalites-de-mise-en-valeur-et-de",
    "kind": "loi",
    "number": "60-28",
@@ -7647,6 +7687,16 @@
    "source": "https://www.droit-afrique.com/uploads/Niger-LF-2020.pdf",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20240420013341 capture of https://www.droit-afrique.com/uploads/Niger-LF-2020.pdf"
+  },
+  {
+   "id": "lois/2019/2019-78-modifiant-et-completant-la-loi-n-2019-01",
+   "kind": "loi",
+   "number": "2019-78",
+   "date": "2019-12-31",
+   "title": "Loi n° 2019-78 du 31 décembre 2019 modifiant et complétant la loi n° 2019-01 du 30 avril 2019, fixant la composition, l’organisation, la compétence et la procédure à suivre devant les tribunaux de commerce et les chambres commerciales spécialisées en République du Niger",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/home/tribunal/www/uploads/documents/Modification%20de%20la%20loi%202009-01%20du%2030%20avril%202019.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_best); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210915161225 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/home/tribunal/www/uploads/documents/Modification%20de%20la%20loi%202009-01%20du%2030%20avril%202019.pdf"
   },
   {
    "id": "lois/2020/2020-027-relative-a-la-construction-et-a-l-exploitation",
