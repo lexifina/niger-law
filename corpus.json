@@ -1632,6 +1632,16 @@
    "articles": 21
   },
   {
+   "id": "decrets/1996/96-430-prn-mag-e-determinant-les-modalites-d-application-de-i-ordonnance",
+   "kind": "decret",
+   "number": "96-430/PRN/MAG/E",
+   "date": "1996-11-09",
+   "title": "Décret n° 96-430/PRN/MAG/E du 9 novembre 1996 Determinant les modalites d'application de I'ordonnance portant regime des cooperatives rurales",
+   "source": "https://faolex.fao.org/docs/pdf/ner17032.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250202173045 capture of https://faolex.fao.org/docs/pdf/ner17032.pdf"
+  },
+  {
    "id": "decrets/1996/96-460-prn-mh-e-fixant-les-modalites-de-gestion-du-fonds-d",
    "kind": "decret",
    "number": "96-460/PRN/MH/E",
@@ -3632,6 +3642,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC018297/ordonnance-n-96-052-fixant-les-redevances-a-percevoir-au-tit-ner-1996",
    "text_layer": "born-digital",
    "articles": 14
+  },
+  {
+   "id": "ordonnances/1996/96-067-portant-regime-des-cooperatives-rurales",
+   "kind": "ordonnance",
+   "number": "96-067",
+   "date": "1996-11-09",
+   "title": "Ordonnance n° 96-067 du 9 novembre 1996 portant Regime des Cooperatives Rurales",
+   "source": "https://faolex.fao.org/docs/pdf/ner17031.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250202172818 capture of https://faolex.fao.org/docs/pdf/ner17031.pdf"
   },
   {
    "id": "ordonnances/1997/97-002-portant-legislation-pharmaceutique",
