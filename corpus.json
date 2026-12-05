@@ -55,6 +55,16 @@
    "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
   },
   {
+   "id": "arretes/1985/12-mj-fixant-l-organisation-interne-et-les-sttritutions-de",
+   "kind": "arrete",
+   "number": "12/MJ",
+   "date": "1985-05-29",
+   "title": "Arrêté n° 12/MJ du 29 mai 1985 fixant l’organisation interne et les sttritutions de la Direction des Affaires judiciaires",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1985/JO%20N%c2%b012%201985.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210912170302 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1985/JO%20N%c2%b012%201985.pdf"
+  },
+  {
    "id": "arretes/1990/048-mag-el-cncr-detaillant-les-droits-d-usufruit-accordes-aux",
    "kind": "arrete",
    "number": "048/MAG/EL/CNCR",
@@ -559,6 +569,16 @@
    "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1999/JO%20N%c2%b020%201998.pdf",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20210912170559 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1999/JO%20N%c2%b020%201998.pdf"
+  },
+  {
+   "id": "arretes/1998/991-mfpt-e-les-articles-1-et-2-de-l-arrete",
+   "kind": "arrete",
+   "number": "991/MFPT/E",
+   "date": "1998-07-17",
+   "title": "Arrêté n° 991/MFPT/E du 17 juillet 1998 Les articles 1 et 2 de l’arrêté n° 668/MFPT/E du 3 juin 1997, sont rectifiés ainsi qu’il suit en ce qui concerne les indices de certains agents. Au lieu de",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/LF_1999/JO%20N%c2%b020%201998.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210914160136 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/LF_1999/JO%20N%c2%b020%201998.pdf"
   },
   {
    "id": "arretes/1999/0024-msp-mf-re-p-portant-creation-d-une-caisse-autonome-de-recouvrement",
@@ -2717,6 +2737,26 @@
    "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
   },
   {
+   "id": "decrets/1985/85-61-pcms-mae-c-portant-publication-de-la-conyentionisur-la-prevention-et",
+   "kind": "decret",
+   "number": "85-61/PCMS/MAE/C",
+   "date": "1985-06-05",
+   "title": "Décret n° 85-61/PCMS/MAE/C du 5 juin 1985 portant publication de la Conyentionisur la prévention et;la répression. des infractions: contre les personnes jouissant d'une; protection internationale-y: compris les.agents diplomatiques, adoptée par l’Assemblée, Générale des; Nations-Unies :le, 14 Décemb",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1985/JO%20N%c2%b012%201985.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210912170302 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1985/JO%20N%c2%b012%201985.pdf"
+  },
+  {
+   "id": "decrets/1985/85-62-pcms-iaae-c-portant-publication-des-conventions-et-recomsaandations-adoptees-aux",
+   "kind": "decret",
+   "number": "85-62/PCMS/IAAE/C",
+   "date": "1985-06-06",
+   "title": "Décret n° 85-62/PCMS/IAAE/C du 6 juin 1985 portant publication des conventions et recomsaandations adoptées aux 67° et 68° sessions de la Conférence internationale du Travail",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1985/JO%20N%c2%b012%201985.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210912170302 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1985/JO%20N%c2%b012%201985.pdf"
+  },
+  {
    "id": "decrets/1987/87-076-pcms-mi-mae-c-reglementant-les-conditions-d-entree-et-de-sejour",
    "kind": "decret",
    "number": "87-076/PCMS/MI/MAE/C",
@@ -4013,6 +4053,16 @@
    "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
   },
   {
+   "id": "decrets/2014/2014-127-prn-pm-completant-le-decret-n-569-prn-pm-du",
+   "kind": "decret",
+   "number": "2014-127 /PRN/PM",
+   "date": "2014-02-26",
+   "title": "Décret n° 2014-127 /PRN/PM du 26 février 2014 complétant le décret N° 569/PRN/PM du 20 décembre 2013 portant code des marchés publics et des délégations de service public et déterminant les fautes et les sanctions applicables en matière de marchés publics et des délégations de service public",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/autres-publications/Recueil%20des%20textes%20%20-%20UEMOA.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210914171140 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/autres-publications/Recueil%20des%20textes%20%20-%20UEMOA.pdf"
+  },
+  {
    "id": "decrets/2014/2014-136-prn-misp-fixant-les-modalites-de-fonctionnement-du-fonds",
    "kind": "decret",
    "number": "2014-136/PRN/MISP",
@@ -4150,6 +4200,26 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC209845/decret-n-2016-641-prn-pm-du-1er-decembre-2016-portant-code-d-ner-2016",
    "text_layer": "publisher-ocr",
    "articles": 199
+  },
+  {
+   "id": "decrets/2017/2017-284-prn-mc-psp-mj-mf-pertant-modification-du-decret-n-2014-503-prn",
+   "kind": "decret",
+   "number": "2017-284/PRN/MC/PSP/MJ/MF",
+   "date": "2017-04-13",
+   "title": "Décret n° 2017-284/PRN/MC/PSP/MJ/MF du 13 avril 2017, pertant modification du décret n° 2014-503/PRN/MC/PSP/ MJ du 31 juillet 2014, portant application des dispositions des articles 10, 11, 311, 313 et 314 de ï'Acte uniforme relatif au droit des sociétés commerciales et du groupement d'intérêt écono",
+   "source": "http://www.droit-afrique.com:80/uploads/Niger-Loi-2017-27-bail-emphyteotique.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20170821211308 capture of http://www.droit-afrique.com:80/uploads/Niger-Loi-2017-27-bail-emphyteotique.pdf"
+  },
+  {
+   "id": "decrets/2017/2017-300-prn-mf-modifiant-le-decret-n-447-prn-pm-sgg",
+   "kind": "decret",
+   "number": "2017-300/PRN/MF",
+   "date": "2017-04-27",
+   "title": "Décret n° 2017-300/PRN/MF du 27 avril 2017 modifiant le décret n 447/PRN/PM/SGG du 11 août 2016 portant création de l’ Agence Judiciaire de l'Etat en abrégé",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/images/decrets/aje/Decret_2017_300_PRN_MF.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210912151324 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/images/decrets/aje/Decret_2017_300_PRN_MF.pdf"
   },
   {
    "id": "decrets/2017/2017-302-prn-mdh-fixant-les-modalites-d-etablissement-et-de",
@@ -4400,6 +4470,16 @@
    "articles": 16
   },
   {
+   "id": "decrets/2018/2018-659-prn-mpe-fixant-les-modalites-d-application-de-la-loi",
+   "kind": "decret",
+   "number": "2018-659/PRN/MPE",
+   "date": "2018-09-25",
+   "title": "Décret n° 2018-659/PRN/MPE du 25 septembre 2018 fixant les modalités d'application de la loi n° 2017-63 du 14 août 2017 portant code pétrolier",
+   "source": "http://www.petrole.gouv.ne/uploads/documents/2018-09-25-decret-application-Code-Petrolier-2017.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": null
+  },
+  {
    "id": "decrets/2018/2018-742-prn-m-e",
    "kind": "decret",
    "number": "2018-742/PRN/M/E",
@@ -4409,6 +4489,16 @@
    "record": "http://www.arse.gouv.ne/images/textes/Decrets/nouvotext/DPNE%20-%20Annexe%20au%20d%C3%A9cret%202018-742%20du%2019%20oct.-2018.pdf",
    "text_layer": "born-digital",
    "articles": 0
+  },
+  {
+   "id": "decrets/2018/2018-796-prn-mpe-portant-approbation-de-l-avenant-n-1-au",
+   "kind": "decret",
+   "number": "2018-796/PRN/MPe",
+   "date": "2018-11-15",
+   "title": "Décret n° 2018-796/PRN/MPe du 15 novembre 2018 portant approbation de l’Avenant n°1 au Contrat de Partage de Production (CPP) relatif au Bloc KAFRA",
+   "source": "http://www.petrole.gouv.ne/uploads/documents/Decret-d_approvation-avenant-n1-CPP-KAFRA.PDF",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": null
   },
   {
    "id": "decrets/2019/2019-027-prn-mesu-dd-portant-modalites-dapplication-de-la-loi-n-2018",
@@ -4440,6 +4530,16 @@
    "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "decrets/2019/2019-462-prn-me-portant-adoption-du-code-de-reseaux-d-electricite",
+   "kind": "decret",
+   "number": "2019-462/PRN/ME",
+   "date": "2019-08-23",
+   "title": "Décret n° 2019-462/PRN/ME du 23 août 2019 portant adoption du Code de réseaux d'électricité au Niger",
+   "source": "http://www.arse.gouv.ne/images/textes/Decrets/nouvotext/D%C3%A9cret%20Code%20de%20r%C3%A9seaux%5B576%5D.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": null
   },
   {
    "id": "decrets/2019/2019-463-prn-mi-sp-d-acr-fixant-les-modalites-d-application-de-la-loi",
@@ -5127,6 +5227,16 @@
    "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
   },
   {
+   "id": "lois/2001/2001-27-portant-loi-de-finances-pour-l-annee-budgetaire",
+   "kind": "loi",
+   "number": "2001-27",
+   "date": "2001-12-12",
+   "title": "Loi n° 2001-27 du 12 décembre 2001, portant Loi de finances pour l’année budgétaire 2002",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/loi_des_finances_2002/JO%20sp%c3%a9cial%20N%c2%b011%202001.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210914171358 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/loi_des_finances_2002/JO%20sp%c3%a9cial%20N%c2%b011%202001.pdf"
+  },
+  {
    "id": "lois/2001/2001-32-portant-orientation-de-la-politique-d-amenagement",
    "kind": "loi",
    "number": "2001-32",
@@ -5428,6 +5538,16 @@
    "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
   },
   {
+   "id": "lois/2007/2007-27-portant-loi-de-reglement-pour-l-annee-2005",
+   "kind": "loi",
+   "number": "2007-27",
+   "date": "2007-12-03",
+   "title": "Loi n° 2007-27 du 03 décembre 2007 portant loi de règlement pour l’année 2005",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/lois_de_reglement/LR2005-JO%20special%20N%c2%b016%202007.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210912173238 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/lois_de_reglement/LR2005-JO%20special%20N%c2%b016%202007.pdf"
+  },
+  {
    "id": "lois/2007/2007-30-portant-regime-de-l-etat-civil-au-niger",
    "kind": "loi",
    "number": "2007-30",
@@ -5490,6 +5610,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC201983/loi-n-2008-42-du-31-juillet-2008-relative-a-l-organisation-e-ner-2008",
    "text_layer": "born-digital",
    "articles": 23
+  },
+  {
+   "id": "lois/2008/2008-48-portant-loi-de-finances-pour-l-annee-budgetaire",
+   "kind": "loi",
+   "number": "2008-48",
+   "date": "2008-11-24",
+   "title": "Loi n° 2008-48 du 24 novembre 2008 portant loi de finances pour l’année budgétaire 2009",
+   "source": "https://www.droit-afrique.com/upload/doc/niger/Niger-LF-2009.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20240906175142 capture of https://www.droit-afrique.com/upload/doc/niger/Niger-LF-2009.pdf"
   },
   {
    "id": "lois/2011/2011-01-modifiant-et-completant-lordonnance-n-2010-96-du",
@@ -5665,6 +5795,16 @@
    "source_copy": "Internet Archive 20210908211515 capture of http://www.agriculture.gouv.ne/Old/images/sym404/root/dossier/cndh/www/docs/Documents/JORN-Sp-20-CNDH.pdf"
   },
   {
+   "id": "lois/2012/2012-64-portent-loi-de-finances-pour-l-annee-budgetaire",
+   "kind": "loi",
+   "number": "2012-64",
+   "date": "2012-12-20",
+   "title": "Loi n° 2012-64 du 20 décembre 2012, portent loi de finances pour l’année budgétaire 2013",
+   "source": "https://www.droit-afrique.com/upload/doc/niger/Niger-LF-2013.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20240906164848 capture of https://www.droit-afrique.com/upload/doc/niger/Niger-LF-2013.pdf"
+  },
+  {
    "id": "lois/2013/2013-02-determinant-la-composition-l-organisation-les",
    "kind": "loi",
    "number": "2013-02",
@@ -5684,6 +5824,16 @@
    "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "lois/2013/2013-24-portant-creation-d-un-etablissemen-public-a-caractere",
+   "kind": "loi",
+   "number": "2013-24",
+   "date": "2013-05-06",
+   "title": "Loi n° 2013-24 du 06 mai 2013 POrtant création d'un Établissemen: Public à caractère Administratif dénommé « Agence Nigérienne de Promotion de l'Éiectrification en milieu Rural (ANPER) »",
+   "source": "http://www.arse.gouv.ne/images/textes/Lois/Loi-2013-24_20130506_Cr%C3%A9ation%20ANPER.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": null
   },
   {
    "id": "lois/2013/2013-25-portant-premiere-rectification-de-la-loi-n-2012",
@@ -5706,6 +5856,26 @@
    "source_copy": "Internet Archive 20240906153806 capture of https://www.droit-afrique.com/upload/doc/niger/Niger-LF-2014.pdf"
   },
   {
+   "id": "lois/2014/2014-06-modifiant-et-completant-la-loi-n-2007-01",
+   "kind": "loi",
+   "number": "2014-06",
+   "date": "2014-04-16",
+   "title": "Loi n° 2014-06 du 16 avril 2014, modifiant et complétant la loi n° 2007-01 du 31 janvier 2007 portant Code pétrolier",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/DIRECTIVES-UEMOA/Loi%202014_07_Code%20de%20transparence%20GFP.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210912165911 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/DIRECTIVES-UEMOA/Loi%202014_07_Code%20de%20transparence%20GFP.pdf"
+  },
+  {
+   "id": "lois/2014/2014-07-portant-adoption-du-code-de-transparence-dans-la",
+   "kind": "loi",
+   "number": "2014-07",
+   "date": "2014-04-16",
+   "title": "Loi n° 2014-07 du 16 avril 2014, portant adoption du Code de transparence dans la gestion des finances publiques au sein de l'UEMOA",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/DIRECTIVES-UEMOA/Loi%202014_07_Code%20de%20transparence%20GFP.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210912165911 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/DIRECTIVES-UEMOA/Loi%202014_07_Code%20de%20transparence%20GFP.pdf"
+  },
+  {
    "id": "lois/2014/2014-09-portant-code-des-investissements-en-republique-du",
    "kind": "loi",
    "number": "2014-09",
@@ -5715,6 +5885,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC158555/loi-n-2014-09-du-16-avril-2014-portant-code-des-investisseme-ner-2014",
    "text_layer": "born-digital",
    "articles": 52
+  },
+  {
+   "id": "lois/2014/2014-11-reglementant-le-raffinage-l-importation-l-exportation-le",
+   "kind": "loi",
+   "number": "2014-11",
+   "date": "2014-04-16",
+   "title": "Loi n° 2014-11 du 16 avril 2014 règlementant le raffinage, l’importation, l’exportation, le stockage, le transport massif, la distribution et la commercialisation des hydrocarbures et des produits dérivés. la Constitution du 25 novembre 2010",
+   "source": "http://www.petrole.gouv.ne/uploads/documents/loiaval.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": null
   },
   {
    "id": "lois/2014/2014-50-relative-au-taux-de-l-interet-legal-jo",
@@ -5779,6 +5959,16 @@
    "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
   },
   {
+   "id": "lois/2014/2014-73-portant-loi-de-finances-pour-l-annee-budgetaire",
+   "kind": "loi",
+   "number": "2014-73",
+   "date": "2014-12-04",
+   "title": "Loi n° 2014-73 du 04 décembre 2014 portant loi de finances pour l'année budgétaire 2015",
+   "source": "http://www.droit-afrique.com:80/upload/doc/niger/Niger-LF-2015.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20191101052829 capture of http://www.droit-afrique.com:80/upload/doc/niger/Niger-LF-2015.pdf"
+  },
+  {
    "id": "lois/2014/2014-79-portant-reglementation-des-bureaux-d-informations-sur-le",
    "kind": "loi",
    "number": "2014-79",
@@ -5808,6 +5998,36 @@
    "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "lois/2015/2015-03-portant-loi-de-regle",
+   "kind": "loi",
+   "number": "2015-03",
+   "date": "2015-01-26",
+   "title": "Loi n° 2015-03 du 26 janvier 2015, portant loi de règle",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/lois_de_reglement/Loi_n_2015_03.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210912173300 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/lois_de_reglement/Loi_n_2015_03.pdf"
+  },
+  {
+   "id": "lois/2015/2015-04-portant-loi-de-reglement-pour-l-annee-2011",
+   "kind": "loi",
+   "number": "2015-04",
+   "date": "2015-01-26",
+   "title": "Loi n° 2015-04 du 26 janvier 2015 portant loi de règlement pour l’année 2011",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/lois_de_reglement/Loi_n_2015_04.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210912173312 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/lois_de_reglement/Loi_n_2015_04.pdf"
+  },
+  {
+   "id": "lois/2015/2015-08-fixant-l-organisation-la-competence-la-procedure-a",
+   "kind": "loi",
+   "number": "2015-08",
+   "date": "2015-04-10",
+   "title": "Loi n° 2015-08 du 10 avril 2015, fixant l'organisation, la compétence, la procédure à suivre et le fonctionnement des tribunaux de commerce en République du Niger",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/tribunal/www/uploads/documents/Journal.Officiel_SPECIAL_N_09_DU_06_MAI_2015.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210913123643 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/tribunal/www/uploads/documents/Journal.Officiel_SPECIAL_N_09_DU_06_MAI_2015.pdf"
   },
   {
    "id": "lois/2015/2015-23-portant-code-de-procedure-civile",
@@ -5841,6 +6061,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC175085/loi-n-2015-35-du-26-mai-2015-relative-a-la-protection-des-ve-ner-2015",
    "text_layer": "publisher-ocr",
    "articles": 28
+  },
+  {
+   "id": "lois/2015/2015-38-portant-premiere-rectification-de-la-loi-n-2014",
+   "kind": "loi",
+   "number": "2015-38",
+   "date": "2015-05-27",
+   "title": "Loi n° 2015-38 du 27 mai 2015 portant première rectification de la loi n° 2014-73 du 04 décembre 2014, portant loi de finances pour l'année budgétaire 2015",
+   "source": "http://www.agriculture.gouv.ne/Old/images/sym404/root/dossier/impots/www_s/media/Loi%20de%20Finances%202015%20rectificative.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210909035336 capture of http://www.agriculture.gouv.ne/Old/images/sym404/root/dossier/impots/www_s/media/Loi%20de%20Finances%202015%20rectificative.pdf"
   },
   {
    "id": "lois/2015/2015-48-portant-loi-de-finances-pour-l-annee-budgetaire",
@@ -5893,6 +6123,16 @@
    "source": "http://www.droit-afrique.com/uploads/Niger-LF-2016-rectificative.pdf",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20170813140748 capture of http://www.droit-afrique.com/uploads/Niger-LF-2016-rectificative.pdf"
+  },
+  {
+   "id": "lois/2016/2016-28-portant-loi-de-reglement-pour-l-annee-2013",
+   "kind": "loi",
+   "number": "2016-28",
+   "date": "2016-06-29",
+   "title": "Loi n° 2016-28 du 29 juin 2016 portant loi de règlement pour l’année 2013",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/lois_de_reglement/Loi_n_2016_28.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210912173333 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/lois_de_reglement/Loi_n_2016_28.pdf"
   },
   {
    "id": "lois/2016/2016-33-relative-a-la-lutte-contre-le-blanchiment-des",
@@ -5986,6 +6226,16 @@
    "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
   },
   {
+   "id": "lois/2017/2017-26-modifiant-et-completant-la-loi-n-2015-08",
+   "kind": "loi",
+   "number": "2017-26",
+   "date": "2017-04-28",
+   "title": "Loi n° 2017-26 du 28 avril 2017, modifiant et complétant la loi n° 2015-08 du 10 avril 2015, fixant l'organisation, la compétence, la procédure à suivre et le fonctionnement des tribunaux de commerce en République du Niger",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/tribunal/www_old/uploads/documents_old/LOI%202017-26%20MODIFIANT%20LOI%202015-O8..pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210913150021 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/tribunal/www_old/uploads/documents_old/LOI%202017-26%20MODIFIANT%20LOI%202015-O8..pdf"
+  },
+  {
    "id": "lois/2017/2017-27-portant-bail-emphyteotique",
    "kind": "loi",
    "number": "2017-27",
@@ -5995,6 +6245,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC169345/loi-n-2017-27-du-28-avril-2017-portant-bail-emphyteotique-ner-2017",
    "text_layer": "publisher-ocr",
    "articles": 14
+  },
+  {
+   "id": "lois/2017/2017-38-portant-loi-de-reglement-pour-l-annee-2015",
+   "kind": "loi",
+   "number": "2017-38",
+   "date": "2017-05-22",
+   "title": "Loi n° 2017-38 du 22 mai 2017, portant loi de règlement pour l'année 2015",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/lois_de_reglement/Loi-n-2017-38-du-22-mai-2017-portant-loi-de-r%c3%a8glement-pour-l-ann%c3%a9e-2015.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210914172738 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/lois_de_reglement/Loi-n-2017-38-du-22-mai-2017-portant-loi-de-r%c3%a8glement-pour-l-ann%c3%a9e-2015.pdf"
   },
   {
    "id": "lois/2017/2017-50-portant-revision-des-articles-47-48-53-59-85-et",
@@ -6078,6 +6338,26 @@
    "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "lois/2018/2018-26-modifiant-et-completant-la-loi-n-2015-08",
+   "kind": "loi",
+   "number": "2018-26",
+   "date": "2018-04-27",
+   "title": "Loi n° 2018-26 du 27 avril 2018 modifiant et complétant la loi n° 2015-08 du 10 avril 2015 fixant l’organisation, la compétence, la procédure à suivre et le fonctionnement des Tribunaux de Commerce en République du Niger",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/tribunal/www/uploads/documents/Loi%20N%c2%b02018%2026%20du%2027%20avril%202018.%20Renvois.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210913130342 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/tribunal/www/uploads/documents/Loi%20N%c2%b02018%2026%20du%2027%20avril%202018.%20Renvois.pdf"
+  },
+  {
+   "id": "lois/2018/2018-27-modifiant-et-completant-la-loi-n-2018-08",
+   "kind": "loi",
+   "number": "2018-27",
+   "date": "2018-04-27",
+   "title": "Loi n° 2018-27 du 27 avril 2018 modifiant et complétant la loi n° 2018-08 du 30 mars 2018 relative aux procédures de règlement des petits litiges en matière commerciale et civile en",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/tribunal/www/uploads/documents/Loi%20Rectificative%20N%c2%b02018%2027%20du%2027%20avril%202018.%20Petits%20%20Litiges.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210913130355 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/tribunal/www/uploads/documents/Loi%20Rectificative%20N%c2%b02018%2027%20du%2027%20avril%202018.%20Petits%20%20Litiges.pdf"
   },
   {
    "id": "lois/2018/2018-28-determinant-les-principes-fondamentaux-de",
@@ -6196,6 +6476,16 @@
    "articles": 146
   },
   {
+   "id": "lois/2019/2019-28-determinant-les-modalites-du-libre-exercice-du-culte",
+   "kind": "loi",
+   "number": "2019-28",
+   "date": "2019-07-01",
+   "title": "Loi n° 2019-28 du 1er juillet 2019 déterminant les modalités du libre exercice du culte en République du Niger",
+   "source": "http://www.interieur.gouv.ne/wp-content/uploads/2022/10/LOI-2019-28-liberte-de-Culte-au-Niger.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20230527205104 capture of http://www.interieur.gouv.ne/wp-content/uploads/2022/10/LOI-2019-28-liberte-de-Culte-au-Niger.pdf"
+  },
+  {
    "id": "lois/2019/2019-29-portant-regime-de-l-etat-civil-au-niger",
    "kind": "loi",
    "number": "2019-29",
@@ -6259,6 +6549,16 @@
    "articles": 2
   },
   {
+   "id": "lois/2019/2019-72-portant-deuxieme-rectification-de-la-loi-n-2018",
+   "kind": "loi",
+   "number": "2019-72",
+   "date": "2019-12-24",
+   "title": "Loi n° 2019-72 du 24 décembre 2019 portant deuxième rectification de la loi n°2018-79 du 17 décembre 2018 portant loi de finances pour l’année budgétaire 2019............................................................................... 956 Annexe : Détail des crédits ouverts",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/loi_des_finances_2019/Loi%20n%c2%b02019-72%20du%2024%20d%c3%a9cembre%202019%20portant%20deuxi%c3%a8me%20rectification%20de%20la%20loi%20n%c2%b02018-79%20du%2017%20d%c3%a9cembre%202018%20portant%20loi%20de%20finances%20pour%20l%e2%80%99ann%c3%a9e%20budg%c3%a9taire%202019.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210914172129 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/loi_des_finances_2019/Loi%20n%c2%b02019-72%20du%2024%20d%c3%a9cembre%202019%20portant%20deuxi%c3%a8me%20rectification%20de%20la%20loi%20n%c2%b02018-79%20du%2017%20d%c3%a9cembre%202018%20portant%20loi%20de%20finances%20pour%20l%e2%80%99ann%c3%a9e%20budg%c3%a9taire%202019.pdf"
+  },
+  {
    "id": "lois/2019/2019-76-portant-loi-de-finances-pour-l-annee-2020",
    "kind": "loi",
    "number": "2019-76",
@@ -6278,6 +6578,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC215186/loi-n-2020-03-du-06-mai-2020-portant-repression-des-infracti-ner-2020",
    "text_layer": "publisher-ocr",
    "articles": 10
+  },
+  {
+   "id": "lois/2020/2020-060-modifiant-et-completant-la-loi-n-2015-58",
+   "kind": "loi",
+   "number": "2020-060",
+   "date": "2020-11-25",
+   "title": "Loi n° 2020-060 du 25 novembre 2020 modifiant et complétant la loi n° 2015-58 du 02 décembre 2015, portant création, missions, organisation et fonctionnement d° une Autorité Administrative Indépendante dénommée : « Autorité de Régulation du Secteur de l’Energie(ARSE) »",
+   "source": "https://www.arse.ne/wp-content/uploads/2024/10/Scan-LOI-No-2020-60-du-25-Novembre-2020-Modifiant-loi-no-2015.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": null
   },
   {
    "id": "lois/2021/2021-003-portant-regime-de-la-peche-et-de-laquaculture-au",
@@ -6405,6 +6715,16 @@
    "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
+   "id": "ordonnances/1985/85-15-instituant-une-obligation-d-assurance-en-matiere-de",
+   "kind": "ordonnance",
+   "number": "85-15",
+   "date": "1985-05-23",
+   "title": "Ordonnance n° 85-15 du 23 mai 1985 instituant une obligation d'assurance en matière de facultés à importation",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1985/JO%20N%c2%b012%201985.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210912170302 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/LF_1985/JO%20N%c2%b012%201985.pdf"
   },
   {
    "id": "ordonnances/1992/92-011-portant-creation-d-etablissements-publics-a-caractere-administratif",
@@ -6850,6 +7170,16 @@
    "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
   },
   {
+   "id": "ordonnances/2010/2010-88-instituant-une-charte-des-petites-et-moyennes-entreprises",
+   "kind": "ordonnance",
+   "number": "2010-88",
+   "date": "2010-12-16",
+   "title": "Ordonnance n° 2010-88 du 16 décembre 2010 instituant une Charte des Petites et Moyennes Entreprises du Niger",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/home/arse/www/images/doing%20business/ordonnance%202018%2088.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210913203943 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/home/arse/www/images/doing%20business/ordonnance%202018%2088.pdf"
+  },
+  {
    "id": "ordonnances/2010/2010-95-portant-sur-le-droit-d-auteur-les-droits",
    "kind": "ordonnance",
    "number": "2010-95",
@@ -6890,6 +7220,36 @@
    "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "ordonnances/2022/2022-04-portant-modification-de-la-loi-n-2018-45",
+   "kind": "ordonnance",
+   "number": "2022-04",
+   "date": "2022-01-13",
+   "title": "Ordonnance n° 2022-04 du 13 janvier 2022 portant modification de la loi n° 2018-45 du 12 juillet 2018, portant règlementation des communications électroniques au Niger",
+   "source": "https://arcep.ne/wp-content/uploads/2024/10/Ordonnance-2022_04-portant-modification-de-la-loi-2018_45-reglementation-des-communications-Electroniques-au-Niger.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": null
+  },
+  {
+   "id": "ordonnances/2023/2023-18-modifiant-et-completant-l-ordonnance-n-2033-13",
+   "kind": "ordonnance",
+   "number": "2023-18",
+   "date": "2023-12-21",
+   "title": "Ordonnance n° 2023-18 du 21 décembre 2023 modifiant et complétant l’ordonnance n° 2033-13 du 11 octobre 2023, Portant création d’un Fonds de Solidarité pour la Sauvegarde de Ja Patrie",
+   "source": "https://arcep.ne/wp-content/uploads/2024/10/Ordonnance-FSSP-2023-18-fonds-de-solidarite-pour-la-sauvegarde-de-la-patrie.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": null
+  },
+  {
+   "id": "ordonnances/2024/2024-02-portant-modification-de-la-loi-n-2018-47",
+   "kind": "ordonnance",
+   "number": "2024-02",
+   "date": "2024-02-08",
+   "title": "Ordonnance n° 2024-02 du 08 février 2024 Portant modification de la loi n° 2018-47 portant création, Organisation et fonctionnement de Autorité de Régulation des Communications Electroniques et de la Poste (ARCEP)",
+   "source": "https://www.arcep.ne/uploads/documents/ordonnance_2024-02_new.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20240223151003 capture of https://www.arcep.ne/uploads/documents/ordonnance_2024-02_new.pdf"
   },
   {
    "id": "ordonnances/2024/2024-59-portant-loi-de-finances-pour-lannee-budgetaire",
