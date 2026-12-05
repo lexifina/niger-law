@@ -6078,6 +6078,36 @@
    "articles": 14
   },
   {
+   "id": "lois/1971/71-39-portant-loi-des-finances-pour-l-annee-budgetaire",
+   "kind": "loi",
+   "number": "71-39",
+   "date": "1971-09-28",
+   "title": "Loi n° 71-39 du 28 septembre 1971 Portant loi des finances pour l'année budgétaire 1972",
+   "source": "https://www.impots.gouv.ne/media/loi/1972.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20230728231223 capture of https://www.impots.gouv.ne/media/loi/1972.pdf"
+  },
+  {
+   "id": "lois/1972/72-22-portant-joi-de-finances-pour-l-annee-budgetaire",
+   "kind": "loi",
+   "number": "72-22",
+   "date": "1972-09-30",
+   "title": "Loi n° 72-22 du 30 septembre 1972 portant Joi de Finances pour l’année budgétaire 1973",
+   "source": "https://www.impots.gouv.ne/media/loi/1973.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20230728050956 capture of https://www.impots.gouv.ne/media/loi/1973.pdf"
+  },
+  {
+   "id": "lois/1973/73-29-portant-loi-des-finances-pour-l-annee-budgetaire",
+   "kind": "loi",
+   "number": "73-29",
+   "date": "1973-10-04",
+   "title": "Loi n° 73-29 du 4 octobre 1973 portant loi des Finances pour l'année budgétaire 1974",
+   "source": "https://www.impots.gouv.ne/media/loi/1974.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20230728224322 capture of https://www.impots.gouv.ne/media/loi/1974.pdf"
+  },
+  {
    "id": "lois/1974/74-7-fixant-le-regime-forestier",
    "kind": "loi",
    "number": "74-7",
@@ -8095,6 +8125,16 @@
    "source": "https://faolex.fao.org/docs/pdf/Ner2293.pdf",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20250129211223 capture of https://faolex.fao.org/docs/pdf/Ner2293.pdf"
+  },
+  {
+   "id": "ordonnances/1974/74-24-portant-loi-de-finances-pour-l-annee-budgetaire",
+   "kind": "ordonnance",
+   "number": "74-24",
+   "date": "1974-10-05",
+   "title": "Ordonnance n° 74-24 du 5 octobre 1974 portant loi de finances pour l'année budgétaire 1975",
+   "source": "https://www.impots.gouv.ne/media/loi/1975.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20230727203917 capture of https://www.impots.gouv.ne/media/loi/1975.pdf"
   },
   {
    "id": "ordonnances/1976/76-11-autorisant-les-autopsies-les-dissections-et-les-prelevements",
