@@ -4,6 +4,26 @@
  "generated_from": "runner state",
  "acts": [
   {
+   "id": "arretes/1962/62-127-mts-fixant-le-tarif-de-remboursement-de-la-journee",
+   "kind": "arrete",
+   "number": "62-127/mts",
+   "date": "1962-05-26",
+   "title": "Arrêté n° 62-127/mts du 26 mai 1962 fixant le tarif de remboursement de la journee d’hospitalisation dans les hopitaux de la republique du niger (journal officiel 15 juin 1962)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1972/005-sesp-mfpt-mfasn-fixant-les-conditions-d-exercice-de-medecine-du",
+   "kind": "arrete",
+   "number": "005/sesp/mfpt/mfasn",
+   "date": "1972-03-16",
+   "title": "Arrêté n° 005/sesp/mfpt/mfasn du 16 mars 1972 fixant les conditions d’exercice de medecine du travail pour les entreprises ne disposant pas d’un personnel medical a plein temps. (journal officiel du 1er avril 1972) le secretaire d’etat a la sante publique",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
    "id": "arretes/1974/22-fixant-les-quantites-minimales-a-considerer-a-l",
    "kind": "arrete",
    "number": "22",
@@ -13,6 +33,26 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC018296/arrete-n-22-du-4-juin-1974-fixant-les-quantites-minimales-a-ner-1974",
    "text_layer": "born-digital",
    "articles": 6
+  },
+  {
+   "id": "arretes/1980/003-msp-as-portant-reglement-interieur-de",
+   "kind": "arrete",
+   "number": "003/msp/as",
+   "date": "1980-03-08",
+   "title": "Arrêté n° 003/msp/as du 8 mars 1980 portant règlement intérieur de",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1981/001-msp-as-mes-r-uni-portant-reglementation-des-activites-des-etudiants-en-medecine",
+   "kind": "arrete",
+   "number": "001/msp/as/mes/r/uni",
+   "date": "1981-01-08",
+   "title": "Arrêté n° 001/msp/as/mes/r/uni du 08 janvier 1981 portant reglementation des activites des etudiants en medecine en stage a l’hopital de niamey et dans les autres etablissements sanitaires du pays. (journal officiel du 1er février 1981) dispositions générales communes aux stages et gardes",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
   },
   {
    "id": "arretes/1990/048-mag-el-cncr-detaillant-les-droits-d-usufruit-accordes-aux",
@@ -26,6 +66,16 @@
    "articles": 7
   },
   {
+   "id": "arretes/1992/058-men-r-uni-fixant-l-organisation-le-fonctionnement-et-les-dispositions",
+   "kind": "arrete",
+   "number": "058/men/r/uni",
+   "date": "1992-03-18",
+   "title": "Arrêté n° 058/men/r/uni du 18 mars 1992 fixant l’organisation, le fonctionnement et les dispositions propres a la faculte des sciences de la sante",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
    "id": "arretes/1993/09-mhe-de-portant-tarification-des-redevances-percues-a-l",
    "kind": "arrete",
    "number": "09/MHE/DE",
@@ -37,6 +87,26 @@
    "articles": 15
   },
   {
+   "id": "arretes/1995/0072-msp-cab-portant-creation-et-attributions-d-un-centre-national",
+   "kind": "arrete",
+   "number": "0072/msp/cab",
+   "date": "1995-06-13",
+   "title": "Arrêté n° 0072/msp/cab du 13 juin 1995 portant création et attributions d’un centre national de santé de la reproduction (cnsr)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1995/051-mdi-cat-msp-mfp-determinant-les-conditions-de-production-d-importation-et",
+   "kind": "arrete",
+   "number": "051/mdi/cat/msp/mfp",
+   "date": "1995-10-04",
+   "title": "Arrêté n° 051/mdi/cat/msp/mfp du 04 octobre 1995 determinant les conditions de production d’importation et de commercialisation du sel iode au niger",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
    "id": "arretes/1995/76-mme-e-dm-portant-modalites-de-liquidation-et-de",
    "kind": "arrete",
    "number": "76/MME/E/DM",
@@ -46,6 +116,26 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC190572/arrete-n-76-mme-e-dm-du-12-septembre-1995-portant-modalites-ner-1995",
    "text_layer": "born-digital",
    "articles": 11
+  },
+  {
+   "id": "arretes/1996/0069-msp-portant-creation-organisation-et-attributions-du-district-sanitaire",
+   "kind": "arrete",
+   "number": "0069/msp",
+   "date": "1996-06-03",
+   "title": "Arrêté n° 0069/msp du 03 juin 1996 portant creation, organisation et attributions du district sanitaire (journal officiel du 1er juillet 1996)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1996/071-msp-dphl-instituant-les-criteres-et-conditions-relatives-aux-dons",
+   "kind": "arrete",
+   "number": "071/msp/dphl",
+   "date": "1996-06-03",
+   "title": "Arrêté n° 071/msp/dphl du 03 juin 1996, instituant les criteres et conditions relatives aux dons en medicaments et materiel medicochirurgical (jo du 1er juillet 1996)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
   },
   {
    "id": "arretes/1996/335mag-el-dpv-fixant-les-conditions-de-delivrance-et-d-emploi",
@@ -81,6 +171,306 @@
    "articles": 11
   },
   {
+   "id": "arretes/1998/00215-msp-dsf-portant-reglementation-de-la-commercialisation-des-substituts-du",
+   "kind": "arrete",
+   "number": "00215/msp/dsf",
+   "date": "1998-07-27",
+   "title": "Arrêté n° 00215/msp/dsf du 27 juillet 1998 portant reglementation de la commercialisation des substituts du lait maternel",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1998/00223-msp-dphl-portant-creation-attributions-et-organisation-du-reseau-national",
+   "kind": "arrete",
+   "number": "00223/msp/dphl",
+   "date": "1998-08-06",
+   "title": "Arrêté n° 00223/msp/dphl du 06 aout 1998 portant creation, attributions et organisation du reseau national de laboratoires pour la confirmation rapide des epidemies",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1998/0048-msp-dphl-fixant-les-modalites-de-verification-et-de-controle",
+   "kind": "arrete",
+   "number": "0048/msp/dphl",
+   "date": "1998-02-23",
+   "title": "Arrêté n° 0048/msp/dphl du 23 fevrier 1998 fixant les modalites de verification et de contrôle des thermometres medicaux, biberons, tetines et sucettes(jo n°9 du 1er mai 1998, p.372)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1998/0050-msp-dphl-fixant-les-moyens-de-publicite-des-produits-pharmaceutiques",
+   "kind": "arrete",
+   "number": "0050/msp/dphl",
+   "date": "1998-02-23",
+   "title": "Arrêté n° 0050/msp/dphl du 23 fevrier 1998 fixant les moyens de publicite des produits pharmaceutiques(jo n°9 du 1er mai 1998, p.374)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1998/0051-msp-dphl-determinant-les-elements-constitutifs-de-la-demande-d",
+   "kind": "arrete",
+   "number": "0051/msp/dphl",
+   "date": "1998-02-23",
+   "title": "Arrêté n° 0051/msp/dphl du 23 fevrier 1998 determinant les elements constitutifs de la demande d’autorisation d’exercice a titre prive de la profession de pharmacien (jo n°9 du 1er mai 1998, p.374)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1998/0052-msp-dphl-etablissant-la-liste-et-les-modalites-de-delivrance",
+   "kind": "arrete",
+   "number": "0052/msp/dphl",
+   "date": "1998-02-23",
+   "title": "Arrêté n° 0052/msp/dphl du 23 fevrier 1998 etablissant la liste et les modalites de delivrance des substances et objets susceptibles de provoquer l’avortement (jo n°9 du 1er mai 1998, p.375)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1998/0053-msp-dphl-fixant-les-conditions-de-substitution-des-medicaments-par",
+   "kind": "arrete",
+   "number": "0053/msp/dphl",
+   "date": "1998-02-23",
+   "title": "Arrêté n° 0053/msp/dphl du 23 fevrier 1998 fixant les conditions de substitution des medicaments par les pharmaciens (jo n°9 du 1er mai 1998, p.376)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1998/0054-msp-dphl-determinant-les-conditions-de-la-publicite-grand-public",
+   "kind": "arrete",
+   "number": "0054/msp/dphl",
+   "date": "1998-02-23",
+   "title": "Arrêté n° 0054/msp/dphl du 23 fevrier 1998 determinant les conditions de la publicite grand public des produits pharmaceutiques (jo n°9 du 1er mai 1998, p.376)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1998/0055-msp-dphl-fixant-les-caracteristiques-des-insignes-portes-par-le",
+   "kind": "arrete",
+   "number": "0055/msp/dphl",
+   "date": "1998-02-23",
+   "title": "Arrêté n° 0055/msp/dphl du 23 fevrier 1998 fixant les caracteristiques des insignes portes par le personnel de la pharmacie (jo n°9 du 1er mai 1998, p.377)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1998/0066-msp-sg-pnassp-portant-fixation-des-prix-de-vente-des-medicaments",
+   "kind": "arrete",
+   "number": "0066/msp/sg/pnassp",
+   "date": "1998-03-17",
+   "title": "Arrêté n° 0066/msp/sg/pnassp du 17 mars 1998 portant fixation des prix de vente des médicaments essentiels génériques dans les dépôts communautaires",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1998/0095-msp-dphl-fixant-les-conditions-d-agrement-des-etablissements-de",
+   "kind": "arrete",
+   "number": "0095/msp/dphl",
+   "date": "1998-04-03",
+   "title": "Arrêté n° 0095/msp/dphl du 03 avril 1998 fixant les conditions d’agrement des etablissements de fabrication et de preparation (jo n°11 du 1er juin 1998, p.408)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1998/0097-msp-dphl-determinant-les-conditions-d-octroi-d-agrement-d",
+   "kind": "arrete",
+   "number": "0097/msp/dphl",
+   "date": "1998-04-03",
+   "title": "Arrêté n° 0097/msp/dphl du 03 avril 1998 determinant les conditions d’octroi d’agrement d’ouverture d’une herboristerie (jo n°11 du 1er juin 1998, p.409)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1998/0098-msp-dphl-definissant-les-elements-constitutifs-de-la-demande-d",
+   "kind": "arrete",
+   "number": "0098/msp/dphl",
+   "date": "1998-04-03",
+   "title": "Arrêté n° 0098/msp/dphl du 03 avril 1998 definissant les elements constitutifs de la demande d’ouverture, de cession, d’extension ou de transfert d’une officine (jo n°11 du 1er juin 1998, p.410)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1998/0099-msp-dphl-determinant-les-conditions-d-agrement-des-societes-ou",
+   "kind": "arrete",
+   "number": "0099/msp/dphl",
+   "date": "1998-04-03",
+   "title": "Arrêté n° 0099/msp/dphl du 03 avril 1998 determinant les conditions d’agrement des societes ou entreprises de prestation de genie pharmaceutique (jo n°11 du 1er juin 1998, p.411)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1998/0122-msp-dphl-portant-liste-des-produits-articles-objets-et-appareils",
+   "kind": "arrete",
+   "number": "0122/msp/dphl",
+   "date": "1998-04-23",
+   "title": "Arrêté n° 0122/msp/dphl du 23 avril 1998 portant liste des produits, articles, objets et appareils dont les pharmaciens peuvent faire le commerce dans leur officine (jo n°11 du 1er juin 1998, p.414)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1998/0133-msp-dphl-fixant-les-criteres-de-selection-du-medicament-pour",
+   "kind": "arrete",
+   "number": "0133/msp/dphl",
+   "date": "1998-05-07",
+   "title": "Arrêté n° 0133/msp/dphl du 07 mai 1998 fixant les criteres de selection du medicament pour l’obtention du visa (jo n°11 du 1er juin 1998, p.415)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1998/0189-msp-dphl-definissant-la-gerance-d-une-pharmacie-a-usage",
+   "kind": "arrete",
+   "number": "0189/msp/dphl",
+   "date": "1998-07-08",
+   "title": "Arrêté n° 0189/msp/dphl du 08 juillet 1998 definissant la gerance d’une pharmacie a usage interieur",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1998/0190-msp-dphl-determinant-les-conditions-de-remplacement-d-un-pharmacien",
+   "kind": "arrete",
+   "number": "0190/msp/dphl",
+   "date": "1998-07-08",
+   "title": "Arrêté n° 0190/msp/dphl du 08 juillet 1998 determinant les conditions de remplacement d’un pharmacien d’officine",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1998/0191-msp-dphl-portant-revision-de-la-liste-nationale-des-medicaments",
+   "kind": "arrete",
+   "number": "0191/msp/dphl",
+   "date": "1998-07-08",
+   "title": "Arrêté n° 0191/msp/dphl du 08 juillet 1998 portant revision de la liste nationale des medicaments essentiels",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1998/0230-msp-dphl-portant-liste-des-plantes-medicinales",
+   "kind": "arrete",
+   "number": "0230/msp/dphl",
+   "date": "1998-08-24",
+   "title": "Arrêté n° 0230/msp/dphl du 24 aout 1998 portant liste des plantes médicinales",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1998/281-msp-dphl-instituant-un-controle-de-la-qualite-des-medicaments",
+   "kind": "arrete",
+   "number": "281/msp/dphl",
+   "date": "1998-11-18",
+   "title": "Arrêté n° 281/msp/dphl du 18 novembre 1998, instituant un contrôle de la qualite des medicaments generiques avant leur mise en consommation (jo n°24 du 15 décembre 1998 p. 1047)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1999/0024-msp-mf-re-p-portant-creation-d-une-caisse-autonome-de-recouvrement",
+   "kind": "arrete",
+   "number": "0024/msp/mf/re/p",
+   "date": "1999-02-04",
+   "title": "Arrêté n° 0024/msp/mf/re/p du 04 fevrier 1999 portant création d’une caisse autonome de recouvrement des couts des soins de santé primaires au niveau du centre de santé intégré. (journal officiel n°09 du 1er mai 1999 p.323)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1999/0025-msp-mf-re-p-portant-fixation-des-tarifs-minima-et-maxima-des",
+   "kind": "arrete",
+   "number": "0025/msp/mf/re/p",
+   "date": "1999-02-04",
+   "title": "Arrêté n° 0025/msp/mf/re/p du 04 fevrier 1999 portant fixation des tarifs minima et maxima des prestations de soins du centre de santé intégré (journal officiel n°09 du 1er mai 1999 p.321)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1999/00278-msp-isp-fixant-les-regles-de-fonctionnement-du-conseil-des",
+   "kind": "arrete",
+   "number": "00278 /msp/isp",
+   "date": "1999-12-15",
+   "title": "Arrêté n° 00278 /msp/isp du 15 decembre 1999 fixant les regles de fonctionnement du conseil des etudes de l’institut de santé publique (jo n°3 du 1er février 2000, p.100)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1999/0033-msp-portant-attributions-et-organisation-de-la-case-de",
+   "kind": "arrete",
+   "number": "0033/msp",
+   "date": "1999-02-11",
+   "title": "Arrêté n° 0033/msp du 11 fevrier 1999 portant attributions et organisation de la case de sante",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1999/0045-msp-dphl-determinant-les-elements-constitutifs-de-la-demande-d",
+   "kind": "arrete",
+   "number": "0045/msp/dphl",
+   "date": "1999-02-23",
+   "title": "Arrêté n° 0045/msp/dphl du 23 février 1999 déterminant les éléments constitutifs de la demande d’autorisation d’exercice de la médecine et la pharmacopée traditionnelle. (jo n°8 du 1er avril 1999, p.285)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1999/0056-msp-dphl-fixant-la-liste-des-medicaments-que-les-docteurs",
+   "kind": "arrete",
+   "number": "0056/msp/dphl",
+   "date": "1999-03-10",
+   "title": "Arrêté n° 0056/msp/dphl du 10 mars 1999 fixant la liste des médicaments que les docteurs en médecine exerçant dans le secteur privé sont autorisés à délivrer à leurs patients. (jo n°8 du 1er avril 1999, p.285)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1999/0071-msp-portant-statuts-types-des-comites-de-sante-dans",
+   "kind": "arrete",
+   "number": "0071/msp",
+   "date": "1999-03-31",
+   "title": "Arrêté n° 0071/msp du 31 mars 1999 portant statuts-types des comites de sante dans le secteur non-hospitalier",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1999/0203-msp-dps-es-portant-creation-et-attributions-du-conseil-national-de",
+   "kind": "arrete",
+   "number": "0203/msp/dps/es",
+   "date": "1999-09-28",
+   "title": "Arrêté n° 0203/msp/dps/es du 28 septembre 1999 portant creation et attributions du conseil national de sante (cns)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1999/0258-msp-sg-portant-creation-organisation-et-attributions-du-programme-national",
+   "kind": "arrete",
+   "number": "0258/msp/sg",
+   "date": "1999-11-30",
+   "title": "Arrêté n° 0258/msp/sg du 30 novembre 1999, portant creation, organisation et attributions du programme national de lutte contre le noma",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
    "id": "arretes/1999/119-mag-el-cab-portant-creation-d-un-comite-technique-de",
    "kind": "arrete",
    "number": "119/MAG/EL/CAB",
@@ -90,6 +480,26 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC030637/arrete-n-119-mag-el-cab-du-29-septembre-1999-portant-creatio-ner-1999",
    "text_layer": "publisher-ocr",
    "articles": 4
+  },
+  {
+   "id": "arretes/1999/180-msp-dphl-pt-definissant-les-conditions-d-octroi-et-de-mise",
+   "kind": "arrete",
+   "number": "180/msp/dphl/pt",
+   "date": "1999-08-27",
+   "title": "Arrêté n° 180/msp/dphl/pt du 27 aout 1999, definissant les conditions d’octroi et de mise sur le marche d’un medicament traditionnel ameliore (jo n° 23 du 1er décembre 1999 p. 1060)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/1999/290-msp-dps-es-portant-creation-attributions-et-fonctionnement-du-comite-executif",
+   "kind": "arrete",
+   "number": "290/msp/dps/es",
+   "date": "1999-12-21",
+   "title": "Arrêté n° 290/msp/dps/es du 21 decembre 1999 portant creation attributions et fonctionnement du comite executif des evacuations sanitaires",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
   },
   {
    "id": "arretes/1999/83-mh-e-sg-portant-creation-attributions-et-composition-du",
@@ -191,6 +601,16 @@
    "articles": 6
   },
   {
+   "id": "arretes/2000/53-mme-mf-fixant-les-modalites-d-application-de-l-article",
+   "kind": "arrete",
+   "number": "53/MME/MF",
+   "date": "2000-08-01",
+   "title": "Arrêté n° 53/MME/MF du 01 août 2000, fixant les modalités d’application de l’article 2 titre X (bis) de l’ordonnance n° 99-48 du 05 novembre 1999 complétant l’ordonnance n° 93-016 du 02 mars 1993, portant loi minière",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
    "id": "arretes/2001/008-mci-dci1-c-portant-creation-attributions-et-composition-d-un",
    "kind": "arrete",
    "number": "008/MCI/DCI1/C",
@@ -200,6 +620,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC064907/arrete-n-008-mci-dci1-c-du-20-fevrier-2001-portant-creation-ner-2001",
    "text_layer": "publisher-ocr",
    "articles": 4
+  },
+  {
+   "id": "arretes/2001/0174-msp-cab-portant-creation-du-comite-inter-agences-de-coordination",
+   "kind": "arrete",
+   "number": "0174/msp/cab",
+   "date": "2001-08-23",
+   "title": "Arrêté n° 0174/msp/cab du 23 aout 2001 portant creation du comite inter-agences de coordination pour les activites du programme elargi de vaccination (cic/pev)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
   },
   {
    "id": "arretes/2001/03-mme-dm-portant-protection-contre-les-dangers-des",
@@ -255,6 +685,36 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC065255/arrete-n-159-mda-dep-du-24-decembre-2001-portant-creation-et-ner-2001",
    "text_layer": "publisher-ocr",
    "articles": 9
+  },
+  {
+   "id": "arretes/2001/159-msp-dhp-es-fixant-la-liste-et-le-contenu-des-documents",
+   "kind": "arrete",
+   "number": "159/msp/dhp/es",
+   "date": "2001-08-16",
+   "title": "Arrêté n° 159/msp/dhp/es du 16 aout 2001 fixant la liste et le contenu des documents de travail de la police sanitaire",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/2001/160-msp-dhp-es-portant-creation-des-postes-de-controle-aux-frontieres",
+   "kind": "arrete",
+   "number": "160/msp/dhp/es",
+   "date": "2001-08-16",
+   "title": "Arrêté n° 160/msp/dhp/es du 16 aout 2001 portant creation des postes de controle aux frontieres",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/2001/161-msp-dhp-es-definissant-les-caracteristiques-de-la-carte-professionnelle-des",
+   "kind": "arrete",
+   "number": "161/msp/dhp/es",
+   "date": "2001-08-16",
+   "title": "Arrêté n° 161/msp/dhp/es du 16 aout 2001 definissant les caracteristiques de la carte professionnelle des agents de la police sanitaire",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
   },
   {
    "id": "arretes/2001/17-pm-portant-creation-d-un-comite-national-de",
@@ -354,6 +814,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC030777/arrete-n-78-mdr-cab-portant-creation-et-attributions-du-comi-ner-2001",
    "text_layer": "publisher-ocr",
    "articles": 8
+  },
+  {
+   "id": "arretes/2002/0229-msp-lce-fixant-les-attributions-du-centre-national-de-reference",
+   "kind": "arrete",
+   "number": "0229/msp/lce",
+   "date": "2002-09-16",
+   "title": "Arrêté n° 0229/msp/lce du 16 septembre 2002, fixant les attributions du centre national de reference des infections sexuellement transmissibles (cnr-ist) (jo n°20 du 15 octobre 2002 p. 759) le minstre de la sante publique et de la lutte contre les endemies",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
   },
   {
    "id": "arretes/2002/099-mme-dep-portant-creation-organisation-et-composition-de",
@@ -521,6 +991,16 @@
    "articles": 6
   },
   {
+   "id": "arretes/2003/003-prn-portant-attributions-et-fonctionnement-du-conseil-national-de",
+   "kind": "arrete",
+   "number": "003/prn",
+   "date": "2003-05-02",
+   "title": "Arrêté n° 003/prn du 02 mai 2003 portant attributions et fonctionnement du conseil national de lutte contre le sida",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
    "id": "arretes/2003/0033-mhe-lcd-cab-portant-creation-d-un-comite-technique-permanent",
    "kind": "arrete",
    "number": "0033/MHE/LCD/CAB",
@@ -530,6 +1010,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC064926/arrete-n-0033-mhe-lcd-cab-du-25-juin-2003-portant-creation-d-ner-2003",
    "text_layer": "publisher-ocr",
    "articles": 6
+  },
+  {
+   "id": "arretes/2003/006-prn-fixant-la-composition-du-conseil-national-de-lutte",
+   "kind": "arrete",
+   "number": "006/prn",
+   "date": "2003-05-02",
+   "title": "Arrêté n° 006/prn du 02 mai 2003 fixant la composition du conseil national de lutte contre le sida",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
   },
   {
    "id": "arretes/2003/018-mc-psp-dnq-m-portant-creation-attributions-composition-et",
@@ -664,6 +1154,16 @@
    "articles": 8
   },
   {
+   "id": "arretes/2004/0147-msp-lce-dgsp-portant-creation-d-un-centre-national-de-radiotherapie",
+   "kind": "arrete",
+   "number": "0147/msp/lce/dgsp",
+   "date": "2004-10-04",
+   "title": "Arrêté n° 0147/msp/lce/dgsp du 04 octobre 2004 portant creation d’un centre national de radiotherapie",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
    "id": "arretes/2004/102-imhe-lcd-portant-creation-du-comite-national",
    "kind": "arrete",
    "number": "102/IMHE/LCD",
@@ -684,6 +1184,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC095256/arrete-n-105-cab-pm-se-cnedd-portant-creation-composition-et-ner-2004",
    "text_layer": "publisher-ocr",
    "articles": 7
+  },
+  {
+   "id": "arretes/2004/106-msp-lce-cab-portant-creation-attibutions-et-organisation-du-comite-technique",
+   "kind": "arrete",
+   "number": "106/msp/lce/cab",
+   "date": "2004-08-19",
+   "title": "Arrêté n° 106/msp/lce/cab du 19 aout 2004 portant creation, attibutions et organisation du comite technique national d’organisation des vaccinations supplementaires",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
   },
   {
    "id": "arretes/2004/109-mhe-lcd-portant-sur-la-restructuration-de-la-grille",
@@ -750,6 +1260,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC095228/arrete-n-141-msp-lce-dgsp-ds-fixant-les-normes-de-potabilite-ner-2004",
    "text_layer": "publisher-ocr",
    "articles": 14
+  },
+  {
+   "id": "arretes/2004/149-msp-lce-dgsp-dphl-mt-portant-liste-des-medicaments-et-dispositifs-medicaux-autorises",
+   "kind": "arrete",
+   "number": "149/msp/lce/dgsp/dphl/mt",
+   "date": "2004-10-13",
+   "title": "Arrêté n° 149/msp/lce/dgsp/dphl/mt du 13 octobre 2004 portant liste des medicaments et dispositifs medicaux autorises a etre debites dans la pharmacie a usage interieur des centres hospitaliers regionaux et nationaux (jo n°24 du 15 décembre 2004, p. 1141)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
   },
   {
    "id": "arretes/2004/29-mda-dpv-portant-modalites-d-application-de-l-arrete-n-26",
@@ -917,6 +1437,16 @@
    "articles": 11
   },
   {
+   "id": "arretes/2005/0200-msp-lce-dgsp-fixant-la-liste-des-medicaments-autorises-a-etre",
+   "kind": "arrete",
+   "number": "0200/msp/lce/dgsp",
+   "date": "2005-12-07",
+   "title": "Arrêté n° 0200/msp/lce/dgsp du 07 decembre 2005 fixant la liste des medicaments autorises a etre debites dans la case de sante",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
    "id": "arretes/2005/04-mra-portant-organisation-attributions-et",
    "kind": "arrete",
    "number": "04/MRA",
@@ -992,6 +1522,26 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC095269/arrete-n-226-mes-r-t-sg-drs-it-portant-creation-du-programme-ner-2005",
    "text_layer": "publisher-ocr",
    "articles": 14
+  },
+  {
+   "id": "arretes/2005/283-msp-lce-dgsp-dphl-mt-portant-creation-de-comites-hospitaliers-de-transfusion-sanguine",
+   "kind": "arrete",
+   "number": "283/msp/lce/dgsp/dphl/mt",
+   "date": "2005-11-01",
+   "title": "Arrêté n° 283/msp/lce/dgsp/dphl/mt du 1er novembre 2005 portant création de comités hospitaliers de transfusion sanguine (jo spécial n°10 du 11 septembre 2007, p.90)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/2005/284-msp-lce-dgsp-dphl-mt-portant-creation-et-attributions-des-structures-deconcentrees-de",
+   "kind": "arrete",
+   "number": "284/msp/lce/dgsp/dphl/mt",
+   "date": "2005-11-01",
+   "title": "Arrêté n° 284/msp/lce/dgsp/dphl/mt du 1er novembre 2005 portant création et attributions des structures déconcentrées de la transfusion sanguine (jo spécial n°10 du 11 septembre 2007, p.91)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
   },
   {
    "id": "arretes/2005/40-cny-iii-portant-interdiction-de-certaines-manoeuvres-dans",
@@ -1104,6 +1654,16 @@
    "articles": 8
   },
   {
+   "id": "arretes/2005/73-msp-lce-dgsp-dphl-mt-fixant-le-mode-de-calcul-du-prix-de",
+   "kind": "arrete",
+   "number": "73/msp/lce/dgsp/dphl/mt",
+   "date": "2005-05-06",
+   "title": "Arrêté n° 73/msp/lce/dgsp/dphl/mt du 06 mai 2005 fixant le mode de calcul du prix de vente au public des medicaments, produits et objets compris dans le monopole pharmaceutique",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
    "id": "arretes/2005/81-mme-igs-portant-creation-d-un-comite-technique-charge-de",
    "kind": "arrete",
    "number": "81/MME/IGS",
@@ -1137,6 +1697,26 @@
    "articles": 8
   },
   {
+   "id": "arretes/2006/0119-msp-lce-dgsp-portant-creation-organisation-et-attributions-d-un-programme",
+   "kind": "arrete",
+   "number": "0119/msp/lce/dgsp",
+   "date": "2006-06-06",
+   "title": "Arrêté n° 0119/msp/lce/dgsp du 06 juin 2006 portant creation, organisation et attributions d’un programme national de lutte contre la tuberculose (pnlt)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/2006/015-msp-lce-dgsp-portant-modalites-d-application-du-decret-n-2005",
+   "kind": "arrete",
+   "number": "015/msp/lce/dgsp",
+   "date": "2006-01-27",
+   "title": "Arrêté n° 015/msp/lce/dgsp du 27 janvier 2006 portant modalites d’application du decret n°2005-316/prn/msp/lce du 11 novembre 2005 accordant aux femmes la gratuite des prestations liees aux cesariennes fournies par les etablissements de sante publics (j.o n°05 du 1er mars 2006)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
    "id": "arretes/2006/021mra-sg-fixant-la-grille-dindemnisation-des-proprietaires",
    "kind": "arrete",
    "number": "021MRA-SG",
@@ -1146,6 +1726,106 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC160662/arrete-n-021-mra-sg-du-04-avril-2006-fixant-la-grille-d-inde-ner-2006",
    "text_layer": "publisher-ocr",
    "articles": 5
+  },
+  {
+   "id": "arretes/2006/0229-msp-lce-dep-portant-creation-du-comite-national-de-sante-cns",
+   "kind": "arrete",
+   "number": "0229/msp/lce/dep",
+   "date": "2006-11-28",
+   "title": "Arrêté n° 0229/msp/lce/dep du 28 novembre 2006 portant creation du comite national de sante (cns) (jo n°24 du 15 décembre 2006 p.1235)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/2006/0233-msp-lce-dep-portant-creation-du-comite-technique-de-sante-ctns",
+   "kind": "arrete",
+   "number": "0233/msp/lce/dep",
+   "date": "2006-12-01",
+   "title": "Arrêté n° 0233/msp/lce/dep du 1er decembre 2006 portant creation du comite technique de sante (ctns) (jo n°23 du 1er décembre 2006 p.1185)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/2006/0234-msp-lce-dep-portant-creation-du-comite-de-suivi-evaluation-cse",
+   "kind": "arrete",
+   "number": "0234/msp/lce/dep",
+   "date": "2006-12-01",
+   "title": "Arrêté n° 0234/msp/lce/dep du 01er decembre 2006 portant creation du comite de suivi-evaluation (cse) (jo n°23 du 1er décembre 2006 p.1186) ministre de la sante publique et de la lutte contre les endemies",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/2006/0341-rectorat-portant-creation-organisation-et-reglementation-des-enseignements-conduisant",
+   "kind": "arrete",
+   "number": "0341/rectorat",
+   "date": "2006-06-26",
+   "title": "Arrêté n° 0341/rectorat du 26 juin 2006 portant creation, organisation et reglementation des enseignements conduisant a l’obtention des diplomes de maitrise et de licence en soins infirmiers (jo n°13 du 1er juillet 2006 p.619) le recteur de l’universite abdou moumouni de niamey",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/2006/0342-rectorat-portant-creation-de-la-capacite-en-chirurgie-de",
+   "kind": "arrete",
+   "number": "0342/rectorat",
+   "date": "2006-06-26",
+   "title": "Arrêté n° 0342/rectorat du 26 juin 2006 portant creation de la capacite en chirurgie de district (cdd) a la faculte des sciences de la sante (jo n°13 du 1er juillet 2006 p.620) le recteur de l’universite abdou moumouni de niamey",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/2006/0343-rectorat-portant-reglementation-generale-des-enseignements-conduisant-a-l",
+   "kind": "arrete",
+   "number": "0343/rectorat",
+   "date": "2006-06-26",
+   "title": "Arrêté n° 0343/rectorat du 26 juin 2006 portant reglementation generale des enseignements conduisant a l’obtention de la capacite en chirurgie de district (ccd) a la faculte des sciences de la sante (fss) (jo n°13 du 1er juillet 2006 p.621) le recteur de l’universite abdou moumouni de niamey",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/2006/0344-rectorat-portant-modification-de-l-arrete-n-0196-rectorat",
+   "kind": "arrete",
+   "number": "0344/rectorat",
+   "date": "2006-06-26",
+   "title": "Arrêté n° 0344/rectorat du 26 juin 2006 portant modification de l’arrete n°0196/rectorat du 25 juin 2001 relatif a l’organisation et a la reglementation generale des enseignements conduisant aux diplomes d’etudes specialisees (des) en chirurgie, en gynecologie obstetrique a la faculte des sciences d",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/2006/065-msp-lce-dgsp-dphl-mt-instituant-la-gratuite-des-contraceptifs-et-preservatifs-dans",
+   "kind": "arrete",
+   "number": "065/msp/lce/dgsp/dphl/mt",
+   "date": "2006-04-07",
+   "title": "Arrêté n° 065/msp/lce/dgsp/dphl/mt du 07 avril 2006 instituant la gratuite des contraceptifs et preservatifs dans les etablissements publics de sante (jo spécial n°10 du 11 septembre 2007, p.94)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/2006/079-msp-lce-me-f-portant-gratuite-de-la-consultation-prenatale-et-des",
+   "kind": "arrete",
+   "number": "079/msp/lce/me/f",
+   "date": "2006-04-26",
+   "title": "Arrêté n° 079/msp/lce/me/f du 26 avril 2006 portant gratuite de la consultation prenatale et des soins aux enfants de zero a cinq ans (jo spécial n°05 du 27 avril 2006, p.134)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/2006/12-msp-lce-dgsp-dphl-mt-portant-creation-et-missions-des-organes-du-systeme",
+   "kind": "arrete",
+   "number": "12/msp/lce/dgsp/dphl/mt",
+   "date": "2006-01-24",
+   "title": "Arrêté n° 12/msp/lce/dgsp/dphl/mt du 24 janvier 2006 portant creation et missions des organes du systeme national de pharmacovigilance. (jo spécial n°10 du 11 novembre 2007)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
   },
   {
    "id": "arretes/2006/13-mda-cncr-sp-portant-organisation-attributions-et-modalites-de",
@@ -1159,6 +1839,26 @@
    "articles": 17
   },
   {
+   "id": "arretes/2006/246-msp-lce-dgsp-dphl-mt-portant-creation-d-un-laboratoire-national-de-reference",
+   "kind": "arrete",
+   "number": "246/msp/lce/dgsp/dphl/mt",
+   "date": "2006-12-06",
+   "title": "Arrêté n° 246/msp/lce/dgsp/dphl/mt du 06 decembre 2006 portant creation d’un laboratoire national de reference du vih/sida et de la tuberculose",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/2006/29-msp-lce-dgsp-portant-creation-d-un-service-des-vaccinations-internationales",
+   "kind": "arrete",
+   "number": "29/msp/lce/dgsp",
+   "date": "2006-02-20",
+   "title": "Arrêté n° 29/msp/lce/dgsp du 20 fevrier 2006 portant creation d’un service des vaccinations internationales",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
    "id": "arretes/2007/000192-pm-modifiant-et-completant-larrete-n-0073-pm-du-04",
    "kind": "arrete",
    "number": "000192/PM",
@@ -1168,6 +1868,86 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC167153/arrete-n-000192-pm-du-10-aout-2007-modifiant-et-completant-l-ner-2007",
    "text_layer": "born-digital",
    "articles": 7
+  },
+  {
+   "id": "arretes/2007/0048-msp-lce-sg-portant-creation-organisation-et-attributions-de-la-cellule",
+   "kind": "arrete",
+   "number": "0048/msp/lce/sg",
+   "date": "2007-02-16",
+   "title": "Arrêté n° 0048/msp/lce/sg du 16 fevrier 2007 portant création, organisation et attributions de la cellule d'appui au développement de la télé santé",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/2007/055-msp-lce-dgr-drh-portant-creation-attributions-et-organisation-du-centre-de",
+   "kind": "arrete",
+   "number": "055/msp/lce/dgr/drh",
+   "date": "2007-02-22",
+   "title": "Arrêté n° 055/msp/lce/dgr/drh du 22 fevrier 2007 portant creation, attributions et organisation du centre de perfectionnement des agents de district sanitaire",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/2007/0584-rectorat-portant-organisation-et-reglementation-generale-des-enseignements-conduisant",
+   "kind": "arrete",
+   "number": "0584/rectorat",
+   "date": "2007-12-27",
+   "title": "Arrêté n° 0584/rectorat du 27 decembre 2007, portant organisation et reglementation generale des enseignements conduisant a l’obtention du diplôme inter universitaire diu « prise en charge du vih/sida et maladies connexes » a la faculte des sciences de la sante de l’universite abdou moumouni le rect",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/2007/0585-rectorat-portantcreation-du-diplome-interuniversitaire-diu-sur-la-prise",
+   "kind": "arrete",
+   "number": "0585/rectorat",
+   "date": "2007-12-27",
+   "title": "Arrêté n° 0585/rectorat du 27 decembre 2007, portantcreation du diplôme interuniversitaire (diu) sur la prise en charge du vih/sida et maladies connexes a la faculte des sciences de la sante de l’universite abdou moumouni le recteur de l’universite abdou moumouni de niamey pi",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/2007/127-msp-dgr-drh-dap-portant-creation-d-un-comite-d-affectation-et",
+   "kind": "arrete",
+   "number": "127/msp/dgr/drh/dap",
+   "date": "2007-05-28",
+   "title": "Arrêté n° 127/msp/dgr/drh/dap du 28 mai 2007 portant creation d’un comite d’affectation et de detachement des agents du ministere de la sante publique",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/2008/00125-msp-cab-determinant-les-attributions-des-conseillers-techniques-du-ministre",
+   "kind": "arrete",
+   "number": "00125/msp/cab",
+   "date": "2008-03-20",
+   "title": "Arrêté n° 00125/msp/cab du 20 mars 2008 determinant les attributions des conseillers techniques du ministre de la sante publique",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/2008/00126-msp-cab-portant-delegation-de-signature-a-la-secretaire-generale",
+   "kind": "arrete",
+   "number": "00126/msp/cab",
+   "date": "2008-03-20",
+   "title": "Arrêté n° 00126/msp/cab du 20 mars 2008 portant delegation de signature a la secretaire generale, au secretaire general adjoint, aux directeurs generaux et aux directeurs centraux du ministere de la sante publique",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "arretes/2008/063-msp-dlc-portant-creation-d-un-comite-charge-de-la",
+   "kind": "arrete",
+   "number": "063/msp/dlc",
+   "date": "2008-02-12",
+   "title": "Arrêté n° 063/msp/dlc du 12 fevrier 2008 portant creation d’un comite charge de la gestion des contentieux",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
   },
   {
    "id": "arretes/2010/0116-mee-lcd-dgh-dl-fixant-les-modalites-d-organisation-de-gestion-de",
@@ -1511,6 +2291,26 @@
    "articles": 81
   },
   {
+   "id": "codes/code-des-baux-a-loyer",
+   "kind": "code",
+   "number": "96-16",
+   "date": "1996-04-18",
+   "title": "Ordonnance n° 96-16 du 18 avril 1996, portant Code des baux à loyer. (Journal Officiel n° 16 du 15 août 1996.)",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "codes/code-des-douanes-national",
+   "kind": "code",
+   "number": "2018-19",
+   "date": "2018-04-27",
+   "title": "Loi n° 2018-19 du 27 avril 2018 portant Code des Douanes National",
+   "source": "http://www.agriculture.gouv.ne/Old/images/sym404/root/dossier/finance/www/phocadownload/Loi%20n%c2%b02018_19%20du%2027%20avril%202018%20portant%20Code%20des%20Douanes%20National.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210909025326 capture of http://www.agriculture.gouv.ne/Old/images/sym404/root/dossier/finance/www/phocadownload/Loi%20n%c2%b02018_19%20du%2027%20avril%202018%20portant%20Code%20des%20Douanes%20National.pdf"
+  },
+  {
    "id": "decrets/1961/61-150-mer",
    "kind": "decret",
    "number": "61.150/MER",
@@ -1520,6 +2320,36 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC167147/decret-61-150-mer-du-25-juillet-1961-ner-1961",
    "text_layer": "born-digital",
    "articles": 0
+  },
+  {
+   "id": "decrets/1961/61-159-mer-erigeant-le-secteur-de-modernisation-pastorale-de-tahoua",
+   "kind": "decret",
+   "number": "",
+   "date": "1961-07-25",
+   "title": "Décret 61.159/MER du 25 juillet 1961 érigeant le secteur de modernisation pastorale de Tahoua Décret 61.159/MER Est érigée en secteur de modernisation pastorale, dit secteur n° 1, la subdivision nomade de Tahoua à l'exclusion de la partie située au S",
+   "source": "http://www.elevage.gouv.ne/IMG/pdf/decret_no61-159_zone_mod_pastorale_tahoua.pdf",
+   "text_layer": "born-digital",
+   "source_copy": null
+  },
+  {
+   "id": "decrets/1961/61-160-mer-erigeant-les-secteurs-de-modernisation-pastorale-d-agadez",
+   "kind": "decret",
+   "number": "",
+   "date": "1961-07-25",
+   "title": "Décret 61.160/MER du 25 juillet 1961 érigeant les secteurs de modernisation pastorale d’Agadez Décret 61.160/MER Est érigée en secteur de modernisation pastorale, dit secteur n° 2, la portion du cercle d'Agadez ainsi définie : Région située à l'Ouest",
+   "source": "http://www.elevage.gouv.ne/IMG/pdf/decret_no61-160_zone_mod_pastorale_agadez.pdf",
+   "text_layer": "born-digital",
+   "source_copy": null
+  },
+  {
+   "id": "decrets/1961/61-161-mer-erigeant-les-secteurs-de-modernisation-pastorale-de-tanout",
+   "kind": "decret",
+   "number": "",
+   "date": "1961-07-25",
+   "title": "Décret 61.161/MER, du 25 juillet 1961 érigeant les secteurs de modernisation pastorale de Tanout Décret 61.161/MER Est érigée en secteur de modernisation pastorale, dit secteur n° 3, la portion de la subdivision de Tanout située au Nord de la limite",
+   "source": "http://www.elevage.gouv.ne/IMG/pdf/decret_no61-161_zone_mod_pastorale_tanout.pdf",
+   "text_layer": "born-digital",
+   "source_copy": null
   },
   {
    "id": "decrets/1961/61-254-mer-mas-fixant-les-regles-dutilisation-des-stations-de",
@@ -1542,6 +2372,36 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC167150/decret-n-62-128-prn-sep-du-28-mai-1962-determinant-la-compos-ner-1962",
    "text_layer": "born-digital",
    "articles": 5
+  },
+  {
+   "id": "decrets/1962/62-23-mf-mfp-portant-institution-et-reglementation-d-un-capital-deces",
+   "kind": "decret",
+   "number": "62-23/MF/MFP",
+   "date": "1962-02-07",
+   "title": "Décret n° 62-23/MF/MFP du 7 février 1962, portant institution et réglementation d'un capital-décès au profit des ayants droit des fonctionnaires décédés",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "decrets/1964/64-003-ms-concernant-le-recouvrement-des-cessions-et-des-frais",
+   "kind": "decret",
+   "number": "64-003/ms",
+   "date": "1964-01-03",
+   "title": "Décret n° 64-003/ms du 03 janvier 1964 concernant le recouvrement des cessions et des frais de traitement dus par les hospitalises a leurs frais (journal officiel du 15 juin 1964)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "decrets/1964/64-005-ms-portant-reglementation-en-matiere-de-transport-et-d",
+   "kind": "decret",
+   "number": "64-005/ms",
+   "date": "1964-01-03",
+   "title": "Décret n° 64-005/ms du 03 janvier 1964 portant reglementation en matiere de transport et d’hospitalisation des indigents. (journal officiel 15-06-1964)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
   },
   {
    "id": "decrets/1967/67-143-prn-mer-portant-sur-la-reglementation-douverture-et-de",
@@ -1577,6 +2437,46 @@
    "articles": 0
   },
   {
+   "id": "decrets/1976/76-62-pcms-msp-as-men-definissant-les-modalites-d-application-de-l-ordonnance",
+   "kind": "decret",
+   "number": "76-62/pcms/msp/as/men",
+   "date": "1976-04-29",
+   "title": "Décret n° 76-62/pcms/msp/as/men du 29 avril 1976 definissant les modalites d’application de l’ordonnance n°76-11 du 29 avril 1976 autorisant les autopsies, les dissections et les prelevements des pieces anatomiques humaines pour la recherche medicale, la therapeutique et l’enseignement des sciences",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "decrets/1977/77-84-pcms-msp-as-relatif-a-la-creation-a-la-composition-et",
+   "kind": "decret",
+   "number": "77-84/pcms/msp/as",
+   "date": "1977-07-08",
+   "title": "Décret n° 77-84/pcms/msp/as du 8 juillet 1977 relatif à la création, à la composition et au fonctionnement du conseil supérieur d’hygiène en republique du niger. (journal officiel 15/07/1977)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "decrets/1981/81-124-pcms-mes-r-msp-as-mf-portant-creation-d-un-internat-des-hopitaux-de",
+   "kind": "decret",
+   "number": "81-124/pcms/mes-r/msp/as/mf",
+   "date": "1981-07-30",
+   "title": "Décret n° 81-124/pcms/mes-r/msp/as/mf du 30 juillet 1981 portant creation d’un internat des hopitaux de niamey (journal officiel du 1er août 1981)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "decrets/1987/87-076-pcms-mi-mae-c-reglementant-les-conditions-d-entree-et-de-sejour",
+   "kind": "decret",
+   "number": "87-076/PCMS/MI/MAE/C",
+   "date": "1987-06-18",
+   "title": "Décret n° 87-076/PCMS/MI/MAE/C du 18 juin 1987 réglementant les conditions d'entrée et de séjour des étrangers au Niger",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
    "id": "decrets/1987/87-077-pcms-mi-reglementant-la-circulation-et-le-droit-de",
    "kind": "decret",
    "number": "87-077/PCMS/MI",
@@ -1588,6 +2488,36 @@
    "articles": 17
   },
   {
+   "id": "decrets/1988/88-129-pcms-msp-as-portant-modalites-application-de-l-ordonnance-n-88",
+   "kind": "decret",
+   "number": "88-129/pcms/msp/as",
+   "date": "1988-04-07",
+   "title": "Décret n° 88-129/pcms/msp/as du 7 avril 1988 portant modalités application de l’ordonnance n° 88-19 du 7 avril 1988 autorisant la pratique de la contraception (journal officiel n° 8 du 15 avril 1988) president du conseil militaire supreme, chef de l’etat",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "decrets/1988/88-206-pcms-msp-as-portant-approbation-d-un-code-de-deontologie-des",
+   "kind": "decret",
+   "number": "88-206/pcms/msp/as",
+   "date": "1988-06-09",
+   "title": "Décret n° 88-206/pcms/msp/as du 9 juin 1988 portant approbation d’un code de déontologie des médecins. (journal officiel 1er-07-1988)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "decrets/1988/88-208-pcms-msp-as-portant-approbation-d-un-code-de-deontologie-des",
+   "kind": "decret",
+   "number": "88-208/pcms/msp/as",
+   "date": "1988-06-09",
+   "title": "Décret n° 88-208/pcms/msp/as du 9 juin 1988 portant approbation d’un code de déontologie des chirurgiens-dentistes. (journal officiel du 1er - 07 - 1988)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
    "id": "decrets/1989/89-002-portant-creation-d-un-comite-national-du-code",
    "kind": "decret",
    "number": "89-002",
@@ -1597,6 +2527,26 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC017034/decret-n-97-007prn-mag-el-fixant-le-statut-des-terroirs-d-at-ner-1997",
    "text_layer": "publisher-ocr",
    "articles": 14
+  },
+  {
+   "id": "decrets/1989/89-075-pcms-mfp-fp-msp-as-cf-portant-statut-particulier-des-personnels-du-cadre-de",
+   "kind": "decret",
+   "number": "89-075/pcms/mfp/fp/msp/as/cf",
+   "date": "1989-04-07",
+   "title": "Décret n° 89-075/pcms/mfp/fp/msp/as/cf du 7 avril 1989 portant statut particulier des personnels du cadre de la santé publique (journal officiel 1er /5/1989)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "decrets/1991/91-07-prn-chan-creant-une-grande-chancellerie-des-ordres-nationaux",
+   "kind": "decret",
+   "number": "91-07/PRN/CHAN",
+   "date": "1991-01-28",
+   "title": "Décret n° 91-07/PRN/CHAN du 28 janvier 1991, créant une grande chancellerie des Ordres nationaux",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
   },
   {
    "id": "decrets/1996/96-004-pm-portant-creation-composition-et-attributions",
@@ -1621,6 +2571,26 @@
    "articles": 3
   },
   {
+   "id": "decrets/1996/96-224-pcsn-msp-portant-modalites-d-application-de-la-loi-n",
+   "kind": "decret",
+   "number": "96-224/pcsn/msp",
+   "date": "1996-06-29",
+   "title": "Décret n° 96-224/pcsn/msp du 29 juin 1996 portant modalités d’application de la loi n° 95-014 du 3 juillet 1995 relative au recouvrement des coûts de soins de santé primaires dans le secteur non-hospitalier. (journal officiel 15/08/1996)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "decrets/1996/96-342-prn-mesr-t-portant-modalites-d-organisation-et-de-fonctionnement-du",
+   "kind": "decret",
+   "number": "96-342/PRN/MESR/T",
+   "date": "1996-10-03",
+   "title": "Décret n° 96-342/PRN/MESR/T du 3 octobre 1996, portant modalités d’organisation et de fonctionnement du service civique national (SCN)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
    "id": "decrets/1996/96-390-pm-mhe-portant-application-de-l-ordonnance-no-92-037",
    "kind": "decret",
    "number": "96-390/PM/MHE",
@@ -1632,6 +2602,16 @@
    "articles": 21
   },
   {
+   "id": "decrets/1996/96-408-prn-mfp-t-e-portant-modalites-de-creation-d-organisation-et-de",
+   "kind": "decret",
+   "number": "96-408/prn/mfp/t/e",
+   "date": "1996-11-04",
+   "title": "Décret n° 96-408/prn/mfp/t/e du 04 novembre 1996 portant modalites de creation, d’organisation et de fonctionnement de comites de sante et de securite au travail (jo n°23 du 1er décembre 1996, p.1173)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
    "id": "decrets/1996/96-430-prn-mag-e-determinant-les-modalites-d-application-de-i-ordonnance",
    "kind": "decret",
    "number": "96-430/PRN/MAG/E",
@@ -1640,6 +2620,16 @@
    "source": "https://faolex.fao.org/docs/pdf/ner17032.pdf",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20250202173045 capture of https://faolex.fao.org/docs/pdf/ner17032.pdf"
+  },
+  {
+   "id": "decrets/1996/96-444-prn-mfpt-e-portant-attributions-et-organisation-de-l-inspection-generale",
+   "kind": "decret",
+   "number": "96-444/prn/mfpt/e",
+   "date": "1996-11-09",
+   "title": "Décret n° 96-444/prn/mfpt/e du 9 novembre 1996, portant attributions et organisation de l’inspection génerale de la médecine du travail (journal officiel 15 décembre 1996)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
   },
   {
    "id": "decrets/1996/96-460-prn-mh-e-fixant-les-modalites-de-gestion-du-fonds-d",
@@ -1697,6 +2687,56 @@
    "articles": 25
   },
   {
+   "id": "decrets/1997/97-301-prn-msp-fixant-les-modalites-d-application-de-l-ordonnance",
+   "kind": "decret",
+   "number": "97-301/prn/msp",
+   "date": "1997-08-06",
+   "title": "Décret n° 97-301/prn/msp du 06 août 1997 fixant les modalités d’application de l’ordonnance n°97-002 du 10 janvier 1997 portant législation pharmaceutique (jo n°17 du 1er septembre 1997, p.979)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "decrets/1997/97-304-prn-me-i-portant-creation-attributions-et-organisation-des-organes-consultatifs",
+   "kind": "decret",
+   "number": "97-304/PRN/ME/I",
+   "date": "1997-08-08",
+   "title": "Décret n° 97-304/PRN/ME/I du 08 août 1997, portant création, attributions et organisation des organes consultatifs de l’Habitat en matière d’urbanisme et d’habitat. (Journal Officiel spécial n°09 du 04 septembre 1997)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
+   "id": "decrets/1997/97-305-prn-me-i-fixant-les-modalites-d-elaboration-d-approbation-et",
+   "kind": "decret",
+   "number": "97-305/PRN/ME/I",
+   "date": "1997-08-08",
+   "title": "Décret n° 97-305/PRN/ME/I du 08 août 1997, fixant les modalités d’élaboration, d’approbation et de mise en vigueur des documents d’urbanisme prévisionnel. (Journal Officiel spécial n°09 du 04 septembre 1997)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
+   "id": "decrets/1997/97-306-prn-me-i-fixant-les-modalites-d-etablissement-d-approbation-et",
+   "kind": "decret",
+   "number": "97-306/PRN/ME/I",
+   "date": "1997-08-08",
+   "title": "Décret n° 97-306/PRN/ME/I du 08 août 1997, fixant les modalités d’établissement, d’approbation et de mise en vigueur des plans de lotissement. (Journal Officiel spécial n°09 du 04 septembre 1997)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
+   "id": "decrets/1998/98-107-prn-msp-relatif-a-l-hygiene-alimentaire-jo-du-15",
+   "kind": "decret",
+   "number": "98-107/prn/msp",
+   "date": "1998-05-12",
+   "title": "Décret n° 98-107/prn/msp du 12 mai 1998 relatif à l’hygiene alimentaire (jo du 15 juin 1998, p.472)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
    "id": "decrets/1998/98-295-prn-mh-e-determinant-les-modalites-dapplication-de-la-loi",
    "kind": "decret",
    "number": "98-295/PRN/MH/E",
@@ -1708,6 +2748,26 @@
    "articles": 63
   },
   {
+   "id": "decrets/1998/98-329-prn-msp-fixant-les-modalites-d-application-de-la-loi",
+   "kind": "decret",
+   "number": "98-329/prn/msp",
+   "date": "1998-11-19",
+   "title": "Décret n° 98-329/prn/msp du 19 novembre 1998 fixant les modalités d’application de la loi n° 98-016 du 15 juin 1998 portant autorisation de l’exercice privé des professions dans le secteur de la santé. (jo n°1 du 1er janvier 1999)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "decrets/1999/99-368-pcrn-mj-dh-determinant-l-organisation-et-le-regime-interieur-des",
+   "kind": "decret",
+   "number": "99-368/PCRN/MJ/DH",
+   "date": "1999-09-03",
+   "title": "Décret n° 99-368/PCRN/MJ/DH du 03 septembre 1999, déterminant l’organisation et le régime intérieur des établissements pénitentiaires. (Journal Officiel n° 17 du 1er septembre 2000)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
    "id": "decrets/1999/99-371-pcsn-mdrh-e-portant-organisation-du-ministere-de-l",
    "kind": "decret",
    "number": "99-371/PCSN/MDRH/E",
@@ -1717,6 +2777,26 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC030639/decret-n-99-371-pcsn-mdrh-e-portant-organisation-du-minister-ner-1999",
    "text_layer": "publisher-ocr",
    "articles": 12
+  },
+  {
+   "id": "decrets/1999/99-433-pcrn-msp-fixant-la-structure-la-composition-et-le-fonctionnement",
+   "kind": "decret",
+   "number": "99-433/pcrn/msp",
+   "date": "1999-11-01",
+   "title": "Décret n° 99-433/pcrn/msp du 1er novembre 1999 fixant la structure, la composition et le fonctionnement de la police sanitaire (jo n°15 du 1er août 2000, p.502)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "decrets/1999/99-434-pcrn-msp-portant-creation-composition-du-conseil-consultatif-national-d",
+   "kind": "decret",
+   "number": "99-434/pcrn/msp",
+   "date": "1999-11-01",
+   "title": "Décret n° 99-434/pcrn/msp du 1er novembre 1999 portant creation, composition du conseil consultatif national d’ethique (jo n°23 du 1er décembre 1999 p.1058)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
   },
   {
    "id": "decrets/1999/99-531ipcrn-mag-el-portant-adoption-du-document-des-strategies-de",
@@ -1994,6 +3074,26 @@
    "articles": 69
   },
   {
+   "id": "decrets/2004/2004-197-prn-mj-portant-creation-de-charges-d-huissier-de-justice",
+   "kind": "decret",
+   "number": "2004-197/PRN/MJ",
+   "date": "2004-07-09",
+   "title": "Décret n° 2004-197/PRN/MJ du 09 juillet 2004 portant création de charges d’huissier de justice. (Journal Officiel spécial n° 14 du 20 août 2004)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
+   "id": "decrets/2004/2004-199-prn-mj-mfp-t-portant-statut-particulier-du-personnel-du-cadre-des",
+   "kind": "decret",
+   "number": "2004-199/PRN/MJ/MFP/T",
+   "date": "2004-07-09",
+   "title": "Décret n° 2004-199/PRN/MJ/MFP/T du 09 juillet 2004 portant statut particulier du personnel du cadre des services judiciaires (Journal Officiel spécial n° 14 du 20 août 2004)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
    "id": "decrets/2004/2004-200-prn-mrh-e-lcd-portant-protection-des-espaces-verts-et-ceintures",
    "kind": "decret",
    "number": "2004-200/PRN/MRH/E/LCD",
@@ -2071,6 +3171,16 @@
    "articles": 21
   },
   {
+   "id": "decrets/2005/2005-108-prn-msp-lce-mfp-t-fixant-les-regles-statutaires-applicables-aux-agents-contractuels",
+   "kind": "decret",
+   "number": "2005-108/prn/msp/lce/mfp/t",
+   "date": "2005-04-22",
+   "title": "Décret n° 2005-108/prn/msp/lce/mfp/t du 22 avril 2005 fixant les règles statutaires applicables aux agents contractuels de santé (j.o n°13 du 1er juillet 2005)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
    "id": "decrets/2005/2005-269-prn-mid-portant-composition-organisation-et",
    "kind": "decret",
    "number": "2005-269/PRN/MID",
@@ -2080,6 +3190,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC190566/decret-n-2005-269-prn-mid-du-14-octobre-2005-portant-composi-ner-2005",
    "text_layer": "born-digital",
    "articles": 22
+  },
+  {
+   "id": "decrets/2005/2005-361-prn-pm-portant-creation-d-un-haut-commissariat-a-la",
+   "kind": "decret",
+   "number": "2005-361/PRN/PM",
+   "date": "2005-12-30",
+   "title": "Décret n° 2005-361/PRN/PM du 30 décembre 2005, portant création d’un Haut commissariat à la modernisation de l’Etat (HCME) et déterminant les attributions du Haut commissaire. (Journal Officiel n° 06 du 15 mars 2006)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
   },
   {
    "id": "decrets/2005/2005-42-prn-mra-determinant-les-attributions-du-ministere-des",
@@ -2113,6 +3233,26 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC065674/decret-n-2005-47-prn-mhe-lcd-determinant-les-attributions-du-ner-2005",
    "text_layer": "publisher-ocr",
    "articles": 3
+  },
+  {
+   "id": "decrets/2005/2005-51-prn-pm-portant-creation-d-un-haut-commissariat-a-l",
+   "kind": "decret",
+   "number": "2005-51/PRN/PM",
+   "date": "2005-02-18",
+   "title": "Décret n° 2005-51/PRN/PM du 18 février 2005, portant création d’un Haut commissariat à l’informatique et aux nouvelles technologies de l’information et de la communication (HC/NTIC) et déterminant les attributions du Haut commissaire. (Journal Officiel n° 07 du 1er avril 2005)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
+   "id": "decrets/2005/2005-52-prn-pm-portant-organisation-du-haut-commissariat-a-l-informatique",
+   "kind": "decret",
+   "number": "2005-52/PRN/PM",
+   "date": "2005-02-18",
+   "title": "Décret n° 2005-52/PRN/PM du 18 février 2005, portant organisation du Haut commissariat à l’informatique et aux nouvelles technologies de l’information et de la communication (HC/NTIC). (Journal Officiel n° 07 du 1er avril 2005)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
   },
   {
    "id": "decrets/2005/2005-81-prn-mhe-lcd-portant-organisation-du-ministere-de-l",
@@ -2159,6 +3299,16 @@
    "articles": 29
   },
   {
+   "id": "decrets/2006/2006-23-prn-mj-portant-modalites-d-application-du-travail-d-interet",
+   "kind": "decret",
+   "number": "2006–23/PRN/MJ",
+   "date": "2006-01-20",
+   "title": "Décret n° 2006–23/PRN/MJ du 20 janvier 2006, portant modalités d’application du travail d'intérêt général dans les juridictions pour mineurs. (Journal Officiel n° 3 du 1er février 2006)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
    "id": "decrets/2006/2006-265-prn-mm-e-fixant-les-modalites-dapplication-de-la-loi",
    "kind": "decret",
    "number": "2006-265/PRN/MM/E",
@@ -2170,6 +3320,76 @@
    "articles": 93
   },
   {
+   "id": "decrets/2007/2007-250-prn-msp-determinant-les-attributions-du-ministre-de-la-sante",
+   "kind": "decret",
+   "number": "2007-250/prn/msp",
+   "date": "2007-07-19",
+   "title": "Décret n° 2007-250/prn/msp du 19 juillet 2007 determinant les attributions du ministre de la sante publique",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "decrets/2007/2007-455-prn-portant-organisation-attributions-des-services-et-fonctionnement-de",
+   "kind": "decret",
+   "number": "2007-455/prn",
+   "date": "2007-10-02",
+   "title": "Décret n° 2007-455/prn du 02 octobre 2007 portant organisation, attributions des services et fonctionnement de la coordination intersectorielle de lutte contre les infections sexuellement transmissibles, le virus de l’immunodeficience humaine et le sida (cisls)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "decrets/2007/2007-516-prn-msp-portant-regime-des-primes-et-indemnites-accordees-aux",
+   "kind": "decret",
+   "number": "2007-516/prn/msp",
+   "date": "2007-11-22",
+   "title": "Décret n° 2007-516/prn/msp du 22 novembre 2007 portant regime des primes et indemnites accordees aux agents de la sante publique et de l’action sociale",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "decrets/2007/2007-532-prn-msp-fixant-les-modalites-d-application-de-la-loi",
+   "kind": "decret",
+   "number": "2007-532/prn/msp",
+   "date": "2007-12-13",
+   "title": "Décret n° 2007-532/prn/msp du 13 decembre 2007 fixant les modalites d’application de la loi n°2006-17 du 21 juin 2006 portant surete et securite nucleaires et protection contre les dangers des rayonnements ionisants",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "decrets/2008/2008-029-prn-mj-portant-organisation-du-ministere-de-la-justice",
+   "kind": "decret",
+   "number": "2008-029/PRN/MJ",
+   "date": "2008-01-31",
+   "title": "Décret n° 2008-029/PRN/MJ du 31 janvier 2008 portant organisation du ministère de la justice",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
+   "id": "decrets/2008/2008-030-prn-mj-fixant-l-organisation-et-les-attributions-des-services",
+   "kind": "decret",
+   "number": "2008-030/PRN/MJ",
+   "date": "2008-01-31",
+   "title": "Décret n° 2008-030/PRN/MJ du 31 janvier 2008 Fixant l’organisation et les attributions des services centraux du ministère de la justice",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
+   "id": "decrets/2008/2008-088-prn-msp-portant-organisation-des-directions-nationales-du-ministere-de",
+   "kind": "decret",
+   "number": "2008-088/prn/msp",
+   "date": "2008-03-20",
+   "title": "Décret n° 2008-088/prn/msp du 20 mars 2008 portant organisation des directions nationales du ministere de la sante publique et determinant les attributions de leurs responsables",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
    "id": "decrets/2009/2009-224-prn-mu-h-fixant-les-modalites-dapplication-des",
    "kind": "decret",
    "number": "2009-224/PRN/MU/H",
@@ -2179,6 +3399,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC237476/decret-n-2009-224-prn-mu-h-du-12-aout-2009-fixant-les-modali-ner-2009",
    "text_layer": "publisher-ocr",
    "articles": 30
+  },
+  {
+   "id": "decrets/2010/2010-465-pcsrd-fixant-les-attributions-du-grand-chancelier-des-ordres",
+   "kind": "decret",
+   "number": "2010-465/PCSRD",
+   "date": "2010-05-27",
+   "title": "Décret n° 2010-465/PCSRD du 27 mai 2010, fixant les attributions du grand chancelier des Ordres nationaux et portant organisation de la grande chancellerie des Ordres nationaux",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
   },
   {
    "id": "decrets/2010/2010-52-pcsrd-portant-approbation-des-statuts-de-la-chambre-de",
@@ -2280,6 +3510,36 @@
    "articles": 70
   },
   {
+   "id": "decrets/2012/2012-543-prn-mj-determinant-les-statuts-de-l-agence-nationale-de",
+   "kind": "decret",
+   "number": "2012-543/PRN/MJ",
+   "date": "2012-12-13",
+   "title": "Décret n° 2012-543/PRN/MJ du 13 décembre 2012, déterminant les statuts de l'Agence nationale de l'Assistance Juridique et Judiciaire",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "decrets/2012/2012-82-prn-mj-determinant-l-organisation-la-composition-et-le-fonctionnement",
+   "kind": "decret",
+   "number": "2012-82/PRN/MJ",
+   "date": "2012-03-21",
+   "title": "Décret n° 2012-82/PRN/MJ du 21 mars 2012, déterminant l’organisation, la composition, et le fonctionnement de la Commission nationale de coordination de lutte contre la traite des personnes (CNCLTP)",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "decrets/2012/2012-83-prn-mj-determinant-l-organisation-la-composition-et-les-modalites",
+   "kind": "decret",
+   "number": "2012-83/PRN/MJ",
+   "date": "2012-03-21",
+   "title": "Décret n° 2012-83/PRN/MJ du 21 mars 2012, déterminant l’organisation, la composition et les modalités de fonctionnement de l’Agence nationale de la lutte contre la Traite Des personnes (ANTLP)",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
    "id": "decrets/2013/013-028-prn-mel-determinant-les-modalites-pratiques-de",
    "kind": "decret",
    "number": "013-028/PRN/MEL",
@@ -2313,6 +3573,26 @@
    "articles": 83
   },
   {
+   "id": "decrets/2014/2014-03-prn-mj-fixant-les-conditions-les-qualifications-et-les-competences",
+   "kind": "decret",
+   "number": "2014-03/PRN/MJ",
+   "date": "2014-01-03",
+   "title": "Décret n° 2014-03/PRN/MJ du 03 janvier 2014, fixant les conditions, les qualifications et les compétences requises pour être habilité à assurer des prestations en matière d'assistance juridique",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "decrets/2014/2014-04-prn-mj-fixant-les-criteres-et-les-modalites-de-la",
+   "kind": "decret",
+   "number": "2014-04/PRN/MJ",
+   "date": "2014-01-03",
+   "title": "Décret n° 2014-04/PRN/MJ du 03 janvier 2014, fixant les critères et les modalités de la preuve de l'indigence pour bénéficier de l'assistance judiciaire",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
    "id": "decrets/2014/2014-136-prn-misp-fixant-les-modalites-de-fonctionnement-du-fonds",
    "kind": "decret",
    "number": "2014-136/PRN/MISP",
@@ -2324,6 +3604,16 @@
    "articles": 9
   },
   {
+   "id": "decrets/2014/2014-578-prn-mj-fixant-les-montants-forfaitaires-a-verser-aux-defenseurs",
+   "kind": "decret",
+   "number": "2014-578/PRN/MJ",
+   "date": "2014-09-26",
+   "title": "Décret n° 2014-578/PRN/MJ du 26 septembre 2014, fixant les montants forfaitaires à verser aux défenseurs commis d'office et les dotations annuelles à verser aux barreaux",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
    "id": "decrets/2015/2015-321-prn-mesu-dd-determinant-les-modalites-dapplication-de-la-loi",
    "kind": "decret",
    "number": "2015-321/PRN/MESU/DD",
@@ -2333,6 +3623,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC206283/decret-n-2015-321-prn-mesu-dd-du-25-juin-2015-determinant-le-ner-2015",
    "text_layer": "born-digital",
    "articles": 17
+  },
+  {
+   "id": "decrets/2015/2015-583-prn-mj-portant-creation-de-l-ecole-de-formation-judiciaire",
+   "kind": "decret",
+   "number": "2015-583/PRN/MJ",
+   "date": "2015-11-10",
+   "title": "Décret n° 2015-583/PRN/MJ du 10 novembre 2015, portant création de l’Ecole de formation judiciaire du Niger (EFJN)",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
   },
   {
    "id": "decrets/2016/2016-075-prn-misp-d-acr-mep-a-pln-ec-mh-aimesu-dd-msp-melf-mep-t-mfp-ra-portant-transfert-des-competences-et-des",
@@ -2390,6 +3690,26 @@
    "articles": 22
   },
   {
+   "id": "decrets/2016/2016-364-prn-portant-organisation-des-services-de-la-presidence-de",
+   "kind": "decret",
+   "number": "2016-364 /PRN",
+   "date": "2016-07-13",
+   "title": "Décret n° 2016-364 /PRN du 13 juillet 2016 portant organisation des Services de la Présidence de la République et fixant les attributions de leurs responsables",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=55:les-textes-de-loi-et-reglements-regissant-la-securite-interieure-au-niger-textes-generaux-tome-1",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023945 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=55:les-textes-de-loi-et-reglements-regissant-la-securite-interieure-au-niger-textes-generaux-tome-1"
+  },
+  {
+   "id": "decrets/2016/2016-447-prn-pm-sgg-portant-creation-de-l-agence-judiciaire-de-l",
+   "kind": "decret",
+   "number": "2016-447/PRN/PM/SGG",
+   "date": "2016-08-11",
+   "title": "Décret n° 2016-447/PRN/PM/SGG du 11 août 2016, portant création de l’Agence Judiciaire de l’Etat en abrégé «AJE»",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
    "id": "decrets/2016/2016-510-prn-mag-el-me-dd-fixant-les-conditions-de-ramassage-de-stockage-et",
    "kind": "decret",
    "number": "2016-510/PRN/MAG/EL/ME/DD",
@@ -2421,6 +3741,26 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC187522/decret-n-2017-302-prn-mdh-du-27-avril-2017-fixant-les-modali-ner-2017",
    "text_layer": "publisher-ocr",
    "articles": 68
+  },
+  {
+   "id": "decrets/2017/2017-599-prn-mj-portant-creation-d-un-etablissement-public-a-caractere",
+   "kind": "decret",
+   "number": "2017-599/PRN/MJ",
+   "date": "2017-07-13",
+   "title": "Décret n° 2017-599/PRN/MJ du 13 juillet 2017, portant création d’un établissement public à caractère administratif dénommé « Agence centrale de gestion des saisies, des confiscations, des gels et des recouvrements d’avoirs (ACGSCGRA) »",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "decrets/2017/2017-621-prn-portant-creation-d-un-etablissement-public-a-caractere",
+   "kind": "decret",
+   "number": "2017-621/PRN",
+   "date": "2017-07-20",
+   "title": "Décret n° 2017-621/PRN du 20 juillet 2017 portant création d'un établissement public à caractère administratif dénommé «Agence Nationale pour la Société de l'Information» (ANSI)",
+   "source": "http://www.agriculture.gouv.ne/Old/images/sym404/root/dossier/ansi/www/uploads/d%c3%a9cret.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210908172645 capture of http://www.agriculture.gouv.ne/Old/images/sym404/root/dossier/ansi/www/uploads/d%c3%a9cret.pdf"
   },
   {
    "id": "decrets/2017/2017-664-prn-portant-creation-d-un-systeme-national-de-conseil",
@@ -2555,6 +3895,16 @@
    "articles": 3
   },
   {
+   "id": "decrets/2018/2018-303-prn-md-u-l-portant-modalites-d-application-de-la-loi-n",
+   "kind": "decret",
+   "number": "2018-303/PRN/MD/U/L",
+   "date": "2018-04-30",
+   "title": "Décret n° 2018-303/PRN/MD/U/L du 30 avril 2018, portant modalités d’application de la loi n° 2018-25 du 27 avril 2018, fixant les principes fondamentaux de la construction et de l’habitation. (JO sp n° 04 du 30 avril 2018)",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
    "id": "decrets/2018/2018-308-prn-misp-d-acr-portant-sur-les-installations-et-ouvrages",
    "kind": "decret",
    "number": "2018-308/PRN/MISP/D/ACR",
@@ -2586,6 +3936,16 @@
    "record": "https://hydraulique.gouv.ne/wp-content/uploads/2025/07/Arrete-Exercice-Prive-GDISS_2019.pdf",
    "text_layer": "publisher-ocr",
    "articles": 9
+  },
+  {
+   "id": "decrets/2018/2018-495-prn-pm-portant-reglementation-de-la-maitrise-d-ouvrage-public",
+   "kind": "decret",
+   "number": "2018-495/PRN/PM",
+   "date": "2018-07-20",
+   "title": "Décret n° 2018-495/PRN/PM du 20 juillet 2018 portant réglementation de la maitrise d’ouvrage public déléguée au Niger",
+   "source": "http://www.armp-niger.org/workspace/uploads/documentation/journal-des-marches-publics-du-1er-juillet-2019-a3.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20190916003017 capture of http://www.armp-niger.org/workspace/uploads/documentation/journal-des-marches-publics-du-1er-juillet-2019-a3.pdf"
   },
   {
    "id": "decrets/2018/2018-496-prn-pm-portant-code-dethique-et-de-deontologie-des",
@@ -2630,6 +3990,56 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC214668/decret-n-2019-027-prn-mesu-dd-du-11-janvier-2019-portant-mod-ner-2019",
    "text_layer": "publisher-ocr",
    "articles": 85
+  },
+  {
+   "id": "decrets/2019/2019-304-prn-mj-portant-attributions-organisation-et-fonctionnement-de-l-inspection",
+   "kind": "decret",
+   "number": "2019-304/PRN/MJ",
+   "date": "2019-06-07",
+   "title": "Décret n° 2019-304/PRN/MJ du 07 juin 2019, portant attributions, organisation et fonctionnement de l’inspection générale des services judiciaires et pénitentiaires",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "decrets/2019/2019-402-prn-mj-portant-attributions-organisation-composition-et-fonctionnement-de-la",
+   "kind": "decret",
+   "number": "2019-402/PRN/MJ",
+   "date": "2019-07-26",
+   "title": "Décret n° 2019-402/PRN/MJ du 26 juillet 2019, portant attributions, organisation, composition et fonctionnement de la Cellule nationale de coordination de la Ligne verte",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "decrets/2019/2019-463-prn-mi-sp-d-acr-fixant-les-modalites-d-application-de-la-loi",
+   "kind": "decret",
+   "number": "2019-463/PRN/MI/SP/D/ACR",
+   "date": "2019-08-23",
+   "title": "Décret n° 2019-463/PRN/MI/SP/D/ACR du 23 août 2019, fixant les modalités d’application de la loi n° 2019-29 du 1er juillet 2019, portant régime de l’état civil au Niger",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "decrets/2019/2019-599-prn-mj-portant-modalites-d-application-de-la-loi-n",
+   "kind": "decret",
+   "number": "2019-599/PRN/MJ",
+   "date": "2019-10-18",
+   "title": "Décret n° 2019-599/PRN/MJ du 18 octobre 2019, portant modalités d’application de la loi n° 2017-05 du 31 mars 2017, portant institution du Travail d’intérêt général",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "decrets/2019/2019-609-prn-mj-portant-modalites-d-application-de-la-loi-n",
+   "kind": "decret",
+   "number": "2019-609/PRN/MJ",
+   "date": "2019-10-25",
+   "title": "Décret n° 2019-609/PRN/MJ du 25 octobre 2019, portant modalités d'application de la loi n° 2017-08 du 31 mars 2017, déterminant les principes fondamentaux du régime pénitentiaire au Niger",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
   },
   {
    "id": "decrets/2019/2019-612-prn-md-u-l-determinant-les-modalites-delaboration",
@@ -2775,6 +4185,16 @@
    "articles": 60
   },
   {
+   "id": "decrets/2024/2024-197-p-cnsp-mpe-portant-approbation-du-contrat-de-partage-de-production",
+   "kind": "decret",
+   "number": "2024-197/P/CNSP/MPe",
+   "date": "2024-03-02",
+   "title": "Décret n° 2024-197/P/CNSP/MPe du 02 mars 2024 portant approbation du Contrat de partage de production (CPP), entre la République du Niger et la Société nigérienne des pétroles SA relatif au bloc pétrolier Bilma",
+   "source": "http://www.petrole.gouv.ne/uploads/documents/Decret-d_approbation-a-SONIDEP-CPP-R5-R6-R7---Decret-d_approbation-a-SONIDEP-CPP-Bilma.pdf",
+   "text_layer": "born-digital",
+   "source_copy": null
+  },
+  {
    "id": "decrets/2025/2025-160-p-cnsp-portant-promulgation-de-la-charte-de-la",
    "kind": "decret",
    "number": "2025-160/P/CNSP",
@@ -2806,6 +4226,26 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC167400/loi-n-60-29-du-25-mai-1960-portant-interdiction-de-la-dime-e-ner-1960",
    "text_layer": "born-digital",
    "articles": 4
+  },
+  {
+   "id": "lois/1960/60-35-portant-protection-de-la-sante-publique-en-matiere",
+   "kind": "loi",
+   "number": "60-35",
+   "date": "1960-07-29",
+   "title": "Loi n° 60-35 du 29 juillet 1960 portant protection de la santé publique en matière de grandes endemies (journal officiel 1er août 1960)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "lois/1960/60-36-portant-eviction-scolaire-des-lepreux-journal-officiel-1er",
+   "kind": "loi",
+   "number": "60-36",
+   "date": "1960-07-29",
+   "title": "Loi n° 60-36 du 29 juillet 1960 portant éviction scolaire des lépreux (journal officiel 1er /08/1960)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
   },
   {
    "id": "lois/1961/61-05",
@@ -2885,6 +4325,16 @@
    "articles": 4
   },
   {
+   "id": "lois/1965/65-23-relative-au-contentieux-de-la-securite-sociale-journal",
+   "kind": "loi",
+   "number": "65-23",
+   "date": "1965-05-15",
+   "title": "Loi n° 65-23 du 15 mai 1965 relative au contentieux de la sécurité sociale. (Journal Officiel n° 11 du 1er juin 1965)",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
    "id": "lois/1966/66-033-relative-aux-etablissements-dangereux-insalubres",
    "kind": "loi",
    "number": "66-033",
@@ -2894,6 +4344,26 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC201982/loi-n-66-033-du-24-mai-1966-relative-aux-etablissements-dang-ner-1966",
    "text_layer": "publisher-ocr",
    "articles": 12
+  },
+  {
+   "id": "lois/1969/69-11-relative-au-recouvrement-des-petites-creances-civiles-et",
+   "kind": "loi",
+   "number": "69-11",
+   "date": "1969-02-18",
+   "title": "Loi n° 69-11 du 18 février 1969, relative au recouvrement des petites créances civiles et commerciales. (Journal Officiel n° 05 du 1er mars 1969)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
+   "id": "lois/1969/69-40-instituant-la-contrainte-par-corps-pour-le-recouvrement",
+   "kind": "loi",
+   "number": "69-40",
+   "date": "1969-09-30",
+   "title": "Loi n° 69-40 du 30 septembre 1969 instituant la contrainte par corps pour le recouvrement de certaines dettes civiles et commerciales. (Journal Officiel n° 20 du 15 octobre 1969) L’assemblé Nationale a adopté",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
   },
   {
    "id": "lois/1970/70-19-portant-code-de-lelevage-lassemblee-nationale-a",
@@ -2940,6 +4410,46 @@
    "articles": 74
   },
   {
+   "id": "lois/1995/95-014-relative-au-recouvrement-des-couts-des-soins-de",
+   "kind": "loi",
+   "number": "95-014",
+   "date": "1995-07-03",
+   "title": "Loi n° 95-014 du 03 juillet 1995 relative au recouvrement des coûts des soins de santé primaires dans le secteur non hospitalier. (jo n°16 du 15 août 1995 p.660)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "lois/1995/95-019-portant-creation-d-un-etablissement-public-a-caractere",
+   "kind": "loi",
+   "number": "95-019",
+   "date": "1995-12-08",
+   "title": "Loi n° 95-019 du 8 décembre 1995, portant création d’un établissement public à caractère professionnel dénommé «Bureau nigérien du droit d’auteur» (BNDA)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
+   "id": "lois/1996/96-02-portant-statut-des-huissiers-de-justice-journal-officiel",
+   "kind": "loi",
+   "number": "96-02",
+   "date": "1996-01-10",
+   "title": "Loi n° 96-02 du 10 janvier 1996, portant statut des huissiers de justice. (Journal Officiel n°04 du 15 février 1996)",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "lois/1997/97-007-fixant-l-organisation-le-fonctionnement-et-la-procedure",
+   "kind": "loi",
+   "number": "97-007",
+   "date": "1997-06-05",
+   "title": "Loi n° 97-007 du 5 juin 1997, fixant l’organisation, le fonctionnement et la procédure suivie devant la Haute Cour de Justice (Journal Officiel spécial n° 5 du 5 juin 1997)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
    "id": "lois/1997/97-024-portant-approbation-du-programme-de-relance",
    "kind": "loi",
    "number": "97-024",
@@ -2962,6 +4472,26 @@
    "articles": 89
   },
   {
+   "id": "lois/1998/98-016-portant-autorisation-de-l-exercice-privee-dans-le",
+   "kind": "loi",
+   "number": "98-016",
+   "date": "1998-06-15",
+   "title": "Loi n° 98-016 du 15 juin 1998 portant autorisation de l’exercice privee dans le secteur de la sante",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "lois/1998/98-04-modifiant-la-loi-n-97-46-du-27",
+   "kind": "loi",
+   "number": "98-04",
+   "date": "1998-04-29",
+   "title": "Loi n° 98-04 du 29 avril 1998, modifiant la loi n° 97-46 du 27 février 1997, portant modification de l’ordonnance n° 8918 du 8 décembre 1989, portant Statut général de la fonction publique",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=58:loi-orientation-systeme-educatif-niger-jo-n-13-1998",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813024215 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=58:loi-orientation-systeme-educatif-niger-jo-n-13-1998"
+  },
+  {
    "id": "lois/1998/98-042-portant-regime-de-la-peche-vu-la-constitution-l",
    "kind": "loi",
    "number": "98-042",
@@ -2971,6 +4501,26 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC080742/loi-n-98-42-portant-regime-de-la-peche-ner-1998",
    "text_layer": "born-digital",
    "articles": 24
+  },
+  {
+   "id": "lois/1998/98-06-portant-statut-des-notaires-journal-officiel-n-13",
+   "kind": "loi",
+   "number": "98-06",
+   "date": "1998-04-29",
+   "title": "Loi n° 98-06 du 29 avril 1998, portant statut des notaires (Journal Officiel n°13 du 1er juillet 1998)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
+   "id": "lois/1998/98-07-fixant-le-regime-de-la-chasse-et-de",
+   "kind": "loi",
+   "number": "98-07",
+   "date": "1998-04-29",
+   "title": "Loi n° 98-07 du 29 avril 1998 fixant le Régime de la Chasse et de la Protection de la Faune",
+   "source": "http://www.environnement.gouv.ne/uploads/documents/LoiN%C2%B098-007ChasseetProtectiondelaFaune.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20220619032540 capture of http://www.environnement.gouv.ne/uploads/documents/LoiN%C2%B098-007ChasseetProtectiondelaFaune.pdf"
   },
   {
    "id": "lois/1998/98-11-portant-creation-dun-etablissement-public-a",
@@ -2984,6 +4534,26 @@
    "articles": 8
   },
   {
+   "id": "lois/1998/98-14-portant-orientation-organisation-et-promotion-des-activites-physiques",
+   "kind": "loi",
+   "number": "98-14",
+   "date": "1998-06-01",
+   "title": "Loi n° 98-14 du 1er juin 1998, portant orientation, organisation et promotion des activités physiques et sportives. (JO n° 13 du 1er juillet 1998 page 518)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
+   "id": "lois/1998/98-15-portant-creation-d-un-etablissement-publique-caractere-administratif",
+   "kind": "loi",
+   "number": "98-15",
+   "date": "1998-06-15",
+   "title": "Loi n° 98-15 du 15 juin 1998 portant creation d’ un etablissement publique caractère administratif dénommé «institut de santé publique» (isp). (jo du 15 juillet 1998, p.556)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
    "id": "lois/1998/98-56-portant-loi-cadre-relative-a-la-gestion-de",
    "kind": "loi",
    "number": "98-56",
@@ -2993,6 +4563,26 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC019572/loi-cadre-no-98-56-du-29-decembre-1998-relative-a-la-gestion-ner-1998",
    "text_layer": "born-digital",
    "articles": 105
+  },
+  {
+   "id": "lois/2000/2000-006-reglement-la-profession-d-agent-d-affaires-journal",
+   "kind": "loi",
+   "number": "2000-006",
+   "date": "2000-06-07",
+   "title": "Loi n° 2000-006 du 7 juin 2000, règlement la profession d’agent d’affaires. (Journal Officiel n°17 du 1er septembre 2000)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
+   "id": "lois/2000/2000-10-determinant-la-composition-les-attributions-et-le-fonctionnement",
+   "kind": "loi",
+   "number": "2000-10",
+   "date": "2000-08-14",
+   "title": "Loi n° 2000-10 du 14 août 2000, déterminant la composition, les attributions et le fonctionnement de la Cour Suprême",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
   },
   {
    "id": "lois/2000/2000-15-creant-les-chambres-regionales-d-agriculture-du",
@@ -3006,6 +4596,16 @@
    "articles": 16
   },
   {
+   "id": "lois/2000/2000-23-portant-loi-de-finances-pour-l-annee-budgetaire",
+   "kind": "loi",
+   "number": "2000-23",
+   "date": "2000-12-22",
+   "title": "Loi n° 2000-23 du 22 décembre 2000, portant loi de finances pour l'année budgétaire 2001",
+   "source": "http://www.agriculture.gouv.ne/Old/images/sym404/root/dossier/finance/www/phocadownload/JO_special_N_11_2000_Addiitif.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210909023841 capture of http://www.agriculture.gouv.ne/Old/images/sym404/root/dossier/finance/www/phocadownload/JO_special_N_11_2000_Addiitif.pdf"
+  },
+  {
    "id": "lois/2001/2001-001-instituant-ie-controle-de-la-qualite-des-produits",
    "kind": "loi",
    "number": "2001-001",
@@ -3015,6 +4615,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC065195/loi-n-2001-001-instituant-ie-controle-de-la-qualite-des-prod-ner-2001",
    "text_layer": "publisher-ocr",
    "articles": 15
+  },
+  {
+   "id": "lois/2001/2001-034-determinant-les-autres-agents-publics-assujettis-a-l",
+   "kind": "loi",
+   "number": "2001-034",
+   "date": "2001-12-31",
+   "title": "Loi n° 2001-034 du 31 décembre 2001, déterminant les autres agents publics assujettis à l’obligation de déclaration des biens. (Journal Officiel n° 10 du 15 mai 2002)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
   },
   {
    "id": "lois/2001/2001-32-portant-orientation-de-la-politique-d-amenagement",
@@ -3028,6 +4638,26 @@
    "articles": 80
   },
   {
+   "id": "lois/2002/2002-05-determinant-l-ordre-manifestement-illegal-journal-officiel-special",
+   "kind": "loi",
+   "number": "2002-05",
+   "date": "2002-02-08",
+   "title": "Loi n° 2002-05 du 08 février 2002, déterminant l’ordre manifestement illégal. (Journal Officiel spécial n°19 du 27 octobre 2004)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
+   "id": "lois/2002/2002-08-determinant-les-attributions-et-le-fonctionnement-du-conseil",
+   "kind": "loi",
+   "number": "2002-08",
+   "date": "2002-02-08",
+   "title": "Loi n° 2002-08 du 8 février 2002, déterminant les attributions et le fonctionnement du Conseil de la République. (Journal Officiel n° 17 du 1er septembre 2002)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
    "id": "lois/2003/2003-04-portant-code-de-l-electricite",
    "kind": "loi",
    "number": "2003-04",
@@ -3037,6 +4667,26 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC065330/loi-n-2003-04-portant-code-de-l-electricite-ner-2003",
    "text_layer": "publisher-ocr",
    "articles": 69
+  },
+  {
+   "id": "lois/2003/2003-15-relative-au-depot-legal-journal-officiel-n-12",
+   "kind": "loi",
+   "number": "2003-15",
+   "date": "2003-04-09",
+   "title": "Loi n° 2003-15 du 9 avril 2003, relative au dépôt légal. (Journal Officiel n° 12 du 15 juin 2003)",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "lois/2003/2003-34-portant-creation-d-un-etablissement-public-a-caractere",
+   "kind": "loi",
+   "number": "2003-34",
+   "date": "2003-08-05",
+   "title": "Loi n° 2003-34 du 5 août 2003, portant création d’un établissement public à caractère social dénommé Caisse nationale de sécurité sociale, en abrégé CNSS. (JO spécial n° 12 du 15 août 2003)",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
   },
   {
    "id": "lois/2004/2004-040-fixant-le-regime-forestier",
@@ -3083,6 +4733,36 @@
    "articles": 5
   },
   {
+   "id": "lois/2004/2004-41-portant-sur-la-lutte-contre-le-blanchiment-de",
+   "kind": "loi",
+   "number": "2004-41",
+   "date": "2004-06-08",
+   "title": "Loi n° 2004-41 du 8 juin 2004 portant sur la lutte contre le blanchiment de capitaux. (Journal Officiel spécial n°15 du 16 septembre 2004)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
+   "id": "lois/2004/2004-42-reglementant-la-profession-d-avocat-journal-officiel-special",
+   "kind": "loi",
+   "number": "2004-42",
+   "date": "2004-06-08",
+   "title": "Loi n° 2004-42 du 8 juin 2004, réglementant la profession d’avocat (Journal Officiel spécial n° 14 du 20 août 2004)",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "lois/2004/2004-45-regissant-les-manifestations-sur-la-voie-publique-journal",
+   "kind": "loi",
+   "number": "2004-45",
+   "date": "2004-06-08",
+   "title": "Loi n° 2004-45 du 8 juin 2004, régissant les manifestations sur la voie publique. (Journal Officiel spécial n° 14 du 20 août 2004)",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
    "id": "lois/2004/2004-48-portant-loi-cadre-relative-a-l-elevage",
    "kind": "loi",
    "number": "2004-48",
@@ -3103,6 +4783,36 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC188355/loi-organique-n-2004-50-du-22-juillet-2004-fixant-l-organisa-ner-2004",
    "text_layer": "born-digital",
    "articles": 98
+  },
+  {
+   "id": "lois/2006/2006-12-relative-a-la-lutte-antitabac-j-o-n",
+   "kind": "loi",
+   "number": "2006-12",
+   "date": "2006-05-15",
+   "title": "Loi n° 2006-12 du 15 mai 2006 relative à la lutte antitabac (j.o n°17 du 1er septembre 2006)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "lois/2006/2006-16-sur-la-sante-de-la-reproduction-au-niger",
+   "kind": "loi",
+   "number": "2006-16",
+   "date": "2006-06-21",
+   "title": "Loi n° 2006-16 du 21 juin 2006, sur la santé de la reproduction au Niger. (Journal Officiel n°18 du 15 septembre 2006)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
+   "id": "lois/2006/2006-17-portant-surete-et-securite-nucleaire-et-protection-contre",
+   "kind": "loi",
+   "number": "2006-17",
+   "date": "2006-06-21",
+   "title": "Loi n° 2006-17 du 21 juin 2006 portant surete et securite nucleaire et protection contre les dangers des rayonnements ionisants (jo n°17 du 1er septembre 2006)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
   },
   {
    "id": "lois/2006/2006-18-modifiant-la-loi-n-98-011-du-7-mai-1998-portant",
@@ -3127,6 +4837,16 @@
    "articles": 56
   },
   {
+   "id": "lois/2006/2006-24-portant-composition-organisation-attributions-et-fonctionnement-du-conseil",
+   "kind": "loi",
+   "number": "2006-24",
+   "date": "2006-07-24",
+   "title": "Loi n° 2006-24 du 24 juillet 2006, portant composition, organisation, attributions et fonctionnement du Conseil supérieur de la communication (C.S.C) (Journal Officiel n° 15 du 1er août 2006)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
    "id": "lois/2007/2007-01-portant-code-petrolier",
    "kind": "loi",
    "number": "2007-01",
@@ -3136,6 +4856,76 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC158489/loi-n-2007-01-du-31-janvier-2007-portant-code-petrolier-ner-2007",
    "text_layer": "born-digital",
    "articles": 163
+  },
+  {
+   "id": "lois/2007/2007-05-portant-statut-de-la-magistrature-journal-officiel-special",
+   "kind": "loi",
+   "number": "2007-05",
+   "date": "2007-02-22",
+   "title": "Loi n° 2007-05 du 22 février 2007 portant statut de la magistrature. (Journal Officiel spécial n° 06 du 11 mai 2007)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
+   "id": "lois/2007/2007-06-determinant-la-composition-l-organisation-les-attributions-et",
+   "kind": "loi",
+   "number": "2007-06",
+   "date": "2007-03-13",
+   "title": "Loi organique n° 2007-06 du 13 mars 2007 déterminant la composition, l’organisation, les attributions et le fonctionnement du Conseil d’Etat. (Journal Officiel n° 13 du 1er juillet 2007)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
+   "id": "lois/2007/2007-07-determinant-la-composition-l-organisation-les-attributions-et",
+   "kind": "loi",
+   "number": "2007-07",
+   "date": "2007-03-13",
+   "title": "Loi organique n° 2007-07 du 13 mars 2007 déterminant la composition, l’organisation, les attributions et le fonctionnement de la Cour de cassation. (Journal Officiel n° 13 du 1er juillet 2007)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
+   "id": "lois/2007/2007-08-relative-a-la-prevention-la-prise-en-charge",
+   "kind": "loi",
+   "number": "2007-08",
+   "date": "2007-04-30",
+   "title": "Loi n° 2007-08 du 30 avril 2007 relative a la prevention, la prise en charge et le contrôle du virus de l’immunidefience humaine (vih). (jo n°14 du 15 juillet 2007, p.523)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "lois/2007/2007-22-determinant-la-composition-l-organisation-les-attributions-et",
+   "kind": "loi",
+   "number": "2007-22",
+   "date": "2007-07-02",
+   "title": "Loi organique n° 2007-22 du 02 juillet 2007, déterminant la composition, l’organisation, les attributions et le fonctionnement de la Cour des comptes",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
+   "id": "lois/2007/2007-26-portant-statut-general-de-la-fonction-publique-de",
+   "kind": "loi",
+   "number": "2007-26",
+   "date": "2007-07-23",
+   "title": "Loi n° 2007-26 du 23 juillet 2007 portant statut général de la fonction publique de l’Etat. (Journal Officiel spécial n° 10 du 11 septembre 2007)",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "lois/2007/2007-30-portant-regime-de-l-etat-civil-au-niger",
+   "kind": "loi",
+   "number": "2007-30",
+   "date": "2007-12-03",
+   "title": "Loi n° 2007-30 du 03 décembre 2007 portant Régime de l’état civil au Niger. (Journal Officiel n° 02 du 15 janvier 2008)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
   },
   {
    "id": "lois/2008/2008-03-portant-loi-dorientation-sur-lurbanisme-et",
@@ -3158,6 +4948,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC190574/loi-n-2008-30-du-3-juillet-2008-accordant-des-avantages-dero-ner-2008",
    "text_layer": "born-digital",
    "articles": 11
+  },
+  {
+   "id": "lois/2008/2008-33-portant-reglementation-bancaire-jo-n-21-du-1er",
+   "kind": "loi",
+   "number": "2008-33",
+   "date": "2008-07-03",
+   "title": "Loi n° 2008-33 du 3 juillet 2008, portant règlementation bancaire (JO n° 21 du 1er novembre 2008)",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
   },
   {
    "id": "lois/2008/2008-37-modifiant-et-completant-la-loi-n-61-37-du-24",
@@ -3193,6 +4993,16 @@
    "articles": 28
   },
   {
+   "id": "lois/2011/2011-13-portant-statut-du-depute",
+   "kind": "loi",
+   "number": "2011-13",
+   "date": "2011-07-20",
+   "title": "Loi n° 2011-13 du 20 juillet 2011 portant statut du député",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
    "id": "lois/2011/2011-17-modifiant-et-completant-les-articles-99-et-100",
    "kind": "loi",
    "number": "2011-17",
@@ -3201,6 +5011,16 @@
    "source": "https://www.assemblee.ne/images/Documents/loi_modifiant_art99_et_100_Const.pdf",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20220302121933 capture of https://www.assemblee.ne/images/Documents/loi_modifiant_art99_et_100_Const.pdf"
+  },
+  {
+   "id": "lois/2011/2011-18-instituant-un-mediateur-de-la-republique",
+   "kind": "loi",
+   "number": "2011-18",
+   "date": "2011-08-08",
+   "title": "Loi n° 2011-18 du 08 août 2011, instituant un Médiateur de la République",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
   },
   {
    "id": "lois/2011/2011-20-determinant-lorganisa-tion-generale-de",
@@ -3212,6 +5032,66 @@
    "record": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=54:loi-n-2011-20-du-08-aout-2011-determinant-l-organisation-generale-de-l-administration-civile-de-l-etat",
    "text_layer": "born-digital",
    "articles": 38
+  },
+  {
+   "id": "lois/2011/2011-23-portant-deuxieme-rectification-de-l-ordonnance-n-2011",
+   "kind": "loi",
+   "number": "2011-23",
+   "date": "2011-10-20",
+   "title": "Loi n° 2011-23 du 20 octobre 2011, portant deuxième rectification de l’ordonnance n° 2011-01 du 06 janvier 2011, portant Loi de finances pour l’année budgétaire 2011",
+   "source": "http://www.agriculture.gouv.ne/Old/images/sym404/root/dossier/finance/www/phocadownload/2011josp_n_21_loi_finances_2011.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210909023443 capture of http://www.agriculture.gouv.ne/Old/images/sym404/root/dossier/finance/www/phocadownload/2011josp_n_21_loi_finances_2011.pdf"
+  },
+  {
+   "id": "lois/2011/2011-24-fixant-la-composition-et-le-fonctionnement-du-conseil",
+   "kind": "loi",
+   "number": "2011-24",
+   "date": "2011-10-25",
+   "title": "Loi n° 2011-24 du 25 octobre 2011, fixant la composition et le fonctionnement du Conseil supérieur de la magistrature. (JO n° 24 du 15 décembre 2011)",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "lois/2011/2011-30-ratifiant-l-ordonnance-n-2011-07-du-16",
+   "kind": "loi",
+   "number": "2011-30",
+   "date": "2011-10-25",
+   "title": "Loi n° 2011-30 du 25 octobre 2011, ratifiant l'ordonnance n° 2011-07 du 16 septembre 2011, portant Régime général des Contrats de partenariat public privé en République du Niger",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=54:loi-n-2011-20-du-08-aout-2011-determinant-l-organisation-generale-de-l-administration-civile-de-l-etat",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023940 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=54:loi-n-2011-20-du-08-aout-2011-determinant-l-organisation-generale-de-l-administration-civile-de-l-etat"
+  },
+  {
+   "id": "lois/2011/2011-37-portant-principes-generaux-controle-et-regulation-des-marches",
+   "kind": "loi",
+   "number": "2011-37",
+   "date": "2011-10-28",
+   "title": "Loi n° 2011-37 du 28 octobre 2011, portant principes généraux, contrôle et régulation des marchés publics et des délégations de service public au Niger",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "lois/2011/2011-40-determinant-les-attributions-la-composition-l-organisation-et",
+   "kind": "loi",
+   "number": "2011-40",
+   "date": "2011-12-07",
+   "title": "Loi n° 2011-40 du 07 décembre 2011, déterminant les attributions, la composition, l'organisation et le fonctionnement du Conseil Economique, Social et Culturel (CESOC)",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "lois/2011/2011-41-fixant-les-regles-de-fonctionnement-ainsi-que-la",
+   "kind": "loi",
+   "number": "2011 - 41",
+   "date": "2011-12-14",
+   "title": "Loi n° 2011 - 41 du 14 décembre 2011, fixant les règles de fonctionnement ainsi que la procédure à suivre devant la Haute Cour de justice",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
   },
   {
    "id": "lois/2011/2011-43-portant-revision-de-l-article-83-de-la",
@@ -3245,6 +5125,26 @@
    "articles": 1237
   },
   {
+   "id": "lois/2012/2012-41-determinant-les-attributions-et-le-fonctionnement-du-conseil",
+   "kind": "loi",
+   "number": "2012-41",
+   "date": "2012-08-22",
+   "title": "Loi n° 2012-41 du 22 août 2012, déterminant les attributions et le fonctionnement du Conseil de la République (JOsp n° 20 du 25 octobre 2012)",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "lois/2012/2012-44-determinant-la-composition-l-organisation-les-attributions-et",
+   "kind": "loi",
+   "number": "2012-44",
+   "date": "2012-08-24",
+   "title": "Loi n° 2012-44 du 24 août 2012, déterminant la composition, l'organisation, les attributions et le fonctionnement de la Commission nationale des droits humains (CNDH)",
+   "source": "http://www.agriculture.gouv.ne/Old/images/sym404/root/dossier/cndh/www/docs/Documents/JORN-Sp-20-CNDH.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210908211515 capture of http://www.agriculture.gouv.ne/Old/images/sym404/root/dossier/cndh/www/docs/Documents/JORN-Sp-20-CNDH.pdf"
+  },
+  {
    "id": "lois/2013/2013-02-determinant-la-composition-l-organisation-les",
    "kind": "loi",
    "number": "2013-02",
@@ -3256,6 +5156,26 @@
    "articles": 173
   },
   {
+   "id": "lois/2013/2013-03-determinant-la-composition-l-organisation-les-attributions-et",
+   "kind": "loi",
+   "number": "2013-03",
+   "date": "2013-01-23",
+   "title": "Loi organique n° 2013-03 du 23 janvier 2013, déterminant la composition, l'organisation, les attributions et le fonctionnement de la Cour de cassation. (JOsp n° 12 du 03 juin 2013)",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "lois/2013/2013-25-portant-premiere-rectification-de-la-loi-n-2012",
+   "kind": "loi",
+   "number": "2013-25",
+   "date": "2013-05-27",
+   "title": "Loi n° 2013-25 du 27 mai 2013, portant première rectification de la loi n°2012-64 du 20 décembre 2012, portant loi de finances pour l’année budgétaire 2013",
+   "source": "http://www.agriculture.gouv.ne/Old/images/sym404/root/dossier/finance/www/phocadownload/2014_josp_01_loi_finances_2013_1_er_rectificatif_0.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210909023535 capture of http://www.agriculture.gouv.ne/Old/images/sym404/root/dossier/finance/www/phocadownload/2014_josp_01_loi_finances_2013_1_er_rectificatif_0.pdf"
+  },
+  {
    "id": "lois/2014/2014-09-portant-code-des-investissements-en-republique-du",
    "kind": "loi",
    "number": "2014-09",
@@ -3265,6 +5185,36 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC158555/loi-n-2014-09-du-16-avril-2014-portant-code-des-investisseme-ner-2014",
    "text_layer": "born-digital",
    "articles": 52
+  },
+  {
+   "id": "lois/2014/2014-50-relative-au-taux-de-l-interet-legal-jo",
+   "kind": "loi",
+   "number": "2014-50",
+   "date": "2014-10-23",
+   "title": "Loi n° 2014-50 du 23 octobre 2014, relative au taux de l’intérêt légal (JO n° 23 du 1er décembre 2014)",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "lois/2014/2014-58-portant-loi-relative-au-traitement-de-comptes-dormants",
+   "kind": "loi",
+   "number": "2014-58",
+   "date": "2014-11-05",
+   "title": "Loi n° 2014-58 du 5 novembre 2014, portant loi relative au traitement de comptes dormants dans les livres des organismes financiers de l’UMOA (JO n° 23 du 1er décembre 2014)",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "lois/2014/2014-59-portant-reglementation-des-systemes-financiers-decentralises-au-niger",
+   "kind": "loi",
+   "number": "2014-59",
+   "date": "2014-11-05",
+   "title": "Loi n° 2014-59 du 05 novembre 2014, portant règlementation des systèmes financiers décentralisés au Niger. (JO n° 24 du 15 décembre 2014)",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
   },
   {
    "id": "lois/2014/2014-61-portant-statut-autonome-du-personnel-du-cadre-des",
@@ -3289,6 +5239,26 @@
    "articles": 15
   },
   {
+   "id": "lois/2014/2014-72-determinant-les-competences-les-attributions-et-le-fonctionnement",
+   "kind": "loi",
+   "number": "2014-72",
+   "date": "2014-11-20",
+   "title": "Loi n° 2014-72 du 20 novembre 2014, déterminant les compétences, les attributions et le fonctionnement des juridictions pour mineurs au Niger",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "lois/2014/2014-79-portant-reglementation-des-bureaux-d-informations-sur-le",
+   "kind": "loi",
+   "number": "2014-79",
+   "date": "2014-12-31",
+   "title": "Loi n° 2014-79 du 31 décembre 2014, portant réglementation des bureaux d’informations sur le crédit (JO n° 04 du 15 février 2015)",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
    "id": "lois/2015/2015-01-portant-statut-de-la-chefferie-traditionnelle-en",
    "kind": "loi",
    "number": "2015-01",
@@ -3298,6 +5268,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC146499/loi-2015-01-du-13-janvier-2015-portant-statut-de-la-chefferi-ner-2015",
    "text_layer": "born-digital",
    "articles": 43
+  },
+  {
+   "id": "lois/2015/2015-02-portant-creation-composition-organisation-et-competence-d-un",
+   "kind": "loi",
+   "number": "2015-02",
+   "date": "2015-01-13",
+   "title": "Loi n° 2015-02 du 13 janvier 2015, portant création, composition, organisation et compétence d’un pôle judiciaire et des chambres spécialisés en matière économique et financière. (JO n° 04 du 15 février 2015)",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
   },
   {
    "id": "lois/2015/2015-23-portant-code-de-procedure-civile",
@@ -3365,6 +5345,16 @@
    "articles": 83
   },
   {
+   "id": "lois/2016/2016-33-relative-a-la-lutte-contre-le-blanchiment-des",
+   "kind": "loi",
+   "number": "2016-33",
+   "date": "2016-10-31",
+   "title": "Loi n° 2016-33 du 31 octobre 2016, relative à la lutte contre le blanchiment des capitaux et le financement du terrorisme",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
    "id": "lois/2016/2016-44-portant-creation-missions-attributions",
    "kind": "loi",
    "number": "2016-44",
@@ -3384,6 +5374,56 @@
    "source": "https://www.assemblee.ne/images/lois/lois_adoptees_2017.pdf",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20211228232351 capture of https://www.assemblee.ne/images/lois/lois_adoptees_2017.pdf"
+  },
+  {
+   "id": "lois/2017/2017-08-determinant-les-principes-fondamentaux-du-regime-penitentiaire-au",
+   "kind": "loi",
+   "number": "2017-08",
+   "date": "2017-03-31",
+   "title": "Loi n° 2017-08 du 31 mars 2017, déterminant les principes fondamentaux du Régime pénitentiaire au Niger",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "lois/2017/2017-09-portant-statut-autonome-du-personnel-du-cadre-de",
+   "kind": "loi",
+   "number": "2017-09",
+   "date": "2017-03-31",
+   "title": "Loi n° 2017-09 du 31 mars 2017, portant statut autonome du personnel du cadre de l’Administration Pénitentiaire",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "lois/2017/2017-20-fixant-les-principes-fondamentaux-de-l-urbanisme-et",
+   "kind": "loi",
+   "number": "2017-20",
+   "date": "2017-04-12",
+   "title": "Loi n° 2017-20 du 12 avril 2017, fixant les principes fondamentaux de l’urbanisme et de l’aménagement urbain (JO sp n° 20 du 08 mai 2017)",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "lois/2017/2017-23-portant-repression-des-infractions-en-matiere-de-cheque",
+   "kind": "loi",
+   "number": "2017-23",
+   "date": "2017-04-21",
+   "title": "Loi n° 2017-23 du 21 avril 2017, portant répression des infractions en matière de chèque, de carte bancaire et d'autres instruments et procédés électroniques de paiement. (JO n° 12 du 15 juin 2017)",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "lois/2017/2017-24-relative-a-la-repression-du-faux-monnayage-et",
+   "kind": "loi",
+   "number": "2017-24",
+   "date": "2017-04-21",
+   "title": "Loi n° 2017-24 du 21 avril 2017, relative à la répression du faux monnayage et des autres atteintes aux signes monétaires. (JO n° 12 du 15 juin 2017)",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
   },
   {
    "id": "lois/2017/2017-27-portant-bail-emphyteotique",
@@ -3419,6 +5459,26 @@
    "articles": 3
   },
   {
+   "id": "lois/2017/2017-82-portant-loi-de-finances-pour-l-annee-budgetaire",
+   "kind": "loi",
+   "number": "2017-82",
+   "date": "2017-11-28",
+   "title": "Loi n° 2017-82 du 28 novembre 2017, portant loi de finances pour l’année budgétaire 2018",
+   "source": "http://www.agriculture.gouv.ne/Old/images/sym404/root/dossier/finance/www/phocadownload/2016%20josp%20n%c2%b0%2026%20-%20loi%20de%20finances%202018%20-%201er%20cahier.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210909023608 capture of http://www.agriculture.gouv.ne/Old/images/sym404/root/dossier/finance/www/phocadownload/2016%20josp%20n%c2%b0%2026%20-%20loi%20de%20finances%202018%20-%201er%20cahier.pdf"
+  },
+  {
+   "id": "lois/2018/2018-08-relative-aux-procedures-de-reglement-des-petits-litiges",
+   "kind": "loi",
+   "number": "2018-08",
+   "date": "2018-03-30",
+   "title": "Loi n° 2018-08 du 30 mars 2018, relative aux procédures de règlement des petits litiges en matière commerciale et civile en République du Niger",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
    "id": "lois/2018/2018-20-portant-regime-des-organisations",
    "kind": "loi",
    "number": "2018-20",
@@ -3438,6 +5498,16 @@
    "source": "https://arcep.ne/wp-content/uploads/2024/10/Loi-2018-23-Communication_Audio_Visuelle.pdf",
    "text_layer": "born-digital",
    "source_copy": null
+  },
+  {
+   "id": "lois/2018/2018-25-fixant-les-principes-fondamentaux-de-la-construction-et",
+   "kind": "loi",
+   "number": "2018-25",
+   "date": "2018-04-27",
+   "title": "Loi n° 2018-25 du 27 avril 2018, fixant les principes fondamentaux de la construction et de l’habitation. (JO sp n° 04 du 30 avril 2018)",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
   },
   {
    "id": "lois/2018/2018-28-determinant-les-principes-fondamentaux-de",
@@ -3535,6 +5605,16 @@
    "articles": 94
   },
   {
+   "id": "lois/2019/2019-03-portant-sur-les-transactions-electroniques-au-niger",
+   "kind": "loi",
+   "number": "2019-03",
+   "date": "2019-04-30",
+   "title": "Loi n° 2019-03 du 30 avril 2019, portant sur les transactions électroniques au Niger",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
    "id": "lois/2019/2019-26-portant-statut-autonome-du-personnel-des",
    "kind": "loi",
    "number": "2019-26",
@@ -3544,6 +5624,26 @@
    "record": "https://www.conseildetat.ne/docs/texteslegislatifs/Lois/Loi%202019-26%20portant%20statut%20autonome%20du%20personnel%20des%20Collectivites%20Territoriales.pdf",
    "text_layer": "born-digital",
    "articles": 146
+  },
+  {
+   "id": "lois/2019/2019-29-portant-regime-de-l-etat-civil-au-niger",
+   "kind": "loi",
+   "number": "2019-29",
+   "date": "2019-07-01",
+   "title": "Loi n° 2019-29 du 1er juillet 2019, portant régime de l’état civil au Niger",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "lois/2019/2019-33-portant-repression-de-la-cybercriminalite-au-niger",
+   "kind": "loi",
+   "number": "2019-33",
+   "date": "2019-07-03",
+   "title": "Loi n° 2019-33 du 03 juillet 2019, portant répression de la cybercriminalité au Niger",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
   },
   {
    "id": "lois/2019/2019-47-portant-repression-des-infractions-relatives-au",
@@ -3667,6 +5767,76 @@
    "articles": 17
   },
   {
+   "id": "ordonnances/1976/76-11-autorisant-les-autopsies-les-dissections-et-les-prelevements",
+   "kind": "ordonnance",
+   "number": "76-11",
+   "date": "1976-04-29",
+   "title": "Ordonnance n° 76-11 du 29 avril 1976 autorisant les autopsies, les dissections et les prelevements des pieces anatomiques humaines pour la recherche medicale, la therapeutique et l’enseignement des sciences de la sante (journal officiel du 15 mai 1976)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "ordonnances/1984/84-06-portant-regime-des-associations-journal-officiel-n-06",
+   "kind": "ordonnance",
+   "number": "84-06",
+   "date": "1984-03-01",
+   "title": "Ordonnance n° 84-06 du 1er mars 1984, portant régime des associations. (Journal Officiel n° 06 du 15 mars 1984)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
+   "id": "ordonnances/1992/92-011-portant-creation-d-etablissements-publics-a-caractere-administratif",
+   "kind": "ordonnance",
+   "number": "92-011",
+   "date": "1992-04-06",
+   "title": "Ordonnance n° 92-011 du 6 avril 1992 portant création d’établissements publics à caractère administratif dénommés hopitaux nationaux. (jo n°9 du 1er mai 1992 p. 271)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "ordonnances/1992/92-012-portant-creation-d-un-etablissement-public-administratif-denomme",
+   "kind": "ordonnance",
+   "number": "92-012",
+   "date": "1992-04-06",
+   "title": "Ordonnance n° 92-012 du 06 avril 1992 portant creation d’un etablissement public administratif denomme « ecole national de sante publique de zinder » (jo n°9 du 1er mai 1992, p.272)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "ordonnances/1992/92-013-portant-creation-d-un-etablissement-public-administratif-denomme",
+   "kind": "ordonnance",
+   "number": "92-013",
+   "date": "1992-04-06",
+   "title": "Ordonnance n° 92-013 du 06 avril 1992 portant creation d’un etablissement public administratif denomme « ecole national de sante publique de niamey » (jo n°9 du 1er mai 1992, p.272)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "ordonnances/1992/92-24-portant-repression-de-l-enrichissement-illicite-journal-officiel",
+   "kind": "ordonnance",
+   "number": "92-24",
+   "date": "1992-06-18",
+   "title": "Ordonnance n° 92-24 du 18 juin 1992, portant répression de l'enrichissement illicite. (Journal Officiel spécial n° 01 du 18 juin 1992)",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "ordonnances/1993/93-012-determinant-les-regles-minima-relatives-a-la-protection",
+   "kind": "ordonnance",
+   "number": "93-012",
+   "date": "1993-03-02",
+   "title": "Ordonnance n° 93-012 du 02 mars 1993, determinant les regles minima relatives a la protection sociale des personnes handicapees (extraits)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
    "id": "ordonnances/1993/93-014-portant-regime-de-l-eau-vu-l-ordonnance-n-93-014",
    "kind": "ordonnance",
    "number": "93-014",
@@ -3700,6 +5870,16 @@
    "articles": 41
   },
   {
+   "id": "ordonnances/1993/93-13-instituant-un-code-d-hygiene-publique-journal-officiel",
+   "kind": "ordonnance",
+   "number": "93-13",
+   "date": "1993-03-02",
+   "title": "Ordonnance n° 93-13 du 2 mars 1993, instituant un code d’hygiène publique. (journal officiel n° sp. 7 mai 1993)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
    "id": "ordonnances/1993/93-16-portant-loi-miniere",
    "kind": "ordonnance",
    "number": "93-16",
@@ -3711,6 +5891,26 @@
    "articles": 131
   },
   {
+   "id": "ordonnances/1993/93-27-portant-sur-les-droits-d-auteurs-les-droits",
+   "kind": "ordonnance",
+   "number": "93-27",
+   "date": "1993-03-30",
+   "title": "Ordonnance n° 93-27 du 30 mars 1993 portant sur les droits d’auteurs, les droits voisins et les expressions de folklore",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
+   "id": "ordonnances/1993/93-31-portant-sur-la-communication-audiovisuelle",
+   "kind": "ordonnance",
+   "number": "93-31",
+   "date": "1993-03-30",
+   "title": "Ordonnance n° 93-31 du 30 mars 1993, portant sur la communication audiovisuelle",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
    "id": "ordonnances/1996/96-008-relati-ve-ala-protection-des-vegetaux-le",
    "kind": "ordonnance",
    "number": "96-008",
@@ -3720,6 +5920,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC017624/ordonnance-n-96-008-relative-a-la-protection-de-vegetaux-ner-1996",
    "text_layer": "publisher-ocr",
    "articles": 45
+  },
+  {
+   "id": "ordonnances/1996/96-024-portant-reglementation-des-institutions-mutualistes-ou-cooperatives-d",
+   "kind": "ordonnance",
+   "number": "96-024",
+   "date": "1996-05-30",
+   "title": "Ordonnance n° 96-024 du 30 mai 1996, portant réglementation des institutions mutualistes ou coopératives d’épargne et de crédit (Journal Officiel n° 02 du 15 janvier 1997)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
   },
   {
    "id": "ordonnances/1996/96-052-fixant-les-redevances-a-percevoir-au-titre-de",
@@ -3741,6 +5951,36 @@
    "source": "https://faolex.fao.org/docs/pdf/ner17031.pdf",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20250202172818 capture of https://faolex.fao.org/docs/pdf/ner17031.pdf"
+  },
+  {
+   "id": "ordonnances/1996/96-69-portant-creation-d-un-etablissement-public-a-caractere",
+   "kind": "ordonnance",
+   "number": "96-69",
+   "date": "1996-11-28",
+   "title": "Ordonnance n° 96-69 du 28 novembre 1996 portant création d’un etablissement public à caractère administratif dénommé « maternité centrale de niamey » (jo du 1er janvier 1997 p. 19)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "ordonnances/1996/96-74-portant-liberalisation-de-l-importation-des-medicaments-et",
+   "kind": "ordonnance",
+   "number": "96-74",
+   "date": "1996-11-28",
+   "title": "Ordonnance n° 96-74 du 28 novembre 1996 portant liberalisation de l’importation des medicaments et produits pharmaceutiques (jo du15 janvier 1997 p.75)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "ordonnances/1996/96-77-portant-creation-d-un-etablissement-public-a-caractere",
+   "kind": "ordonnance",
+   "number": "96-77",
+   "date": "1996-12-11",
+   "title": "Ordonnance n° 96-77 du 11 décembre 1996 portant création d’un etablissement public a caractere administratif denomme «laboratoire national de sante publique et d’expertise» (lanspex)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
   },
   {
    "id": "ordonnances/1997/97-002-portant-legislation-pharmaceutique",
@@ -3776,6 +6016,26 @@
    "articles": 17
   },
   {
+   "id": "ordonnances/1999/99-035-relative-a-l-utilisation-des-substances-d-origine",
+   "kind": "ordonnance",
+   "number": "99-035",
+   "date": "1999-09-03",
+   "title": "Ordonnance n° 99-035 du 3 septembre 1999 relative à l’utilisation des substances d’origine humaine",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "ordonnances/1999/99-036-portant-creation-d-un-etablissement-a-caractere-administratif",
+   "kind": "ordonnance",
+   "number": "99-036",
+   "date": "1999-09-03",
+   "title": "Ordonnance n° 99-036 du 03 septembre 1999 portant creation d’un etablissement a caractere administratif denomme « centre national de transfusion sanguine » (cnts)",
+   "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
    "id": "ordonnances/1999/99-044-portant-creation-organisation-et-fonctionnement-d-une-autorite",
    "kind": "ordonnance",
    "number": "99-044",
@@ -3796,6 +6056,26 @@
    "source_copy": "Internet Archive 20210812090209 capture of https://www.arcep.ne/uploads/documents/ordonnance9945.pdf"
   },
   {
+   "id": "ordonnances/1999/99-11-portant-creation-composition-organisation-et-attributions-des-juridictions",
+   "kind": "ordonnance",
+   "number": "99-11",
+   "date": "1999-05-14",
+   "title": "Ordonnance n° 99-11 du 14 mai 1999, portant création, composition, organisation et attributions des juridictions des mineurs. (Journal Officiel n°13 du 1er juillet 1999)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
+   "id": "ordonnances/1999/99-42-relative-a-la-lutte-contre-la-drogue-au",
+   "kind": "ordonnance",
+   "number": "",
+   "date": "1999-09-23",
+   "title": "Ordonnance 99-42 du 23 septembre 1999 relative à la lutte contre la drogue au Niger. (Journal Officiel n° 23 du 1er décembre 1999)",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
    "id": "ordonnances/1999/99-48-completant-l-ordonnance-n-93-16-portant-loi",
    "kind": "ordonnance",
    "number": "99-48",
@@ -3805,6 +6085,46 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC085880/ordonnance-n-99-48-completant-l-ordonnance-n-93-16-portant-l-ner-1999",
    "text_layer": "publisher-ocr",
    "articles": 3
+  },
+  {
+   "id": "ordonnances/1999/99-50-portant-fixation-des-tarifs-d-alienation-et-d",
+   "kind": "ordonnance",
+   "number": "99-50",
+   "date": "1999-11-22",
+   "title": "Ordonnance n° 99-50 du 22 novembre 1999, portant fixation des tarifs d’aliénation et d’occupation des terres domaniales de la République du Niger. (Journal Officiel n° n° 03 du 1er février 2000)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
+   "id": "ordonnances/1999/99-59-portant-charte-des-partis-politiques-jo-special-n",
+   "kind": "ordonnance",
+   "number": "99-59",
+   "date": "1999-12-20",
+   "title": "Ordonnance n° 99-59 du 20 décembre 1999 portant charte des partis politiques. (JO spécial n° 01 du 27 janvier 2000)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
+  },
+  {
+   "id": "ordonnances/1999/99-65-portant-loi-de-finances-pour-l-annee-budgetaire",
+   "kind": "ordonnance",
+   "number": "99-65",
+   "date": "1999-12-20",
+   "title": "Ordonnance n° 99-65 du 20 décembre 1999, portant Loi de finances pour l'année budgétaire 2000",
+   "source": "http://www.agriculture.gouv.ne/Old/images/sym404/root/dossier/finance/www/phocadownload/LF2000_JO_special_N_19_1999.pdf",
+   "text_layer": "publisher-ocr",
+   "source_copy": "Internet Archive 20210909023926 capture of http://www.agriculture.gouv.ne/Old/images/sym404/root/dossier/finance/www/phocadownload/LF2000_JO_special_N_19_1999.pdf"
+  },
+  {
+   "id": "ordonnances/1999/99-67-portant-regime-de-la-liberte-de-presse-journal",
+   "kind": "ordonnance",
+   "number": "99-67",
+   "date": "1999-12-20",
+   "title": "Ordonnance n° 99-67 du 20 décembre 1999 portant régime de la liberté de presse. (Journal Officiel spécial n° 04 du 31 mai 2000)",
+   "source": "http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
   },
   {
    "id": "ordonnances/2009/2009-26-portant-loi-de-finances-pour-l-annee-budgetaire",
@@ -3850,6 +6170,26 @@
    "articles": 333
   },
   {
+   "id": "ordonnances/2010/2010-86-relative-a-la-lutte-contre-la-traite-des",
+   "kind": "ordonnance",
+   "number": "2010-86",
+   "date": "2010-12-16",
+   "title": "Ordonnance n° 2010-86 du 16 décembre 2010, relative à la lutte contre la traite des personnes",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "ordonnances/2010/2010-95-portant-sur-le-droit-d-auteur-les-droits",
+   "kind": "ordonnance",
+   "number": "2010-95",
+   "date": "2010-12-23",
+   "title": "Ordonnance n° 2010-95 du 23 décembre 2010, portant sur le droit d’auteur, les droits voisins et les expressions du patrimoine culturel traditionnel",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
    "id": "ordonnances/2010/2023-01portantsuspensiondelaconstitution-et-creant-le-conseil-national-pour-la-sauvegarde",
    "kind": "ordonnance",
    "number": "2023-01portantsuspensiondelaConstitution",
@@ -3870,6 +6210,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC248628/ordonnance-n-2011-22-du-23-fevrier-2011-portant-charte-d-acc-ner-2011",
    "text_layer": "born-digital",
    "articles": 34
+  },
+  {
+   "id": "ordonnances/2020/2020-01-modifiant-et-completant-la-loi-n-6127-du",
+   "kind": "ordonnance",
+   "number": "2020-01",
+   "date": "2020-01-27",
+   "title": "Ordonnance n° 2020-01 du 27 janvier 2020, modifiant et complétant la loi n°6127 du 15 juillet 1961, portant institution du code pénal",
+   "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
   },
   {
    "id": "ordonnances/2024/2024-59-portant-loi-de-finances-pour-lannee-budgetaire",
