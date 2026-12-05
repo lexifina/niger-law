@@ -5519,6 +5519,16 @@
    "articles": 3
   },
   {
+   "id": "decrets/2022/2022-250-prn-mp-nti-precisant-les-modalites-d-octroi-de-licences-individuelles",
+   "kind": "decret",
+   "number": "2022-250/PRN/MP/NTI",
+   "date": "2022-03-24",
+   "title": "Décret n° 2022-250/PRN/MP/NTI du 24 mars 2022 précisant les modalités d’octroi de licences individuelles sans appel public à concurrence. NOUVELLES TECHNOLOGIES DE L'INFORMATION",
+   "source": "https://arcep.ne/wp-content/uploads/2024/10/Decret-2022-250-Modalites-doctroi-de-licences-individuelles-sans-appel-public-a-concurrence-.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": null
+  },
+  {
    "id": "decrets/2022/2022-294-prn-me-lcd-fixant-les-modalites-de-gestion-des-terres",
    "kind": "decret",
    "number": "2022-294/PRN/ME/LCD",
@@ -6125,6 +6135,36 @@
    "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/loi_des_finances_2002/JO%20sp%c3%a9cial%20N%c2%b011%202001.pdf",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20210914171358 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/loi_des_finances_2002/JO%20sp%c3%a9cial%20N%c2%b011%202001.pdf"
+  },
+  {
+   "id": "lois/2001/2001-28-autorisant-la-ratification-du-protocole-d-accord-signe",
+   "kind": "loi",
+   "number": "2001-28",
+   "date": "2001-12-27",
+   "title": "Loi n° 2001-28 du 27 décembre 2001 autorisant la ratification du protocole d’Accord signé le 27 mal 2001 entre la Grande Jamahiriya Arabe Hbyenne populaire et socialiste et",
+   "source": "https://faolex.fao.org/docs/pdf/ner50951.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); unreadable publisher OCR, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20250130151031 capture of https://faolex.fao.org/docs/pdf/ner50951.pdf"
+  },
+  {
+   "id": "lois/2001/2001-29-portant-dissolution-de-la-societe-nationale-des-eaux",
+   "kind": "loi",
+   "number": "2001-29",
+   "date": "2001-12-31",
+   "title": "Loi n° 2001-29 du 31 décembre 2001, portant dissolution de la société nationale des eaux (SNE)",
+   "source": "https://faolex.fao.org/docs/pdf/ner50951.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); unreadable publisher OCR, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20250130151031 capture of https://faolex.fao.org/docs/pdf/ner50951.pdf"
+  },
+  {
+   "id": "lois/2001/2001-31-autorisant-la-ratification-de-l-accord-portant-revision",
+   "kind": "loi",
+   "number": "2001-31",
+   "date": "2001-12-31",
+   "title": "Loi n° 2001-31 du 31 décembre 2001, autorisant la ratification de l'Accord portant révision de l'Accord instituant une Organisation afrienine de la propriété intellectuelle (OAPT), signé le 24 février 1999 à Bangui",
+   "source": "https://faolex.fao.org/docs/pdf/ner50951.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); unreadable publisher OCR, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20250130151031 capture of https://faolex.fao.org/docs/pdf/ner50951.pdf"
   },
   {
    "id": "lois/2001/2001-32-portant-orientation-de-la-politique-d-amenagement",
