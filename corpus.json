@@ -4732,6 +4732,16 @@
    "source_copy": "Internet Archive 20210912165850 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/Attributions_MF/D.2011-053%20du%2018%20mai%202011.pdf"
   },
   {
+   "id": "decrets/2011/2011-054-prn-mf-portant-organisation-du-ministere-des-finances",
+   "kind": "decret",
+   "number": "2011-054/PRN/MF",
+   "date": "2011-05-18",
+   "title": "Décret n° 2011-054/PRN/MF du 18 mai 2011 portant organisation du Ministère des Finances",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/Organisation_du_MF/Decr%c3%a9t%20N%c2%b0%202011-054-PRN-MF%20du%2018%20Mai%202011.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210912170820 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/Organisation_du_MF/Decr%c3%a9t%20N%c2%b0%202011-054-PRN-MF%20du%2018%20Mai%202011.pdf"
+  },
+  {
    "id": "decrets/2011/2011-124-prn-mfp-e-determinant-les-attributions-du-ministre-de-la",
    "kind": "decret",
    "number": "2011-124/PRN/MFP/E",
@@ -6667,6 +6677,46 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC065330/loi-n-2003-04-portant-code-de-l-electricite-ner-2003",
    "text_layer": "publisher-ocr",
    "articles": 69
+  },
+  {
+   "id": "lois/2003/2003-05-portant-loi-de-regle-loi-n-2003-07",
+   "kind": "loi",
+   "number": "2003-05",
+   "date": "2003-02-12",
+   "title": "Loi n° 2003-05 du 12 février 2003 portant loi de règle- Loi n°2003-07 du 12 février 2003 portant loi de règlement pour l’année budgétaire 1997... 971 ment pour l’année budgétaire 1999 996 Loi n° 2003-06 du 12 février 2003 portant loi de règle- Loi n°",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/lois_de_reglement/LR_1997_1998_1999_2000.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210912173247 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/lois_de_reglement/LR_1997_1998_1999_2000.pdf"
+  },
+  {
+   "id": "lois/2003/2003-06-portant-loi-de-reglement-pour-l-annee-budgetaire",
+   "kind": "loi",
+   "number": "2003-06",
+   "date": "2003-02-12",
+   "title": "Loi n° 2003-06 du 12 février 2003 portant loi de règlement pour l’année budgétaire 1998",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/lois_de_reglement/LR_1997_1998_1999_2000.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210912173247 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/lois_de_reglement/LR_1997_1998_1999_2000.pdf"
+  },
+  {
+   "id": "lois/2003/2003-07-portant-loi-de-reglement-pour-l-annee-budgetaire",
+   "kind": "loi",
+   "number": "2003-07",
+   "date": "2003-02-12",
+   "title": "Loi n° 2003-07 du 12 février 2003 portant loi de règlement pour l’année budgétaire 1999",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/lois_de_reglement/LR_1997_1998_1999_2000.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210912173247 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/lois_de_reglement/LR_1997_1998_1999_2000.pdf"
+  },
+  {
+   "id": "lois/2003/2003-08-portant-loi-de-reglement-pour-l-annee-budgetaire",
+   "kind": "loi",
+   "number": "2003-08",
+   "date": "2003-02-12",
+   "title": "Loi n° 2003-08 du 12 février 2003 portant loi de règlement pour l’année budgétaire 2000",
+   "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/lois_de_reglement/LR_1997_1998_1999_2000.pdf",
+   "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
+   "source_copy": "Internet Archive 20210912173247 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/dossier/finance/www/phocadownload/lois_de_reglement/LR_1997_1998_1999_2000.pdf"
   },
   {
    "id": "lois/2003/2003-15-relative-au-depot-legal-journal-officiel-n-12",
