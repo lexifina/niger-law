@@ -4490,6 +4490,16 @@
    "articles": 24
   },
   {
+   "id": "decrets/2000/2000-227-prn-pm-portant-creation-attributions-et-composition-du-conseil-national",
+   "kind": "decret",
+   "number": "2000-227/PRN/PM",
+   "date": "2000-08-04",
+   "title": "Décret n° 2000-227/PRN/PM du 04 août 2000 portant création, attributions et composition du Conseil National de l’Environnement pour un Développement Durable(CNEDD) fait obligation à cette structure d’appuyer l’intégration de la dimension changements",
+   "source": "https://amenagementduterritoire.gouv.ne/wp-content/uploads/2023/02/GIUDE-ELABORATION-SRAT-CC.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Internet Archive 20230728222526 capture of https://amenagementduterritoire.gouv.ne/wp-content/uploads/2023/02/GIUDE-ELABORATION-SRAT-CC.pdf"
+  },
+  {
    "id": "decrets/2000/2000-272-prn-pm-modifiant-et-completant-le-decret-no-96-004-pm",
    "kind": "decret",
    "number": "2000-272/PRN/PM",
@@ -7342,6 +7352,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC190570/loi-n-98-11-du-7-mai-1998-portant-creation-d-un-etablissemen-ner-1998",
    "text_layer": "born-digital",
    "articles": 8
+  },
+  {
+   "id": "lois/1998/98-12-portant-orientation-du-systeme-educatif-nigerien",
+   "kind": "loi",
+   "number": "98-12",
+   "date": "1998-06-01",
+   "title": "Loi n° 98-12 du 1er juin 1998, portant orientation du système éducatif nigérien",
+   "source": "http://www.mept.gouv.ne/images/ressources/lois/LOSEN.pdf",
+   "text_layer": "born-digital",
+   "source_copy": null
   },
   {
    "id": "lois/1998/98-14-portant-orientation-organisation-et-promotion-des-activites-physiques",
