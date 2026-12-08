@@ -407,6 +407,16 @@
    "source_copy": "Internet Archive 20251013003221 capture of https://interieur.gouv.ne/wp-content/uploads/2025/09/ONG-reconnues-1993.pdf"
   },
   {
+   "id": "arretes/1993/36-mj-portant-modalites-d-application-de-l-article-1",
+   "kind": "arrete",
+   "number": "36/MJ",
+   "date": "1993-10-19",
+   "title": "Arrêté n° 36/MJ du 19 octobre 1993, portant modalités d’application de l’article 1 de l’ordonnance n°93-06 relative au Conseil supérieur de la magistrature. (Journal Officiel n° 21 du 1er novembre 1993)",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-recueil_thematique_de_textes_legislatifs_et_reglementaires, text of https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf; source type niger_official_pdfs)"
+  },
+  {
    "id": "arretes/1994/010-mi-at-dapj-sur-avenue-mouhamed-el-kadhafi-a-300-m",
    "kind": "arrete",
    "number": "010/MI/AT/DAPJ",
@@ -569,6 +579,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC146488/arrete-n-053pm-se-cnedd-du-21-juillet-1997-portant-creation-ner-1997",
    "text_layer": "born-digital",
    "articles": 11
+  },
+  {
+   "id": "arretes/1997/157-mci-mcc-portant-ordre-tarifaire-relatif-au-droit-d-auteur",
+   "kind": "arrete",
+   "number": "157/MCI/MCC",
+   "date": "1997-10-14",
+   "title": "Arrêté n° 157/MCI/MCC du 14 octobre 1997, portant ordre tarifaire relatif au droit d’auteur, aux droits voisins et aux expressions du folklore",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-recueil_thematique_de_textes_legislatifs_et_reglementaires, text of https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf; source type niger_official_pdfs)"
   },
   {
    "id": "arretes/1997/22-pm-de-la-fonction-publique-et-du-travail",
@@ -1092,6 +1112,16 @@
    "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
   },
   {
+   "id": "arretes/1999/38-mj-dh-daaf-portant-attributions-du-secretaire-permanent-du-conseil-superieur",
+   "kind": "arrete",
+   "number": "38/MJ/DH/DAAF",
+   "date": "1999-08-30",
+   "title": "Arrêté n° 38/MJ/DH/DAAF du 30 août 1999, portant attributions du secrétaire permanent du Conseil supérieur de la magistrature. (Journal Officiel n° 19 du 1er Octobre 1999)",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-recueil_thematique_de_textes_legislatifs_et_reglementaires, text of https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf; source type niger_official_pdfs)"
+  },
+  {
    "id": "arretes/1999/83-mh-e-sg-portant-creation-attributions-et-composition-du",
    "kind": "arrete",
    "number": "83/MH/E/SG",
@@ -1260,6 +1290,26 @@
    "source": "http://www.nigerdiaspora.net/journaux/damagaram_01_07_10.pdf",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20100715115903 capture of http://www.nigerdiaspora.net/journaux/damagaram_01_07_10.pdf"
+  },
+  {
+   "id": "arretes/2001/028-mdr-dep-portant-crfa-tion-et-attributions-du-comite-de",
+   "kind": "arrete",
+   "number": "028/MDR/DEP",
+   "date": "2001-02-27",
+   "title": "Arrêté n° 028/MDR/DEP du 27 fevrier 2001, portant crfa. tion et attributions du Comite de pilotage (CP) du Programme de developpement des services financiers ruraux (PDSFR)",
+   "source": "https://faolex.fao.org/docs/pdf/ner64909.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-faolex-ner64909, text of https://faolex.fao.org/docs/pdf/ner64909.pdf; source type faolex-cdx)"
+  },
+  {
+   "id": "arretes/2001/03-mme-dm-portant-protection-contrc-jes-dangers-des-rayonnements-ionisants",
+   "kind": "arrete",
+   "number": "03/MME/DM",
+   "date": "2001-01-08",
+   "title": "Arrêté n° 03/MME/DM du 8 janvier 2001, portant protection contrc Jes dangers des rayonnements ionisants dans le sectcur minier",
+   "source": "https://faolex.fao.org/docs/pdf/ner64904.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-faolex-ner64904, text of https://faolex.fao.org/docs/pdf/ner64904.pdf; source type faolex-cdx)"
   },
   {
    "id": "arretes/2001/03-mme-dm-portant-protection-contre-les-dangers-des",
@@ -1434,6 +1484,16 @@
    "articles": 9
   },
   {
+   "id": "arretes/2001/77-mdr-cab-modifiant-l-arrete-n-22-mdr-dep-du",
+   "kind": "arrete",
+   "number": "77/MDR/CAB",
+   "date": "2001-06-21",
+   "title": "Arrêté n° 77/MDR/CAB du 21 juin 2001, modifiant l'arrete n° 22/MDR/DEP du 3 avril 2000, portant creation et attributions de l'Unite de gestion du projet de promotion des exportations agro-pastorales (UGP)",
+   "source": "https://faolex.fao.org/docs/pdf/ner30776.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-faolex-ner30776, text of https://faolex.fao.org/docs/pdf/ner30776.pdf; source type faolex-cdx)"
+  },
+  {
    "id": "arretes/2001/77-mdr-cab-portant-creation-et-attributions-de-l-unite-de",
    "kind": "arrete",
    "number": "77/MDR/CAB",
@@ -1443,6 +1503,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC030776/arrete-n-77-mdr-cab-portant-creation-et-attributions-de-l-un-ner-2001",
    "text_layer": "publisher-ocr",
    "articles": 7
+  },
+  {
+   "id": "arretes/2001/78-mdr-cab-modifiant-parrete-n-18-mdr-dep-du-30",
+   "kind": "arrete",
+   "number": "78/MDR/CAB",
+   "date": "2001-06-21",
+   "title": "Arrêté n° 78/MDR/CAB du 21 juin 2001, modifiant Parrete n° 18/MDR/DEP du 30 mars 2000 portant creation et attributions du Comite de suivi et d'orientation du projet de promotion des exportations agro-pastorales (CSO)",
+   "source": "https://faolex.fao.org/docs/pdf/ner30777.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-faolex-ner30777, text of https://faolex.fao.org/docs/pdf/ner30777.pdf; source type faolex-cdx)"
   },
   {
    "id": "arretes/2001/78-mdr-cab-portant-creation-et-attributions-du-comite-de",
@@ -3305,6 +3375,16 @@
    "articles": 3
   },
   {
+   "id": "decrets/1970/70-194-prn-mj-fixant-les-conditions-d-application-de-la-loi",
+   "kind": "decret",
+   "number": "70-194/PRN/MJ",
+   "date": "1970-08-10",
+   "title": "Décret n° 70-194/PRN/MJ du 10 août 1970, fixant les conditions d’application de la loi n° 69-40 du 30 septembre 1969 instituant la contrainte par corps pour le recouvrement de certaines dettes civiles et commerciales. (Journal Officiel n° 16 du 15 août 1970)",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-recueil_thematique_de_textes_legislatifs_et_reglementaires, text of https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf; source type niger_official_pdfs)"
+  },
+  {
    "id": "decrets/1970/70-266-prn-dircab-determinant-les-attributions-du-ministre-des-finances-ct",
    "kind": "decret",
    "number": "70-266/PRN/DIRCAB",
@@ -3435,6 +3515,16 @@
    "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/archives_loi_organique/JO%20N%c2%b020%20du%2015%20Octobre%201984.pdf",
    "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
    "source_copy": "Internet Archive 20210914170443 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/archives_loi_organique/JO%20N%c2%b020%20du%2015%20Octobre%201984.pdf"
+  },
+  {
+   "id": "decrets/1984/84-49-pcms-mi-portant-modalites-d-application-de-l-ordonnance-portant",
+   "kind": "decret",
+   "number": "84-49/PCMS/MI",
+   "date": "1984-03-01",
+   "title": "Décret n° 84-49/PCMS/MI du 1er mars 1984, portant modalités d'application de l'ordonnance portant régime des associations (Journal Officiel n° 06 du 15 mars 1984)",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-recueil_thematique_de_textes_legislatifs_et_reglementaires, text of https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf; source type niger_official_pdfs)"
   },
   {
    "id": "decrets/1985/85-56-pcms-mettant-fin-aux-tsmctous-haut-commissaire-de-l",
@@ -3579,6 +3669,16 @@
    "articles": 14
   },
   {
+   "id": "decrets/1989/89-074-pcsm-mag-e-portant-modalites-d-application-de-l-ordonnance-portant",
+   "kind": "decret",
+   "number": "89-074/PCSM/MAG/E",
+   "date": "1989-04-07",
+   "title": "Décret n° 89-074/PCSM/MAG/E du 7 Avril 1989 portant modalités d'application de l'ordonnance portant régime des organismes ruraux à caractère coopératif et mutualiste. (Journal Officiel n° 9 du 1er mai 1989)",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-recueil_thematique_de_textes_legislatifs_et_reglementaires, text of https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf; source type niger_official_pdfs)"
+  },
+  {
    "id": "decrets/1989/89-075-pcms-mfp-fp-msp-as-cf-portant-statut-particulier-des-personnels-du-cadre-de",
    "kind": "decret",
    "number": "89-075/pcms/mfp/fp/msp/as/cf",
@@ -3587,6 +3687,16 @@
    "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "decrets/1989/89-114-pcms-mf-portant-modalites-d-octroi-et-de-retrait-du",
+   "kind": "decret",
+   "number": "89-114/PCMS/MF",
+   "date": "1989-04-27",
+   "title": "Décret n° 89-114/PCMS/MF du 27 avril 1989, portant modalités d'octroi et de retrait du privilège des banques. (Journal Officiel n° 11 du 1er juin 1989)",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-recueil_thematique_de_textes_legislatifs_et_reglementaires, text of https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf; source type niger_official_pdfs)"
   },
   {
    "id": "decrets/1991/91-07-prn-chan-creant-une-grande-chancellerie-des-ordres-nationaux",
@@ -3680,6 +3790,16 @@
    "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "decrets/1996/96-416-prn-mef-p-portant-reglementation-des-institutions-mutualistes-ou-cooperatives-d",
+   "kind": "decret",
+   "number": "96-416/PRN/MEF/P",
+   "date": "1996-11-09",
+   "title": "Décret n° 96-416/PRN/MEF/P du 9 novembre 1996, portant réglementation des institutions mutualistes ou coopératives d’épargne et de crédit. (Journal Officiel n° 23 du 1er décembre 1996)",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-recueil_thematique_de_textes_legislatifs_et_reglementaires, text of https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf; source type niger_official_pdfs)"
   },
   {
    "id": "decrets/1996/96-430-prn-mag-e-determinant-les-modalites-d-application-de-i-ordonnance",
@@ -4482,6 +4602,16 @@
    "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
   },
   {
+   "id": "decrets/2005/2005-362-prn-pm-portant-organisation-du-haut-commissariat-a-la-modernisation",
+   "kind": "decret",
+   "number": "2005-362/PRN/PM",
+   "date": "2005-12-30",
+   "title": "Décret n° 2005-362/PRN/PM du 30 décembre 2005, portant organisation du Haut commissariat à la modernisation de l’Etat. (Journal Officiel n° 04 du 15 février 2006)",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-recueil_thematique_de_textes_legislatifs_et_reglementaires, text of https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf; source type niger_official_pdfs)"
+  },
+  {
    "id": "decrets/2005/2005-42-prn-mra-determinant-les-attributions-du-ministere-des",
    "kind": "decret",
    "number": "2005-42/PRN/MRA",
@@ -4513,6 +4643,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC065674/decret-n-2005-47-prn-mhe-lcd-determinant-les-attributions-du-ner-2005",
    "text_layer": "publisher-ocr",
    "articles": 3
+  },
+  {
+   "id": "decrets/2005/2005-48-prn-mj-determinant-les-attributions-du-ministre-de-la-justice",
+   "kind": "decret",
+   "number": "2005-48/PRN/MJ",
+   "date": "2005-02-18",
+   "title": "Décret n° 2005-48/PRN/MJ du 18 février 2005, déterminant les attributions du ministre de la justice, garde des sceaux. (Journal Officiel n° 12 du 15 juin 2005)",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-recueil_thematique_de_textes_legislatifs_et_reglementaires, text of https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf; source type niger_official_pdfs)"
   },
   {
    "id": "decrets/2005/2005-51-prn-pm-portant-creation-d-un-haut-commissariat-a-l",
@@ -4728,6 +4868,16 @@
    "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "decrets/2008/2008-244-prn-mfp-t-portant-modalites-d-application-de-la-loi-n",
+   "kind": "decret",
+   "number": "2008-244/PRN/MFP/T",
+   "date": "2008-07-31",
+   "title": "Décret n° 2008-244/PRN/MFP/T du 31 juillet 2008, portant modalités d’application de la loi n° 2007-26 du 23 juillet 2007 portant Statut général de la fonction publique de l’Etat",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-recueil_thematique_des_lois_et_reglements_edition-2020, text of https://justice.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf; source type niger_official_pdfs)"
   },
   {
    "id": "decrets/2009/2009-224-prn-mu-h-fixant-les-modalites-dapplication-des",
@@ -5252,6 +5402,16 @@
    "articles": 199
   },
   {
+   "id": "decrets/2016/2016-642-prn-pm-fixant-les-prix-minima-et-maxima-des-dossiers",
+   "kind": "decret",
+   "number": "2016-642/PRN/PM",
+   "date": "2016-12-01",
+   "title": "Décret n° 2016-642/PRN/PM du 1er décembre 2016, fixant les prix minima et maxima des dossiers d’appel d’offres et le taux de la redevance de régulation des marches publics et des délégations de service public. (JO sp n° 02 du 12 janvier 2017)",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-recueil_thematique_des_lois_et_reglements_edition-2020, text of https://justice.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf; source type niger_official_pdfs)"
+  },
+  {
    "id": "decrets/2017/2017-025-prn-mf-modifiant-et-completant-le-decret-n-portant-organisation",
    "kind": "decret",
    "number": "2017-025/PRN/MF",
@@ -5260,6 +5420,16 @@
    "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/Organisation_du_MF/Decret%202017_095_PRN_MF_du_17_fevrier_2017.pdf",
    "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
    "source_copy": "Internet Archive 20210914160621 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/Organisation_du_MF/Decret%202017_095_PRN_MF_du_17_fevrier_2017.pdf"
+  },
+  {
+   "id": "decrets/2017/2017-219-prn-mm-portant-organisation-du-ministere-des-mines-rapport-du",
+   "kind": "decret",
+   "number": "2017-219/PRN/MM",
+   "date": "2017-03-23",
+   "title": "Décret n° 2017-219/PRN/MM du 23 mars 2017, portant organisation du Ministére des Mines ; rapport du Ministre des Mines",
+   "source": "https://faolex.fao.org/docs/pdf/ner213453.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-faolex-ner213453, text of https://faolex.fao.org/docs/pdf/ner213453.pdf; source type faolex-cdx)"
   },
   {
    "id": "decrets/2017/2017-284-prn-mc-psp-mj-mf-pertant-modification-du-decret-n-2014-503-prn",
@@ -5495,6 +5665,16 @@
    "source_copy": "Internet Archive 20210909160253 capture of http://www.agriculture.gouv.ne/Old/images/sym404/root/home/education/www/decrets/Decret2018-267-du%2020Avril2018.pdf"
   },
   {
+   "id": "decrets/2018/2018-302-prn-mj-fixant-le-bareme-des-honoraires-des-mandataires-judiciaires",
+   "kind": "decret",
+   "number": "2018-302/PRN/MJ",
+   "date": "2018-04-30",
+   "title": "Décret n° 2018-302/PRN/MJ du 30 avril 2018, fixant le barème des honoraires des mandataires judiciaires dans les procédures collectives d’apurement du passif (JOsp n° 04 du 30 avril 2018)",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-recueil_thematique_des_lois_et_reglements_edition-2020, text of https://justice.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf; source type niger_official_pdfs)"
+  },
+  {
    "id": "decrets/2018/2018-303-prn-md-u-l-portant-modalites-d-application-de-la-loi-n",
    "kind": "decret",
    "number": "2018-303/PRN/MD/U/L",
@@ -5514,6 +5694,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC187534/decret-n-2018-308-prn-misp-d-acr-du-04-mai-2018-portant-sur-ner-2018",
    "text_layer": "born-digital",
    "articles": 15
+  },
+  {
+   "id": "decrets/2018/2018-429-prn-mj-determinant-les-modalites-de-creation-de-fonctionnement-de",
+   "kind": "decret",
+   "number": "2018-429/PRN/MJ",
+   "date": "2018-06-22",
+   "title": "Décret n° 2018-429/PRN/MJ du 22 juin 2018, déterminant les modalités de création, de fonctionnement, de financement et d'inspection des centres d'accueil et de protection des victimes de la traite des personnes",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-recueil_thematique_des_lois_et_reglements_edition-2020, text of https://justice.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf; source type niger_official_pdfs)"
   },
   {
    "id": "decrets/2018/2018-431-prn-mdul-mf-les-travaux-d-amenagement-et-de-bitumage-ont",
@@ -5631,6 +5821,16 @@
    "source_copy": null
   },
   {
+   "id": "decrets/2018/2018-908-prn-mj-portant-organisation-du-ministere-de-la-justice-jo",
+   "kind": "decret",
+   "number": "2018-908/PRN/MJ",
+   "date": "2018-12-28",
+   "title": "Décret n° 2018-908/PRN/MJ du 28 décembre 2018, portant organisation du Ministère de la Justice (JO n° 06 du 15 mars 2019)",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-recueil_thematique_des_lois_et_reglements_edition-2020, text of https://justice.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf; source type niger_official_pdfs)"
+  },
+  {
    "id": "decrets/2019/2019-027-prn-mesu-dd-portant-modalites-dapplication-de-la-loi-n-2018",
    "kind": "decret",
    "number": "2019-027/PRN/MESU/DD",
@@ -5640,6 +5840,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC214668/decret-n-2019-027-prn-mesu-dd-du-11-janvier-2019-portant-mod-ner-2019",
    "text_layer": "publisher-ocr",
    "articles": 85
+  },
+  {
+   "id": "decrets/2019/2019-116-prn-mfp-ra-mf-fixant-les-indemnites-de-deplacement-des-fonctionnaires-contractuels",
+   "kind": "decret",
+   "number": "2019-116/PRN/MFP/RA/MF",
+   "date": "2019-02-15",
+   "title": "Décret n° 2019-116/PRN/MFP/RA/MF du 15 février 2019 fixant les indemnités de déplacement des fonctionnaires, contractuels et auxiliaires des administrations et établissement publics de l'État Décret N°2019-116/PRN/MFP/RA/MF du 15 février 2019 fixant l",
+   "source": "https://finances.gouv.ne/index.php/budget-1/reglementations-budgetaires/modalites-d-execution-du-budget/file/490-decret-n-2019-116-prn-mfp-ra-mf-du-15-fevrier-2019-fixant-les-indemnites-de-deplacement-des-fonctionnaires-contractuels-et-auxiliaires-des-administrations-et-etablissement-publics-de-l-etat",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-cc-bc12ad2f3c6679, text of https://finances.gouv.ne/index.php/budget-1/reglementations-budgetaires/modalites-d-execution-du-budget/file/490-decret-n-2019-116-prn-mfp-ra-mf-du-15-fevrier-2019-fixant-les-indemnites-de-deplacement-des-fonctionnaires-contractuels-et-auxiliaires-des-administrations-et-etablissement-publics-de-l-etat; source type ne_official_common_crawl)"
   },
   {
    "id": "decrets/2019/2019-218-prn-mf-portant-creation-organisation-et",
@@ -5690,6 +5900,16 @@
    "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "decrets/2019/2019-598-prn-mf-modifiant-et-completant-le-decret-n-2018-497",
+   "kind": "decret",
+   "number": "2019-598/PRN/MF",
+   "date": "2019-10-18",
+   "title": "Décret n° 2019-598/PRN/MF du 18 octobre 2019, modifiant et complétant le décret n°2018-497/PRN/MF du 20 juillet 2018, portant organisation du Ministére des Finances ; le décret n°2016-376/PRN/MAG/EL du 22 juillet 2016, portant organisation du Ministére de l'Agriculture et de l’Elevage",
+   "source": "https://faolex.fao.org/docs/pdf/ner216681.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-faolex-ner216681, text of https://faolex.fao.org/docs/pdf/ner216681.pdf; source type faolex-cdx)"
   },
   {
    "id": "decrets/2019/2019-599-prn-mj-portant-modalites-d-application-de-la-loi-n",
@@ -6195,6 +6415,16 @@
    "articles": 4
   },
   {
+   "id": "lois/1964/64-38-prohibant-la-conclusion-de-pactes-sur-le-reglement",
+   "kind": "loi",
+   "number": "64-38",
+   "date": "1964-09-05",
+   "title": "Loi n° 64-38 du 5 septembre 1964, prohibant la conclusion de pactes sur le règlement des indemnités dues aux victimes d’accidents. (Journal Officiel n° 22 du 15 novembre 1964)",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-recueil_thematique_de_textes_legislatifs_et_reglementaires, text of https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf; source type niger_official_pdfs)"
+  },
+  {
    "id": "lois/1965/65-015-instituant-une-obligation-d-assurance-en-matiere-de",
    "kind": "loi",
    "number": "65-015",
@@ -6234,6 +6464,16 @@
    "source": "https://www.impots.gouv.ne/media/loi/1967.pdf",
    "text_layer": "text by OCR (Tesseract 5.4, tessdata_fast); scan without a text layer, read from the page images (not proofread)",
    "source_copy": "Internet Archive 20230728030555 capture of https://www.impots.gouv.ne/media/loi/1967.pdf"
+  },
+  {
+   "id": "lois/1967/67-15-relative-a-la-defense-des-interets-civils-de",
+   "kind": "loi",
+   "number": "67-15",
+   "date": "1967-03-18",
+   "title": "Loi n° 67-15 du 18 mars 1967 relative à la défense des intérêts civils de mineurs devant les juridictions répressives. (Journal Officiel n° 7 du 1er avril 1967)",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-recueil_thematique_de_textes_legislatifs_et_reglementaires, text of https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf; source type niger_official_pdfs)"
   },
   {
    "id": "lois/1968/68-31-portant-loi-de-finances-pour-l-annee-budgetaire",
@@ -6337,6 +6577,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC002294/loi-n-74-7-du-4-mars-1974-fixant-le-regime-forestier-ner-1974",
    "text_layer": "born-digital",
    "articles": 58
+  },
+  {
+   "id": "lois/1990/90-18-portant-reglementation-bancaire-journal-officiel-n-17-du",
+   "kind": "loi",
+   "number": "90-18",
+   "date": "1990-08-06",
+   "title": "Loi n° 90-18 du 6 août 1990 portant réglementation bancaire (Journal Officiel n ° 17 du 1er septembre 1990)",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-recueil_thematique_de_textes_legislatifs_et_reglementaires, text of https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf; source type niger_official_pdfs)"
   },
   {
    "id": "lois/1990/90-22-ratifiant-l-ordonnance-n-90-01-du-3",
@@ -7384,6 +7634,16 @@
    "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
   },
   {
+   "id": "lois/2011/2011-42-fixant-les-regles-applicables-a-l-assistance-juridique",
+   "kind": "loi",
+   "number": "2011-42",
+   "date": "2011-12-14",
+   "title": "Loi n° 2011-42 du 14 décembre 2011, fixant les règles applicables à l’assistance juridique et judiciaire et créant un établissement public à caractère administratif dénommé «Agence nationale de l’assistance juridique et judiciaire»",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-recueil_thematique_des_lois_et_reglements_edition-2020, text of https://justice.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf; source type niger_official_pdfs)"
+  },
+  {
    "id": "lois/2011/2011-43-portant-revision-de-l-article-83-de-la",
    "kind": "loi",
    "number": "2011-43",
@@ -7392,6 +7652,16 @@
    "source": "https://www.assemblee.ne/images/Documents/Loi_modif_Constitution_Art_83.pdf",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20210926190619 capture of https://www.assemblee.ne/images/Documents/Loi_modif_Constitution_Art_83.pdf"
+  },
+  {
+   "id": "lois/2012/2012-08-determinant-les-attributions-la-composition-l-organisation-et",
+   "kind": "loi",
+   "number": "2012-08",
+   "date": "2012-03-26",
+   "title": "Loi organique n° 2012-08 du 26 mars 2012, déterminant les attributions, la composition, l'organisation et le fonctionnement de la Cour des comptes. (JO n° 09 du 1er mai 2012)",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-recueil_thematique_des_lois_et_reglements_edition-2020, text of https://justice.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf; source type niger_official_pdfs)"
   },
   {
    "id": "lois/2012/2012-09-portant-loi-organique-relative-aux-lois-de-finances",
@@ -7412,6 +7682,16 @@
    "source": "http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/textes_elaboration_budget/2012josp10%20-%20Loi%20organique%20Loi%20de%20finances%20-%20PNAEPA.pdf",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20210914173255 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/textes_elaboration_budget/2012josp10%20-%20Loi%20organique%20Loi%20de%20finances%20-%20PNAEPA.pdf"
+  },
+  {
+   "id": "lois/2012/2012-34-portant-composition-attributions-organisation-et-fonctionnement-du-conseil",
+   "kind": "loi",
+   "number": "2012-34",
+   "date": "2012-06-07",
+   "title": "Loi n° 2012-34 du 07 juin 2012, portant composition, attributions, organisation et fonctionnement du Conseil supérieur de la communication (CSC)",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-recueil_thematique_des_lois_et_reglements_edition-2020, text of https://justice.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf; source type niger_official_pdfs)"
   },
   {
    "id": "lois/2012/2012-35-determinant-l-organisation-le-fonctionnement-de-la-cour",
@@ -7605,6 +7885,16 @@
    "source": "https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20250714220533 capture of https://douanes.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf"
+  },
+  {
+   "id": "lois/2014/2014-51-portant-definition-et-repression-de-l-usure-jo",
+   "kind": "loi",
+   "number": "2014-51",
+   "date": "2014-10-23",
+   "title": "Loi n° 2014-51 du 23 octobre 2014, portant définition et répression de l’usure. (JO n° 23 du 1er décembre 2014)",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-recueil_thematique_des_lois_et_reglements_edition-2020, text of https://justice.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf; source type niger_official_pdfs)"
   },
   {
    "id": "lois/2014/2014-58-portant-loi-relative-au-traitement-de-comptes-dormants",
@@ -7916,6 +8206,16 @@
    "source_copy": "Internet Archive 20211228232351 capture of https://www.assemblee.ne/images/lois/lois_adoptees_2017.pdf"
   },
   {
+   "id": "lois/2017/2017-05-portant-institution-du-travail-d-interet-general",
+   "kind": "loi",
+   "number": "2017-05",
+   "date": "2017-03-31",
+   "title": "Loi n° 2017-05 du 31 mars 2017, portant institution du Travail d'intérêt général",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/Code_penal_et_CPP_Edition_Janvier_2018.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-code_penal_et_cpp_edition_janvier_2018, text of https://justice.gouv.ne/images/lois/pdfs/Code_penal_et_CPP_Edition_Janvier_2018.pdf; source type niger_official_pdfs)"
+  },
+  {
    "id": "lois/2017/2017-08-determinant-les-principes-fondamentaux-du-regime-penitentiaire-au",
    "kind": "loi",
    "number": "2017-08",
@@ -7985,6 +8285,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC169345/loi-n-2017-27-du-28-avril-2017-portant-bail-emphyteotique-ner-2017",
    "text_layer": "publisher-ocr",
    "articles": 14
+  },
+  {
+   "id": "lois/2017/2017-28-relative-a-la-protection-des-donnees-a-caractere",
+   "kind": "loi",
+   "number": "2017-28",
+   "date": "2017-05-03",
+   "title": "Loi n° 2017-28 du 03 mai 2017, relative à la protection des données à caractère personnel. (JO n° 13 du 1er juillet 2017)",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-recueil_thematique_des_lois_et_reglements_edition-2020, text of https://justice.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf; source type niger_official_pdfs)"
   },
   {
    "id": "lois/2017/2017-38-portant-loi-de-reglement-pour-l-annee-2015",
@@ -8098,6 +8408,16 @@
    "source": "https://arcep.ne/wp-content/uploads/2024/10/Loi-2018-23-Communication_Audio_Visuelle.pdf",
    "text_layer": "born-digital",
    "source_copy": null
+  },
+  {
+   "id": "lois/2018/2018-24-portant-statut-des-mandataires-judiciaires-en-republique-du",
+   "kind": "loi",
+   "number": "2018-24",
+   "date": "2018-04-27",
+   "title": "Loi n° 2018-24 du 27 avril 2018, portant Statut des Mandataires Judiciaires en République du Niger. (JOsp n° 04 du 30 avril 2018)",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-recueil_thematique_des_lois_et_reglements_edition-2020, text of https://justice.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf; source type niger_official_pdfs)"
   },
   {
    "id": "lois/2018/2018-25-fixant-les-principes-fondamentaux-de-la-construction-et",
@@ -8677,6 +8997,16 @@
    "source_copy": "Internet Archive 20210914160012 capture of http://www.agriculture.gouv.ne/Old/images/Turr/root/home/finance/www/phocadownload/LF_1990/JO%20Special%20N%c2%b0%2004%201989.pdf"
   },
   {
+   "id": "ordonnances/1989/89-17-portant-creation-d-un-privilege-special-en-faveur",
+   "kind": "ordonnance",
+   "number": "89-17",
+   "date": "1989-04-27",
+   "title": "Ordonnance n° 89-17 du 27 avril 1989, portant création d'un privilège spécial en faveur des banques. (Journal Officiel n° 11 du 1er juin 1989)",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-recueil_thematique_de_textes_legislatifs_et_reglementaires, text of https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf; source type niger_official_pdfs)"
+  },
+  {
    "id": "ordonnances/1992/92-011-portant-creation-d-etablissements-publics-a-caractere-administratif",
    "kind": "ordonnance",
    "number": "92-011",
@@ -8705,6 +9035,16 @@
    "source": "http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger",
    "text_layer": "born-digital",
    "source_copy": "Internet Archive 20210813023820 capture of http://www.hcme.gouv.ne/index.php/documents/category/2-textes-et-lois?download=51:recueil-des-textes-sante-2008-niger"
+  },
+  {
+   "id": "ordonnances/1992/92-032-relative-a-l-alinea-5-nouveau-de-l",
+   "kind": "ordonnance",
+   "number": "92-032",
+   "date": "1992-07-17",
+   "title": "Ordonnance n° 92-032 du 17 juillet 1992 relative à l’alinéa 5 (nouveau) de l’article 809 du Code de procédure civile. (Journal Officiel spécial n° 02 du 20 juillet 1992)",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-recueil_thematique_de_textes_legislatifs_et_reglementaires, text of https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf; source type niger_official_pdfs)"
   },
   {
    "id": "ordonnances/1992/92-037-portant-organisation-de-la-commercialisation-et-du-transport",
@@ -8956,6 +9296,16 @@
    "articles": 17
   },
   {
+   "id": "ordonnances/1997/97-09-portant-modification-de-l-ordonnance-n-89-19",
+   "kind": "ordonnance",
+   "number": "97-09",
+   "date": "1997-02-27",
+   "title": "Ordonnance n° 97-09 du 27 février 1997, portant modification de l’ordonnance n° 89-19 du 08 décembre 1989, portant Code des Investissements en République du Niger",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-recueil_thematique_de_textes_legislatifs_et_reglementaires, text of https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf; source type niger_official_pdfs)"
+  },
+  {
    "id": "ordonnances/1998/98-03-portant-premier-rectificatif-de-la-loi-de-finances",
    "kind": "ordonnance",
    "number": "98-03",
@@ -9087,6 +9437,16 @@
    "source_copy": "Internet Archive 20191114170324 capture of http://www.justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf"
   },
   {
+   "id": "ordonnances/1999/99-69-modifiant-et-completant-l-ordonnance-n-97-09",
+   "kind": "ordonnance",
+   "number": "99-69",
+   "date": "1999-12-20",
+   "title": "Ordonnance n° 99-69 du 20 décembre 1999, modifiant et complétant l’ordonnance n° 97-09 du 27 février 1997, portant modification de l’ordonnance n° 89-19 du 8 décembre 1989 portant Code des investissements en République du Niger",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-recueil_thematique_de_textes_legislatifs_et_reglementaires, text of https://justice.gouv.ne/images/lois/pdfs/recueil_thematique_de_textes_legislatifs_et_reglementaires.pdf; source type niger_official_pdfs)"
+  },
+  {
    "id": "ordonnances/2009/2009-26-portant-loi-de-finances-pour-l-annee-budgetaire",
    "kind": "ordonnance",
    "number": "2009-26",
@@ -9139,6 +9499,16 @@
    "articles": 77
   },
   {
+   "id": "ordonnances/2010/2010-35-portant-regime-de-la-liberte-de-presse",
+   "kind": "ordonnance",
+   "number": "2010-35",
+   "date": "2010-06-04",
+   "title": "Ordonnance n° 2010-35 du 04 juin 2010, portant régime de la liberté de Presse",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-recueil_thematique_des_lois_et_reglements_edition-2020, text of https://justice.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf; source type niger_official_pdfs)"
+  },
+  {
    "id": "ordonnances/2010/2010-54-portant-code-general-des-collectivites",
    "kind": "ordonnance",
    "number": "2010-54",
@@ -9148,6 +9518,16 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC131380/ordonnance-n-2010-54-du-17-septembre-2010-portant-code-gener-ner-2010",
    "text_layer": "born-digital",
    "articles": 333
+  },
+  {
+   "id": "ordonnances/2010/2010-85-portant-statut-de-l-opposition-jo-sp-n",
+   "kind": "ordonnance",
+   "number": "2010-85",
+   "date": "2010-12-16",
+   "title": "Ordonnance n° 2010-85 du 16 décembre 2010 portant Statut de l'opposition (JO sp. n°1 du 10 janvier 2011)",
+   "source": "https://justice.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-recueil_thematique_des_lois_et_reglements_edition-2020, text of https://justice.gouv.ne/images/lois/pdfs/Recueil_thematique_des_lois_et_reglements_Edition%202020.pdf; source type niger_official_pdfs)"
   },
   {
    "id": "ordonnances/2010/2010-86-relative-a-la-lutte-contre-la-traite-des",
@@ -9261,6 +9641,16 @@
    "record": "https://impots.gouv.ne/media/loi/ORDONNANCE%20N%202024-59%20LOI%20DE%20FINANCES%202025..pdf",
    "text_layer": "born-digital",
    "articles": 2
+  },
+  {
+   "id": "ordonnances/2025/2025-44-portant-loi-de-finances-pour-l-annee-budgetaire",
+   "kind": "ordonnance",
+   "number": "2025-44",
+   "date": "2025-12-31",
+   "title": "Ordonnance n° 2025-44 du 31 décembre 2025 portant loi de finances pour l’année budgétaire 2026 Fait à Niamey, le 31 décembre 2025. Le Secrétaire Général du Gouvernement MAHAMANE ROUFAL LAOUALI. DACD/RP/ME/F",
+   "source": "https://finances.gouv.ne/index.php/une/1121-le-gouvernement-adopte-le-projet-d-ordonnance-portant-loi-de-finances-pour-l-annee-budgetaire-2026",
+   "text_layer": "born-digital",
+   "source_copy": "Hugging Face dataset endomorphosis/ipfs_niger_laws (row ne-cc-e11493078aa63f, text of https://finances.gouv.ne/index.php/une/1121-le-gouvernement-adopte-le-projet-d-ordonnance-portant-loi-de-finances-pour-l-annee-budgetaire-2026; source type ne_official_common_crawl)"
   }
  ]
 }
