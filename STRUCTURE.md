@@ -4,7 +4,7 @@ Un dossier par texte, rangé par type puis par année ; un fichier par article.
 One folder per text, filed by type and then by year; one file per article.
 
 ```
-charte-de-la-refondation/             Charte de la Refondation du 26 mars 2025 (valeur constitutionnelle, en vigueur)
+textes-constitutionnels/charte-de-la-refondation/             Charte de la Refondation du 26 mars 2025 (valeur constitutionnelle, en vigueur)
 constitution/                         Constitution du 25 novembre 2010 (modifiée jusqu'en 2018 ; suspendue en 2023)
 codes/<code>/                         codes : code-penal, code-procedure-penale, code-du-travail, code-electoral
 lois/<année>/<numéro>-<objet>/        lois et lois organiques
