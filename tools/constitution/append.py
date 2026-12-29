@@ -58,7 +58,7 @@ def main():
       'de transition\n\n- Source : Digithèque MJP (Université de Perpignan), <%s> (sha256 `%s`), d\'après l\'Office national '
       'd\'édition et de presse ; aucune copie officielle en ligne n\'a pu être consultée\n- Date : 2023-07-28 (art. 23 : publiée '
       'selon la procédure d\'urgence) ; valeur constitutionnelle (art. 22)\n- Abrogée par l\'article 78 de la Charte de la '
-      'Refondation (2025-03-26), voir charte-de-la-refondation/\n- Unités : %d articles\n\n| Titre | Premier article |\n| --- | ---: |\n'
+      'Refondation (2025-03-26), voir textes-constitutionnels/charte-de-la-refondation/\n- Unités : %d articles\n\n| Titre | Premier article |\n| --- | ---: |\n'
       % (URL, hashlib.sha256(raw).hexdigest(), len(arts)) + ''.join('| %s | %d |\n' % s for s in struct))
     print(len(arts), 'articles')
     if '--commit' in sys.argv:
